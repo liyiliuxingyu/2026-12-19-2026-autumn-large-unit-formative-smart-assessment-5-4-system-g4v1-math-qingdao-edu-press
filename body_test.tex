@@ -1,0 +1,17 @@
+\input{preamble}
+\makeatletter
+\AddToShipoutPictureBG{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \pgfmathtruncatemacro{\bookr}{mod(\value{page}-1,4)+1}
+    \ifcase\bookr\or\or
+      \pgfmathtruncatemacro{\bookn}{(\value{page}+2)/4}
+      \node[draw,circle,line width=.35pt,inner sep=1.05pt,font=\fontsize{6.3}{6.8}\selectfont] at ([xshift=-10mm,yshift=6mm]current page.south east) {\bookn};
+    \or
+      \pgfmathtruncatemacro{\bookn}{(\value{page}+1)/4}
+      \node[draw,circle,line width=.35pt,inner sep=1.05pt,font=\fontsize{6.3}{6.8}\selectfont] at ([xshift=10mm,yshift=6mm]current page.south west) {\bookn};
+    \fi
+  \end{tikzpicture}}
+\makeatother
+\begin{document}
+\input{tests/test01}
+\end{document}

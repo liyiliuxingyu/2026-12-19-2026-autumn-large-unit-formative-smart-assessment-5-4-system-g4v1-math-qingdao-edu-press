@@ -1,0 +1,432 @@
+\newcommand{\qsideXVIII}[4]{%
+\par\addvspace{1.0mm}\noindent
+\begin{minipage}[t]{\dimexpr\linewidth-#4\relax}\vspace{0pt}\hangindent=1.65em\hangafter=1\scorebox\textbf{#1}\ #2\end{minipage}\hfill
+\begin{minipage}[t]{#4}\vspace{0pt}\centering #3\end{minipage}\par}
+\newcommand{\cnumXVIII}[1]{\tikz[baseline=(c.base)]{\node[draw,circle,inner sep=0.1pt,line width=0.3pt,font=\fontsize{7.2}{8}\selectfont] (c) {#1};}}
+\interleavedchapter{18}{第八单元形成性测评（二）}
+\answerpart{一、细心填写。（第2题第3问7分，其余每空1分，共25分）}
+\qsideXVIII{1.}{\hangindent=1.65em\hangafter=1 (1)图形\cnumXVIII{1}绕点 $O$ 顺时针旋转 $90^\circ$ 到图形\parenblank 所在位置。\par
+\hangindent=2.2em\hangafter=1 (2)图形\cnumXVIII{2}绕点 $O$ 顺时针旋转 $180^\circ$ 到图形\parenblank 所在位置。\par
+\hangindent=2.2em\hangafter=1 (3)图形\parenblank 绕点 $O$ 顺时针旋转 $90^\circ$ 到图形\cnumXVIII{1}的位置。\par
+\hangindent=2.2em\hangafter=1 (4)图形\cnumXVIII{4}绕点 $O$ 逆时针旋转 $90^\circ$ 到图形\parenblank 所在位置。}{%
+\begin{tikzpicture}[scale=1,line width=0.45pt]
+\draw (0,1.75) ++(-0.27,0) -- ++(0.54,0) -- (0,0) -- cycle;
+\draw (1.75,0) ++(0,-0.27) -- ++(0,0.54) -- (0,0) -- cycle;
+\draw (0,-1.75) ++(-0.27,0) -- ++(0.54,0) -- (0,0) -- cycle;
+\draw (-1.75,0) ++(0,-0.27) -- ++(0,0.54) -- (0,0) -- cycle;
+\node at (0,1.35) {\cnumXVIII{1}};
+\node at (1.35,0) {\cnumXVIII{2}};
+\node at (0,-1.35) {\cnumXVIII{3}};
+\node at (-1.35,0) {\cnumXVIII{4}};
+\node[font=\small,above right] at (0.06,0.06) {$O$};
+\end{tikzpicture}}{36mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+（1）图形2；（2）图形4；（3）图形4；（4）图形3。\\
+\answernote{解析：图形1在点 $O$ 的正上方，图形2在点 $O$ 的正右方，图形3在点 $O$ 的正下方，图形4在点 $O$ 的正左方。绕点 $O$ 顺时针旋转 $90^\circ$ 时，位置按“上→右→下→左→上”依次轮换；逆时针旋转 $90^\circ$ 时按相反方向轮换。所以（1）图形1顺时针旋转 $90^\circ$ 到图形2；（2）图形2顺时针旋转 $180^\circ$ 到图形4；（3）图形4顺时针旋转 $90^\circ$ 到图形1；（4）图形4逆时针旋转 $90^\circ$ 到图形3。}
+\end{answersolution}
+\q{2.}{}
+\begin{center}
+\vspace{-4mm}
+\begin{tikzpicture}[x=3.7mm,y=3.7mm,line width=0.25pt]
+\foreach \x in {0,...,16} {\draw (\x,0)--(\x,9);}
+\foreach \y in {0,...,9} {\draw (0,\y)--(16,\y);}
+\draw[line width=0.5pt,dashed] (0,6)--(2,6)--(1,8)--cycle;
+\draw[line width=0.5pt,dashed] (5,6)--(7,6)--(6,8)--cycle;
+\draw[line width=0.6pt,-{Latex[length=1.5mm,width=1mm]}] (5.5,7)--(4.3,7);
+\draw[line width=0.5pt] (5,1)--(7,1)--(6,3)--cycle;
+\draw[line width=0.5pt] (10,5) circle (0.55);
+\draw[line width=0.5pt,dashed] (15,5) circle (0.55);
+\draw[line width=0.5pt,dashed] (15,2) circle (0.55);
+\draw[line width=0.6pt,-{Latex[length=1.5mm,width=1mm]}] (11.2,5)--(13.9,5);
+\draw[line width=0.6pt,-{Latex[length=1.5mm,width=1mm]}] (15,4.35)--(15,2.65);
+\end{tikzpicture}
+\end{center}
+\vspace{-1mm}
+\subq{(1)三角形先向\parenblank 平移了\parenblank 格，再向\parenblank 平移了\parenblank 格。}
+\subq{(2)圆先向\parenblank 平移了\parenblank 格，再向\parenblank 平移了\parenblank 格。}
+\subq{(3)这两个图形还可以怎样平移到现在的位置？（各写出一种方法）}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+（1）上；$5$；左；$5$。\\
+（2）右；$5$；下；$3$。\\
+（3）三角形还可以先向左平移 $5$ 格，再向上平移 $5$ 格；圆还可以先向下平移 $3$ 格，再向右平移 $5$ 格。（合理即可）\\
+\answernote{解析：三角形由下方实线位置先向上平移 $5$ 格，再向左平移 $5$ 格到达左上方虚线位置；圆由左方实线位置先向右平移 $5$ 格，再向下平移 $3$ 格到达右下方虚线位置。平移的先后顺序可以交换，所以（3）写出交换顺序的平移方法即可。}
+\end{answersolution}
+\q{3.}{看图填空。}
+\begin{center}
+\vspace{-1mm}
+\begin{tikzpicture}[x=3.4mm,y=3.4mm,line width=0.25pt]
+\foreach \x in {0,...,16} {\draw (\x,0)--(\x,11);}
+\foreach \y in {0,...,11} {\draw (0,\y)--(16,\y);}
+\draw[line width=0.5pt] (1,7)--(5,9)--(5,7)--cycle;
+\draw[line width=0.5pt] (5,11)--(7,7)--(5,7)--cycle;
+\node at (3.35,7.55) {\cnumXVIII{1}};
+\node at (6.35,7.55) {\cnumXVIII{2}};
+\node at (12.65,7.5) {\cnumXVIII{3}};
+\node at (13.2,2.5) {\cnumXVIII{4}};
+\node[font=\small] at (4.7,6.35) {$O$};
+\node[font=\small] at (9.55,4.35) {$O'$};
+\end{tikzpicture}
+\end{center}
+\vspace{-1mm}
+\subq{(1)图形\cnumXVIII{2}可以看作由图形\cnumXVIII{1}绕\parenblank 点按\parenblank 方向旋转\parenblank 度后得到的。}
+\subq{(2)图形\cnumXVIII{4}可以看作由图形\cnumXVIII{3}绕\parenblank 点按\parenblank 方向旋转\parenblank 度后得到的。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+（1）$O$；顺时针；$90$。\\
+（2）$O'$；顺时针；$90$。\\
+\answernote{解析：图形1的两条直角边分别向左、向上，图形2的两条直角边分别向上、向右，所以图形2是图形1绕点 $O$ 顺时针旋转 $90^\circ$ 得到的。同理，图形4是图形3绕点 $O'$ 顺时针旋转 $90^\circ$ 得到的。}
+\end{answersolution}
+\answerpart{二、对号入座。（将正确答案的序号填在括号里。每题3分，共24分）}
+\tq{1.}{下面的图形中，\parenblank 不是轴对称图形。}
+\begin{center}\vspace{-1.5mm}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.4pt]
+\node[font=\normalsize] at (0,3.2) {A.};
+\draw (3.5,0) rectangle (19,6.5);
+\draw (7.2,3.25) circle (2.2);
+\draw (15.3,3.25) circle (2.2);
+\node[font=\normalsize] at (23.8,3.2) {B.};
+\draw (30,5.0) circle (2.0);
+\draw (28.2,2.1) circle (2.0);
+\draw (31.8,2.1) circle (2.0);
+\node[font=\normalsize] at (43,3.2) {C.};
+\draw (45.5,0) rectangle (55.5,5.8);
+\draw (52.9,7.28)--(52.9,10.2)--(54.6,10.2)--(54.6,6.33);
+\draw (45.5,5.8)--(50.5,8.6)--(55.5,5.8);
+\end{tikzpicture}
+\end{center}
+\vspace{-1.5mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：A中长方形及其中两个圆关于长方形的纵、横中线都对称；B中三个等圆组成轴对称图形；C中小房子右侧有烟囱，找不到对称轴，不是轴对称图形。}
+\end{answersolution}
+\tq{2.}{图形 A 到图形 B 是通过\parenblank 得到的。}
+\begin{center}\vspace{-1mm}
+\begin{tikzpicture}[x=2.8mm,y=2.8mm,line width=0.45pt]
+\draw (0,0)--(2.8,0)--(3.7,1.3)--(0.9,1.3)--cycle;\node[font=\small] at (1.85,0.65) {$A$};
+\draw (4.6,0)--(7.4,0)--(8.3,1.3)--(5.5,1.3)--cycle;\node[font=\small] at (6.45,0.65) {$B$};
+\end{tikzpicture}
+\end{center}
+\vspace{-1mm}
+\choices{\hspace*{1.65em}A.\,平移\qquad B.\,旋转\qquad C.\,平移和旋转}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+A。\\
+\answernote{解析：图形B与图形A的形状、大小和方向都相同，只是位置改变了，所以是通过平移得到的。}
+\end{answersolution}
+\tq{3.}{图形 A 到图形 B 是通过\parenblank 得到的。}
+\begin{center}\vspace{-1mm}
+\begin{tikzpicture}[x=4mm,y=4mm,line width=0.45pt]
+\draw (-2.2,0.3)--(-1.5,-0.9)--(0,0)--cycle;\node[font=\small] at (-1.25,-0.25) {$A$};
+\draw (2.2,-0.3)--(1.5,0.9)--(0,0)--cycle;\node[font=\small] at (1.25,0.3) {$B$};
+\end{tikzpicture}
+\end{center}
+\vspace{-1mm}
+\choices{\hspace*{1.65em}A.\,平移\qquad B.\,旋转\qquad C.\,平移和旋转}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：图形B与图形A的方向相反，绕两图形中间的公共顶点旋转 $180^\circ$ 可以得到图形B，所以是通过旋转得到的。}
+\end{answersolution}
+\tq{4.}{%
+\raisebox{-2.1mm}{\begin{tikzpicture}[x=2.2mm,y=2.2mm,line width=0.45pt]
+\draw (0,0)--(0,3)--(2.4,0)--cycle;
+\draw[-{Latex[length=1.3mm,width=0.9mm]}] (3.0,1.2)--(4.4,1.2);
+\draw (5,2.4)--(8,2.4)--(5,0)--cycle;
+\draw[-{Latex[length=1.3mm,width=0.9mm]}] (8.6,1.2)--(10.0,1.2);
+\draw (11.4,3)--(9,3)--(11.4,0)--cycle;
+\draw[-{Latex[length=1.3mm,width=0.9mm]}] (12.0,1.2)--(13.4,1.2);
+\node[font=\small] at (14.3,1.2) {？};
+\end{tikzpicture}}，接下来应画\parenblank。}
+\vspace{-1mm}
+\begin{center}
+\begin{tikzpicture}[x=2.7mm,y=2.7mm,line width=0.45pt]
+\node[font=\normalsize] at (0,1.2) {A.};
+\draw (1.3,2.4)--(3.6,2.0)--(2.5,0)--cycle;
+\node[font=\normalsize] at (7.3,1.2) {B.};
+\draw (8.5,0)--(11.0,0)--(11.0,2.5)--cycle;
+\node[font=\normalsize] at (15.4,1.2) {C.};
+\draw (16.8,0.2)--(16.2,2.8)--(18.8,0.5)--cycle;
+\end{tikzpicture}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：三角形每次绕中心顺时针旋转 $90^\circ$：直角顶点依次从“左下→左上→右上→右下”，所以下一个图形的直角顶点应在右下方。B符合条件。}
+\end{answersolution}
+\tq{5.}{下列图形中，\parenblank 的对称轴最少。}
+\choices{\hspace*{1.65em}A.\,长方形\qquad B.\,正方形\qquad C.\,圆}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+A。\\
+\answernote{解析：长方形有 $2$ 条对称轴，正方形有 $4$ 条对称轴，圆有无数条对称轴，所以长方形的对称轴最少。}
+\end{answersolution}
+\tq{6.}{等边三角形有\parenblank 条对称轴。}
+\choices{\hspace*{1.65em}A.\,1\qquad B.\,2\qquad C.\,3}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：等边三角形有三条边，每条边的垂直平分线都是它的一条对称轴，共 $3$ 条。}
+\end{answersolution}
+\tq{7.}{下列英文字母中，没有对称轴的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,H\qquad B.\,G\qquad C.\,W}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：字母H有两条对称轴，W有一条竖直对称轴，G没有对称轴。}
+\end{answersolution}
+\tq{8.}{钟面上的时针由2走到6，旋转了\parenblank 度。}
+\choices{\hspace*{1.65em}A.\,60\qquad B.\,90\qquad C.\,120}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：钟面上每相邻两个大格之间是 $30^\circ$，时针从2走到6走了4个大格，旋转了 $30^\circ\times4=120^\circ$。}
+\end{answersolution}
+\answerpart{三、巧手实践。（第1、3题每题4分，第2题5分，第4题3分，共16分）}
+\q{1.}{下面的哪些图形是通过平移得到的？哪些图形是通过旋转得到的？在通过平移得到的图形下面的括号里画“$\checkmark$”，在通过旋转得到的图形下面的括号里画“$\bigcirc$”。}
+\begin{center}
+\vspace{-1mm}
+\begin{tabular}{@{}c@{\hspace{4mm}}c@{\hspace{4mm}}c@{\hspace{4mm}}c@{}}
+\begin{tikzpicture}[x=2.9mm,y=2.9mm,line width=0.45pt]
+\draw (0,0)--(0,4)--(2.4,0)--cycle;
+\draw (3.2,0)--(3.2,4)--(5.6,0)--cycle;
+\end{tikzpicture} &
+\begin{tikzpicture}[x=2.9mm,y=2.9mm,line width=0.45pt]
+\draw (0,0)--(0,4)--(2.4,0)--cycle;
+\draw (3.4,2.8)--(5.8,2.8)--(3.4,0)--cycle;
+\end{tikzpicture} &
+\begin{tikzpicture}[x=2.9mm,y=2.9mm,line width=0.45pt]
+\draw (0,1.1)--(0,3.1)--(2.9,2.0)--cycle;
+\draw (5.8,1.3)--(5.8,3.3)--(2.9,2.0)--cycle;
+\end{tikzpicture} &
+\begin{tikzpicture}[x=2.9mm,y=2.9mm,line width=0.45pt]
+\draw (2,4.4)--(4,2.4)--(2,0.4)--(0,2.4)--cycle;
+\draw (0,2.4)--(4,2.4);
+\end{tikzpicture}
+\\[-0.5mm]
+（\hspace{6mm}） & （\hspace{6mm}） & （\hspace{6mm}） & （\hspace{6mm}） \\
+\end{tabular}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+（1）$\checkmark$（平移）；（2）$\bigcirc$（旋转）；（3）$\bigcirc$（旋转）；（4）$\bigcirc$（旋转）。\\
+\answernote{解析：（1）两个三角形方向相同，可以通过平移得到；（2）第二个三角形是第一个三角形旋转 $90^\circ$ 得到的；（3）两个三角形组成“蝴蝶结”，绕中间的公共顶点旋转 $180^\circ$ 可以得到；（4）上下两个三角形绕公共底边的中点旋转 $180^\circ$ 可以得到。}
+\end{answersolution}
+\q{2.}{下面哪些图形是轴对称图形？在轴对称图形下面的括号里画“$\checkmark$”。}
+\begin{center}
+\vspace{-1mm}
+\begin{tabular}{@{}c@{\hspace{3mm}}c@{\hspace{3mm}}c@{\hspace{3mm}}c@{\hspace{3mm}}c@{}}
+\begin{tikzpicture}[x=1.55mm,y=1.55mm,line width=0.4pt]
+\draw (2.5,0) rectangle (8.5,5);
+\draw (0,2.5) circle (2.5);
+\draw (11,2.5) circle (2.5);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1.4mm,y=1.4mm,line width=0.4pt]
+\draw (0,0) circle (4.2);
+\draw (0,0) circle (2.2);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1.5mm,y=1.5mm,line width=0.4pt]
+\draw (0,4.6) circle (1.7);
+\draw (0,1.7) circle (1.7);
+\draw (2.8,3.15) circle (1.7);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=2mm,y=2mm,line width=0.4pt]
+\draw (0,0) rectangle (2.6,3);
+\draw (2.6,0)--(2.6,3)--(5.2,0);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1.7mm,y=1.7mm,line width=0.4pt]
+\draw (0,0) rectangle (5,5);
+\draw (2.5,2.5) circle (2.5);
+\end{tikzpicture}
+\\[-0.5mm]
+（\hspace{5mm}） & （\hspace{5mm}） & （\hspace{5mm}） & （\hspace{5mm}） & （\hspace{5mm}） \\
+\end{tabular}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+（1）$\checkmark$；（2）$\checkmark$；（3）$\checkmark$；（4）不画；（5）$\checkmark$。\\
+\answernote{解析：（1）中间的长方形和两边的圆关于中间的竖线及横线对称；（2）同心圆有无数条对称轴；（3）三个等圆的位置组成轴对称图形；（4）正方形与右边的直角三角形组成的图形不是轴对称图形，不画“$\checkmark$”；（5）正方形和它的内切圆都是轴对称图形。}
+\end{answersolution}
+\q{3.}{下面哪些图案可以通过旋转得到？在符合要求的图形下面的括号里画“$\checkmark$”。}
+\begin{center}
+\vspace{-1mm}
+\begin{tabular}{@{}c@{\hspace{6mm}}c@{\hspace{6mm}}c@{\hspace{6mm}}c@{}}
+\begin{tikzpicture}[x=2.6mm,y=2.6mm,line width=0.45pt]
+\draw (0,1.3) ellipse (0.55 and 1.3);
+\draw (0,-1.3) ellipse (0.55 and 1.3);
+\draw (1.3,0) ellipse (1.3 and 0.55);
+\draw (-1.3,0) ellipse (1.3 and 0.55);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=2.8mm,y=2.8mm,line width=0.45pt]
+\draw (0,0)--(0,1.75)--(-0.72,1.75)--cycle;
+\draw (0,0)--(0,-1.75)--(-0.72,-1.75)--cycle;
+\draw (0,0)--(1.75,0)--(1.75,0.72)--cycle;
+\draw (0,0)--(-1.75,0)--(-1.75,0.72)--cycle;
+\end{tikzpicture} &
+\begin{tikzpicture}[x=3.0mm,y=3.0mm,line width=0.45pt]
+\draw (0,0) rectangle (3.2,3.2);
+\draw (0.55,0.25) .. controls (1.15,2.0) and (1.15,2.6) .. (1.35,2.95) .. controls (1.15,2.2) and (0.95,1.0) .. (0.55,0.25);
+\draw (2.65,2.95) .. controls (2.05,1.2) and (2.05,0.6) .. (1.85,0.25) .. controls (2.05,1.0) and (2.25,2.2) .. (2.65,2.95);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=4.0mm,y=4.0mm,line width=0.45pt,line cap=round]
+\draw[line width=1.15mm] (0,-1.35)--(0,1.35) (-1.35,0)--(1.35,0);
+\draw[line width=0.75mm,white] (0,-1.35)--(0,1.35) (-1.35,0)--(1.35,0);
+\end{tikzpicture}
+\\[-0.5mm]
+（\hspace{5mm}） & （\hspace{5mm}） & （\hspace{5mm}） & （\hspace{5mm}） \\
+\end{tabular}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+（1）$\checkmark$；（2）$\checkmark$；（3）$\checkmark$；（4）$\checkmark$。\\
+\answernote{解析：（1）四片花瓣绕中心旋转 $90^\circ$ 可以得到；（2）四个三角形组成的风车绕中心旋转 $90^\circ$ 可以得到；（3）两片叶子绕中心旋转 $180^\circ$ 可以得到；（4）图形绕中心旋转 $90^\circ$ 可以得到。}
+\end{answersolution}
+\q{4.}{像下面左图这样，将一张纸对折后，沿着线剪，展开后是什么形状？在正确答案下面的括号里画“$\checkmark$”。}
+\begin{center}
+\vspace{-1mm}
+\begin{tabular}{@{}c@{\hspace{10mm}}c@{\hspace{9mm}}c@{\hspace{9mm}}c@{}}
+\begin{tikzpicture}[x=2.8mm,y=2.8mm,line width=0.4pt]
+\draw (0,0)--(1.75,0)--(1.75,3.05)--(0,3.05)--cycle;
+\draw (0,3.05)--(1.25,3.5)--(1.25,3.05);
+\draw (0.1,2.72)--(1.18,2.72)--(1.18,2.40)--(0.48,2.40)--(1.18,1.75)--(1.18,0.82)--(0.78,0.82)--(0.78,0.28)--(1.75,0.28);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1.7mm,y=1.7mm,line width=0.4pt]
+\draw[rounded corners=0.4mm] (-3.1,7.2)--(3.1,7.2)--(3.1,6.4)--(1.7,6.4)--(1.7,5.8)
+ .. controls (2.7,5.2) and (2.9,4.5) .. (2.3,3.5)
+ .. controls (1.8,2.7) and (1.4,2.2) .. (1.5,1.4)--(3.1,1.4)--(3.1,0.7)--(-3.1,0.7)--(-3.1,1.4)--(-1.5,1.4)
+ .. controls (-1.4,2.2) and (-1.8,2.7) .. (-2.3,3.5)
+ .. controls (-2.9,4.5) and (-2.7,5.2) .. (-1.7,5.8)--(-1.7,6.4)--(-3.1,6.4)--cycle;
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1.7mm,y=1.7mm,line width=0.4pt]
+\draw[rounded corners=0.35mm] (-3.4,7.2)--(3.4,7.2)--(3.4,6.4)--(1.9,6.4)--(1.9,5.8)--(2.8,5.8)--(2.8,5.2)--(1.3,4.4)--(1.3,2.9)--(0.8,2.3)--(0.8,1.1)--(-0.8,1.1)--(-0.8,2.3)--(-1.3,2.9)--(-1.3,4.4)--(-2.8,5.2)--(-2.8,5.8)--(-1.9,5.8)--(-1.9,6.4)--(-3.4,6.4)--cycle;
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1.7mm,y=1.7mm,line width=0.4pt]
+\draw[rounded corners=0.35mm] (-2.8,7.2)--(2.8,7.2)--(2.8,6.3)--(1.3,6.3)--(1.3,5.7)--(2.4,4.9)
+ .. controls (2.4,3.6) and (1.7,2.8) .. (1.5,2.2)--(1.5,1.4)--(3.2,1.4)--(3.2,0.7)--(-3.2,0.7)--(-3.2,1.4)--(-1.5,1.4)--(-1.5,2.2)
+ .. controls (-1.7,2.8) and (-2.4,3.6) .. (-2.4,4.9)--(-1.3,5.7)--(-1.3,6.3)--(-2.8,6.3)--cycle;
+\end{tikzpicture}
+\\[-0.5mm]
+ & （\hspace{5mm}） & （\hspace{5mm}） & （\hspace{5mm}） \\
+\end{tabular}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+在第三个（最右边的）图形下面的括号里画“$\checkmark$”。\\
+\answernote{解析：展开后的图形应关于折痕对称，且上、下两端分别由剪开的边缘展开成对称的宽边。把左边对折的纸沿剪线展开，得到的图形上面是一条约与剪口同宽的横边，中间有收窄的颈部，下面是较宽的底座，与第三个图形一致。}
+\end{answersolution}
+\answerpart{四、解决问题。（第1题14分，第2题10分，第3题11分，共35分）}
+\qsideXVIII{1.}{\hangindent=1.65em\hangafter=1 (1)把三角形绕 $O$ 点按逆时针方向旋转三个 $90^\circ$，画出旋转后的图形。\par
+\hangindent=2.2em\hangafter=1 (2)把长方形先绕 $B$ 点按顺时针方向旋转 $90^\circ$，再向下平移3格，画出平移后的图形。\par
+\hangindent=2.2em\hangafter=1 (3)把小旗绕 $A$ 点按逆时针方向旋转 $90^\circ$，画出旋转后的图形。}{%
+\begin{tikzpicture}[x=4.05mm,y=4.05mm,line width=0.25pt]
+\foreach \x in {0,...,14} {\draw (\x,0)--(\x,8);}
+\foreach \y in {0,...,8} {\draw (0,\y)--(14,\y);}
+\draw[line width=0.5pt] (3,5)--(4,7)--(5,5)--cycle;
+\node[font=\small] at (2.35,5.25) {$O$};
+\draw[line width=0.5pt] (9,4) rectangle (12,6);
+\node[font=\small] at (12.35,3.35) {$B$};
+\draw[line width=0.5pt] (6,5)--(6,3)--(7,3)--cycle;
+\node[font=\small] at (6.4,2.3) {$A$};
+\end{tikzpicture}}{60mm}
+\vspace{2.7mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+（1）旋转后三角形的三个顶点为 $(3,5)$、$(5,4)$、$(3,3)$（其中点 $O$ 的位置不变）。\\
+（2）旋转并向下平移后，长方形的四个顶点为 $(12,1)$、$(14,1)$、$(14,4)$、$(12,4)$。\\
+（3）旋转后小旗的三个顶点为 $(6,3)$、$(4,3)$、$(6,4)$。\\
+（以下以网格左下角为 $(0,0)$，向右为横轴正方向、向上为纵轴正方向；虚线为原图形，实线为画出的图形。）
+\begin{center}
+\begin{tikzpicture}[x=4mm,y=4mm,line width=0.25pt]
+\foreach \x in {0,...,14}{\draw (\x,0)--(\x,8);}
+\foreach \y in {0,...,8}{\draw (0,\y)--(14,\y);}
+\draw[line width=0.45pt,dashed] (3,5)--(4,7)--(5,5)--cycle;
+\draw[line width=0.45pt,dashed] (9,4) rectangle (12,6);
+\draw[line width=0.45pt,dashed] (6,5)--(6,3)--(7,3)--cycle;
+\draw[line width=0.8pt] (3,5)--(5,4)--(3,3)--cycle;
+\draw[line width=0.8pt] (12,1) rectangle (14,4);
+\draw[line width=0.8pt] (6,3)--(4,3)--(6,4)--cycle;
+\node at (2.4,5.25) {$O$};
+\node at (12.5,3.2) {$B$};
+\node at (6.4,2.2) {$A$};
+\end{tikzpicture}
+\end{center}
+\answernote{解析：（1）逆时针旋转三个 $90^\circ$ 就是逆时针旋转 $270^\circ$，与顺时针旋转 $90^\circ$ 效果相同。绕点 $O$ 旋转时点 $O$ 不动，另外两个顶点都绕 $O$ 顺时针旋转 $90^\circ$。（2）长方形绕点 $B$ 顺时针旋转 $90^\circ$ 后，四个顶点变为 $(12,7)$、$(14,7)$、$(14,4)$、$(12,4)$，再向下平移 $3$ 格得到 $(12,4)$、$(14,4)$、$(14,1)$、$(12,1)$。（3）小旗绕点 $A$ 逆时针旋转 $90^\circ$，竖边转到左边，横边转到上方。}
+\end{answersolution}
+\q{2.}{分别画出下列各个图形的一条对称轴。}
+\begin{center}
+\vspace{-1mm}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.4pt]
+\draw (0,0) rectangle (16,6.5);
+\draw (8,10) circle (3.5);
+\draw (30,5) circle (4.5);
+\draw (30,5) circle (2.2);
+\draw (46,5) circle (5);
+\draw (42.5,1.5) rectangle (49.5,8.5);
+\draw (63,7.77) circle (2.4);
+\draw (60.8,3.5) circle (2.4);
+\draw (65.2,3.5) circle (2.4);
+\draw (78,8.8)--(92,8.8)--(98,1.5)--(72,1.5)--cycle;
+\end{tikzpicture}
+\vspace{9.9mm}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+各个图形的一条对称轴如下图所示（红色虚线）：\\
+（1）过上面圆的圆心和长方形中心的竖直直线；\\
+（2）任意一条过圆心的直线（图中取水平直径）；\\
+（3）过圆心和正方形中心的竖直直线（也可取水平线或两条对角线）；\\
+（4）过上面一个圆的圆心和下面两个圆心的中点的竖直直线；\\
+（5）过梯形上、下底中点的竖直直线。\\
+\begin{center}
+\begin{tikzpicture}[x=0.55mm,y=0.55mm,line width=0.4pt]
+\draw (0,0) rectangle (16,6.5);
+\draw (8,10) circle (3.5);
+\draw (30,5) circle (4.5);
+\draw (30,5) circle (2.2);
+\draw (46,5) circle (5);
+\draw (42.5,1.5) rectangle (49.5,8.5);
+\draw (63,7.77) circle (2.4);
+\draw (60.8,3.5) circle (2.4);
+\draw (65.2,3.5) circle (2.4);
+\draw (78,8.8)--(92,8.8)--(98,1.5)--(72,1.5)--cycle;
+\draw[red,dashed,line width=0.7pt] (8,-1.5)--(8,14);
+\draw[red,dashed,line width=0.7pt] (24,5)--(36,5);
+\draw[red,dashed,line width=0.7pt] (46,-1)--(46,11);
+\draw[red,dashed,line width=0.7pt] (63,0.5)--(63,11);
+\draw[red,dashed,line width=0.7pt] (85,0)--(85,10);
+\end{tikzpicture}
+\end{center}
+\end{answersolution}
+\q{3.}{画出下列图形的另一半，使它成为轴对称图形。将该轴对称图形向右平移6格后绕一个顶点逆时针方向旋转 $90^\circ$，画出旋转后的图形。}
+\begin{center}
+\vspace{6mm}
+\begin{tikzpicture}[x=2.8mm,y=2.8mm,line width=0.25pt]
+\foreach \x in {0,...,16} {\draw (\x,0)--(\x,8);}
+\foreach \y in {0,...,8} {\draw (0,\y)--(16,\y);}
+\fill[white] (2,4)--(4,4)--(3,3)--(4,2)--(3,0)--(2,0)--cycle;
+\draw[line width=0.5pt] (2,4)--(4,4)--(3,3)--(4,2)--(3,0)--(2,0)--cycle;
+\end{tikzpicture}
+\end{center}
+
+\gap{30mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+画法如下（以网格左下角为 $(0,0)$，向右为横轴正方向、向上为纵轴正方向）：\\
+（1）以所给图形左侧的竖直边（直线 $x=2$）为对称轴，向左画出另一半，补全后成为轴对称图形，其顶点依次为 $(2,4)$、$(4,4)$、$(3,3)$、$(4,2)$、$(3,0)$、$(2,0)$、$(1,0)$、$(0,2)$、$(1,3)$、$(0,4)$。\\
+（2）将这个图形向右平移 $6$ 格，顶点依次变为 $(8,4)$、$(10,4)$、$(9,3)$、$(10,2)$、$(9,0)$、$(8,0)$、$(7,0)$、$(6,2)$、$(7,3)$、$(6,4)$。\\
+（3）以平移后图形左下方的顶点 $(6,2)$ 为旋转中心，逆时针旋转 $90^\circ$，所得图形顶点依次为 $(4,4)$、$(4,6)$、$(5,5)$、$(6,6)$、$(8,5)$、$(8,4)$、$(8,3)$、$(6,2)$、$(5,3)$、$(4,2)$。\\
+\begin{center}
+\begin{tikzpicture}[x=4mm,y=4mm,line width=0.25pt]
+\foreach \x in {0,...,16}{\draw (\x,0)--(\x,8);}
+\foreach \y in {0,...,8}{\draw (0,\y)--(16,\y);}
+\draw[line width=0.45pt,dashed] (2,4)--(4,4)--(3,3)--(4,2)--(3,0)--(2,0)--cycle;
+\draw[line width=0.45pt,dashed] (2,4)--(0,4)--(1,3)--(0,2)--(1,0)--(2,0);
+\draw[line width=0.8pt,blue] (4,4)--(4,6)--(5,5)--(6,6)--(8,5)--(8,4)--(8,3)--(6,2)--(5,3)--(4,2)--cycle;
+\fill (6,2) circle (0.12);
+\node[font=\small,anchor=west] at (6.4,1.8) {旋转中心};
+\end{tikzpicture}
+\end{center}
+\answernote{解析：（1）补画另一半时，找出所给图形各顶点关于对称轴 $x=2$ 的对称点，依次连接即可。（2）平移时图形的大小、形状、方向都不变，每个顶点的横坐标都增加 $6$。（3）旋转时旋转中心 $(6,2)$ 不动，其余各点都绕它逆时针旋转 $90^\circ$。绕哪个顶点旋转可以有不同的选择，只要画法正确、图形在网格内即可，这里给出其中一种。}
+\end{answersolution}

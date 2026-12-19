@@ -1,0 +1,250 @@
+\testhead{第二单元形成性测评（二）}
+
+\newcommand{\qright}[3]{%
+\par\addvspace{1.0mm}\noindent
+\begin{minipage}[t]{\dimexpr\linewidth-26mm\relax}\vspace{0pt}%
+\hangindent=1.65em\hangafter=1\scorebox\textbf{#1}\ #2
+\end{minipage}\hfill
+\begin{minipage}[t]{24mm}\vspace{0pt}\centering #3\end{minipage}\par}
+
+\sechead{一、细心填写。（每空2分，共26分）}
+\q{1.}{两点之间\parenblank 最短，点到直线之间\parenblank 最短。}
+\gap{6.0mm}
+\q{2.}{直角三角板的两条短边互相\parenblank，这两边的夹角是\parenblank 度。}
+\gap{6.0mm}
+\q{3.}{马路上的斑马线互相\parenblank，单杠中的横杠与竖杠互相\parenblank。}
+\gap{6.0mm}
+\q{4.}{在同一平面内，两条直线不平行就一定\parenblank。}
+\gap{6.0mm}
+\qright{5.}{如右图所示，已知 $\angle 1=40^\circ$，$\angle 2=50^\circ$，则两条虚线的位置关系是\parenblank。}{%
+\begin{tikzpicture}[scale=0.5,every node/.style={font=\small}]
+\draw (0,0)--(4.6,0);
+\coordinate (O) at (2.1,0);
+\draw[dashed] (O)--($(O)+(140:1.55)$);
+\draw[dashed] (O)--($(O)+(50:1.55)$);
+\draw ($(O)+(180:0.95)$) arc[start angle=180,end angle=140,radius=0.95];
+\draw ($(O)+(0:0.95)$) arc[start angle=0,end angle=50,radius=0.95];
+\node at ($(O)+(155:1.18)$) {$1$};
+\node at ($(O)+(27:1.18)$) {$2$};
+\end{tikzpicture}}
+\gap{2.8mm}
+\q{6.}{从直线外一点到这条直线所画垂线段的长度叫作\parenblank。}
+\gap{6.2mm}
+\q{7.}{下图中，从 $A$ 点到 $C$ 点的最短距离是\parenblank 米，理由是\parenblank。}
+\begin{center}
+\vspace{-1mm}
+\begin{tikzpicture}[x=0.8cm,y=0.62cm,every node/.style={font=\small}]
+\coordinate (A) at (0,0); \coordinate (B) at (2.2,0); \coordinate (C) at (5.0,0);
+\draw (A)--(C);
+\draw (A) .. controls (0.7,0.9) and (1.6,0.9) .. (B);
+\draw (B) .. controls (2.9,1.0) and (4.2,1.0) .. (C);
+\draw (A) .. controls (0.7,-1.0) and (1.6,-1.0) .. (B);
+\fill (A) circle (1.2pt); \fill (B) circle (1.2pt); \fill (C) circle (1.2pt);
+\node[below left] at (A) {$A$};
+\node[below] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node at (1.1,1.05) {4米};
+\node at (3.6,1.15) {6米};
+\node at (1.1,-0.35) {3米};
+\node at (3.6,-0.35) {4米};
+\node at (1.1,-1.15) {5米};
+\end{tikzpicture}
+\end{center}
+\q{8.}{如下图所示，$B$ 点到线段 $AC$ 的距离是\parenblank 厘米，$C$ 点到线段 $AB$ 的距离是\parenblank 厘米。}
+\begin{center}
+\vspace{-1mm}
+\begin{tikzpicture}[x=1.55cm,y=1.0cm,every node/.style={font=\small}]
+\coordinate (B) at (-1.45,0); \coordinate (C) at (0.75,0); \coordinate (A) at (0,1.043);
+\draw (A)--(B)--(C)--cycle;
+\coordinate (pB) at ($(A)!0.2cm!(B)$);
+\coordinate (pC) at ($(A)!0.2cm!(C)$);
+\coordinate (pD) at ($(pB)+($(pC)-(A)$)$);
+\draw (pB)--(pD)--(pC);
+\node[above] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node at ($(A)!.55!(B)+(-0.28,0.02)$) {8厘米};
+\node at ($(A)!.55!(C)+(0.31,0.02)$) {6厘米};
+\node at ($(B)!.55!(C)+(0,-0.22)$) {10厘米};
+\end{tikzpicture}
+\end{center}
+
+\newpage
+\sechead{二、对号入座。（将正确答案的序号填在括号里。每题2分，共14分）}
+\tq{1.}{下面的 3 组直线中，互相平行的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,
+\begin{tikzpicture}[scale=0.95,every node/.style={font=\small},baseline=(current bounding box.center)]
+\draw (0.3,1.15)--(1.95,0.7);
+\draw (0.55,0.6)--(2.2,0.15);
+\end{tikzpicture}
+\qquad B.\,
+\begin{tikzpicture}[scale=0.95,every node/.style={font=\small},baseline=(current bounding box.center)]
+\draw (0,0.25)--(0.85,1.2);
+\draw (0,0.15)--(1.55,0.15);
+\end{tikzpicture}
+\qquad C.\,
+\begin{tikzpicture}[scale=0.95,every node/.style={font=\small},baseline=(current bounding box.center)]
+\draw (0,-0.25)--(0,1.25);
+\draw (-0.65,0.3)--(0.95,0.3);
+\end{tikzpicture}}
+\gap{6.3mm}
+\tq{2.}{画已知直线的平行线，可以画\parenblank 条。}
+\choices{\hspace*{1.65em}A.\,1\qquad\qquad B.\,2\qquad\qquad C.\,无数}
+\gap{1.5mm}
+\tq{3.}{将一张正方形纸沿同一方向对折两次后展开，两条折痕\parenblank；如果沿不同方向对折两次后展开，则两条折痕\parenblank。}
+\choices{\hspace*{1.65em}A.\,互相平行\\[0.7mm]
+\hspace*{1.65em}B.\,互相垂直\\[0.7mm]
+\hspace*{1.65em}C.\,既不互相平行，也不互相垂直}
+\gap{1.5mm}
+\tq{4.}{体育课上测量立定跳远，是利用\parenblank 的原理进行测量的。}
+\choices{\hspace*{1.65em}A.\,两点确定一条直线\\[0.7mm]
+\hspace*{1.65em}B.\,两点之间线段最短\\[0.7mm]
+\hspace*{1.65em}C.\,点到直线的距离}
+\gap{4.2mm}
+\tq{5.}{下图中，平行线之间的三条垂线段的长度关系是\parenblank。}
+\begin{center}
+\vspace{-1mm}
+\begin{tikzpicture}[scale=0.85,every node/.style={font=\small}]
+\draw (0,1.12)--(4.9,1.12);
+\draw (-0.05,0)--(5.0,0);
+\foreach \x/\lab in {1.0/a,2.65/b,3.35/c}{
+  \draw (\x,0)--(\x,1.12);
+  \draw (\x,0)--(\x+0.15,0)--(\x+0.15,0.15)--(\x,0.15);
+  \node[below] at (\x,-0.02) {$\lab$};
+}
+\end{tikzpicture}
+\end{center}
+\choices{\hspace*{1.65em}A.\, $a>b>c$\qquad\qquad B.\, $a<b<c$\qquad\qquad C.\, $a=b=c$}
+\gap{-2.7mm}
+\tq{6.}{右图中，有\parenblank 组互相垂直的线段。}
+\noindent\begin{minipage}[t]{0.5\linewidth}
+\vspace{0pt}
+\choices{\hspace*{1.65em}A.\,3\\[2.0mm]\hspace*{1.65em}B.\,5\\[2.0mm]\hspace*{1.65em}C.\,6}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.44\linewidth}
+\vspace{-2.2mm}
+\raggedleft
+\begin{tikzpicture}[scale=0.82,every node/.style={font=\small}]
+\draw (0,0) rectangle (2.1,2.1);
+\draw (0,0)--(2.1,2.1);
+\draw (0,2.1)--(2.1,0);
+\draw (1.05,1.05)--(1.05,0);
+\draw (1.05,1.05)--($(1.05,1.05)+(45:0.18)$)--($(1.05,1.05)+(45:0.18)+(135:0.18)$)--($(1.05,1.05)+(135:0.18)$);
+\draw (1.05,0)--(1.21,0)--(1.21,0.16)--(1.05,0.16);
+\end{tikzpicture}
+\end{minipage}
+\gap{0mm}
+\tq{7.}{下列说法中正确的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,不相交的两条直线叫作平行线\\[0.7mm]
+\hspace*{1.65em}B.\,下午3时30分，钟面上的时针与分针是互相垂直的\\[0.7mm]
+\hspace*{1.65em}C.\,过直线外一点可以画一条已知直线的平行线}
+
+\newpage
+\sechead{\small 三、巧手实践。（第1、4题每题6分，第2题8分，第3题12分，共32分）}
+\q{1.}{在直线 $a$ 的上面画出它的平行线 $b$，在直线 $a$ 的下面画出它的平行线 $c$。}
+\gap{13mm}
+\begin{center}
+\begin{tikzpicture}
+\draw (0,0)--(2.6,0);
+\node[right] at (2.6,0) {$a$};
+\end{tikzpicture}
+\end{center}
+\gap{10.5mm}
+\noindent\hspace*{1.65em}观察直线 $b$ 和直线 $c$，我发现：\answerline[5.9cm]。
+\gap{0.5mm}
+\q{2.}{在直线 $a$ 的上面画出 3 条不同位置的垂线 $b$、$c$、$d$。}
+\gap{6.2mm}
+\begin{center}
+\begin{tikzpicture}
+\draw (0,0)--(2.6,0);
+\node[right] at (2.6,0) {$a$};
+\end{tikzpicture}
+\end{center}
+\gap{5.0mm}
+\noindent\hspace*{1.65em}观察画出的3条垂线 $b$、$c$、$d$，我发现：\answerline[5.3cm]。
+\gap{0.5mm}
+\q{3.}{过 $A$ 点分别画角 $a$ 两条边的平行线，过 $B$ 点分别画角 $b$ 两条边的垂线。}
+\gap{3mm}
+\begin{center}
+\begin{tikzpicture}[scale=1.0,every node/.style={font=\small}]
+\draw[dashed] (0,-1.35)--(0,1.35);
+\coordinate (L) at (-1.1,0);
+\draw (L)--($(L)+(142:1.85)$);
+\draw (L)--($(L)+(218:1.85)$);
+\draw ($(L)+(142:0.42)$) arc[start angle=142,end angle=218,radius=0.42];
+\node at ($(L)+(180:0.62)$) {$a$};
+\fill ($(L)+(180:1.28)+(0,-0.08)$) circle (1.2pt);
+\node at ($(L)+(180:1.28)+(0.18,-0.08)$) {$A$};
+\coordinate (R) at (1.1,0);
+\draw (R)--($(R)+(38:1.85)$);
+\draw (R)--($(R)+(-38:1.85)$);
+\draw ($(R)+(38:0.42)$) arc[start angle=38,end angle=-38,radius=0.42];
+\node at ($(R)+(0:0.62)$) {$b$};
+\fill ($(R)+(0:1.28)+(0.08,-0.08)$) circle (1.2pt);
+\node at ($(R)+(0:1.28)+(0.26,-0.08)$) {$B$};
+\end{tikzpicture}
+\end{center}
+\gap{-2mm}
+\q{4.}{下图是一个正方形的一条边。请你将这个正方形画完整。}
+\gap{17.0mm}
+\begin{center}
+\begin{tikzpicture}
+\draw (0,0)--(5.0,0);
+\end{tikzpicture}
+\end{center}
+
+\newpage
+\sechead{四、解决问题。（第1题12分，第2题10分，第3题6分，共28分）}
+\q{1.}{如下图所示，在标有字母的线段中，哪些线段互相垂直？哪些线段互相平行？}
+\vspace*{-3mm}
+\begin{center}
+\vspace{-1mm}
+\begin{tikzpicture}[scale=0.82,every node/.style={font=\small}]
+\draw (0,0) rectangle (2.8,1.7);
+\draw (0,1.7)--(0.75,2.25)--(3.55,2.25)--(3.55,0.55)--(2.8,0);
+\draw (2.8,0)--(2.8,1.7);
+\draw (2.8,1.7)--(3.55,2.25);
+\node at (1.4,-0.25) {$a$};
+\node at (3.3,-0.08) {$b$};
+\node at (2.62,0.82) {$c$};
+\node at (1.65,1.98) {$d$};
+\end{tikzpicture}
+\end{center}
+\vspace*{-6mm}
+\noindent\hangindent=1.65em\hangafter=0\hspace*{1.65em}（1）互相平行的有\answerline[6.4cm]。\par
+\noindent\hangindent=1.65em\hangafter=0\hspace*{1.65em}（2）互相垂直的有\answerline[6.4cm]。\par
+\noindent\hangindent=1.65em\hangafter=0\hspace*{1.65em}（3）在标有字母的线段中，哪组线段既不相交，也不平行？\par
+\gap{10mm}
+\q{2.}{请你根据下面的文字描述，将下图中的道路图补充完整。}
+\subq{（1）跃北路与幸福路平行，并且经过凤翔新村。}
+\subq{（2）祥和路与民生路垂直，并且经过观东村。}
+\gap{6mm}
+\begin{center}
+\vspace{1mm}
+\begin{tikzpicture}[x=1.3cm,y=1cm,every node/.style={font=\small}]
+\draw (0,1.45)--(4.6,1.85);
+\draw (2.0,2.8)--(3.35,0.8);
+\node[anchor=west] at (4.68,1.95) {幸福路};
+\node[anchor=west] at (3.45,0.68) {民生路};
+\node[anchor=west] at (2.95,1.28) {龙腾广场};
+\node[anchor=west] at (0.15,2.4) {凤翔新村};
+\fill (0.82,2.66) circle (1.2pt);
+\node[anchor=west] at (0.55,0.95) {观东村};
+\fill (1.8,1.01) circle (1.2pt);
+\end{tikzpicture}
+\end{center}
+\gap{4mm}
+\q{3.}{如下图所示，小船在 $A$ 处，船上的船员想划船到河岸边，怎样划路线最短？画一画。}
+\begin{center}
+\vspace{-2mm}
+\begin{tikzpicture}[x=1.6cm,y=1cm,every node/.style={font=\small}]
+\draw (0,0.2)--(0.55,0.75)--(0.95,1.05)--(1.55,1.55)--(1.8,1.62)--(2.45,2.15);
+\node[rotate=40] at (0.18,0.9) {河岸};
+\draw[dotted,line width=0.7pt] (0.45,-0.1) .. controls (0.9,0.1) and (0.9,0.55) .. (1.25,0.65) .. controls (1.55,0.75) and (1.6,1.1) .. (1.95,1.15) .. controls (2.25,1.2) and (2.3,1.45) .. (2.75,1.55);
+\draw[dotted,line width=0.7pt] (0.8,-0.25) .. controls (1.2,0.0) and (1.25,0.35) .. (1.55,0.45) .. controls (1.85,0.55) and (1.95,0.85) .. (2.25,0.9) .. controls (2.5,0.95) and (2.55,1.2) .. (3.0,1.3);
+\fill (1.65,-0.55) circle (1.3pt);
+\node[below] at (1.65,-0.55) {$A$};
+\end{tikzpicture}
+\end{center}
+\gap{-2.5mm}
+\noindent 这样画的理由：\answerline[8.4cm]。

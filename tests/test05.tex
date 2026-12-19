@@ -1,0 +1,208 @@
+\testhead{第三单元形成性测评（一）}
+
+% ---------- 局部插图（全部用 TikZ 矢量绘制） ----------
+\newcommand{\toytruck}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt,line join=round]
+\draw[fill=white] (5,2.2) circle (1.8);
+\draw (5,2.2) circle (0.7);
+\draw[fill=white] (15,2.2) circle (1.8);
+\draw (15,2.2) circle (0.7);
+\draw[rounded corners=0.8mm] (0.8,3.2) -- (18.5,3.2) -- (18.5,8.2) -- (0.8,8.2) -- cycle;
+\draw[rounded corners=0.8mm] (2.2,8.2) -- (3.2,12.2) -- (17.6,12.2) -- (18.5,8.2);
+\draw[rounded corners=0.4mm] (3.7,8.6) -- (4.4,11.4) -- (7.0,11.4) -- (7.0,8.6) -- cycle;
+\draw[rounded corners=0.4mm] (7.8,8.6) rectangle (11.3,11.4);
+\draw[rounded corners=0.4mm] (12.1,8.6) rectangle (15.6,11.4);
+\draw (7.4,3.3) -- (7.4,8.1);
+\draw[rounded corners=0.3mm] (0.4,3.6) -- (0.4,5.2) -- (1.2,5.2);
+\fill (1.0,5.5) circle (0.35);
+\end{tikzpicture}}
+\newcommand{\dresspic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt,line join=round]
+\draw[rounded corners=1mm] (8.8,12.2) .. controls (5.5,9.2) and (1.2,5.0) .. (2.0,1.2) -- (18.0,1.2) .. controls (18.8,5.0) and (14.5,9.2) .. (11.2,12.2) -- cycle;
+\draw[rounded corners=0.6mm] (8.8,12.2) -- (7.6,16.2) -- (9.2,16.2) .. controls (9.6,15.2) and (10.4,15.2) .. (10.8,16.2) -- (12.4,16.2) -- (11.2,12.2);
+\draw (10.0,12.1) -- (10.0,15.0);
+\fill (10.0,12.8) circle (0.35);
+\fill (10.0,13.6) circle (0.35);
+\fill (10.0,14.4) circle (0.35);
+\draw (9.4,16.9) ellipse [x radius=1.6mm,y radius=1.0mm,rotate=25];
+\draw (10.6,16.9) ellipse [x radius=1.6mm,y radius=1.0mm,rotate=-25];
+\fill (10.0,16.8) circle (0.7);
+\draw (6.6,8.6) -- (4.2,1.5);
+\draw (8.9,8.9) -- (8.0,1.5);
+\draw (11.1,8.9) -- (12.0,1.5);
+\draw (13.4,8.6) -- (15.8,1.5);
+\end{tikzpicture}}
+\newcommand{\soccerpic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt]
+\draw[line width=0.5pt] (0,0) circle (8.5);
+\begin{scope}
+\clip (0,0) circle (8.5);
+\node[regular polygon,regular polygon sides=5,minimum size=5.2mm,rotate=18,fill=black,inner sep=0pt] at (0,0) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=54,fill=black,inner sep=0pt] at (90:7.7) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=126,fill=black,inner sep=0pt] at (18:7.7) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=198,fill=black,inner sep=0pt] at (162:7.7) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=270,fill=black,inner sep=0pt] at (234:7.7) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=342,fill=black,inner sep=0pt] at (306:7.7) {};
+\draw[line width=0.35pt] (0,0) ++(72:5.5) -- ++(90:5);
+\draw[line width=0.35pt] (0,0) ++(144:5.5) -- ++(162:5);
+\draw[line width=0.35pt] (0,0) ++(216:5.5) -- ++(234:5);
+\draw[line width=0.35pt] (0,0) ++(288:5.5) -- ++(306:5);
+\draw[line width=0.35pt] (0,0) ++(0:5.5) -- ++(18:5);
+\end{scope}
+\draw[line width=0.5pt] (0,0) circle (8.5);
+\end{tikzpicture}}
+\newcommand{\teddypic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt,line join=round]
+\draw[fill=white] (-5.8,8.2) ellipse [x radius=2.4mm,y radius=1.5mm,rotate=-35];
+\draw[fill=white] (5.8,8.2) ellipse [x radius=2.4mm,y radius=1.5mm,rotate=35];
+\draw[fill=white] (-3.0,2.6) ellipse [x radius=2.6mm,y radius=2.8mm,rotate=15];
+\draw[fill=white] (3.0,2.6) ellipse [x radius=2.6mm,y radius=2.8mm,rotate=-15];
+\draw[fill=white] (0,6.6) ellipse [x radius=4.0mm,y radius=4.8mm];
+\draw[fill=white] (-4.6,14.6) circle (1.8);
+\draw[fill=white] (4.6,14.6) circle (1.8);
+\draw[fill=white] (-4.6,14.6) circle (0.8);
+\draw[fill=white] (4.6,14.6) circle (0.8);
+\draw[fill=white] (0,12.2) circle (4.2);
+\draw[fill=white] (0,10.9) ellipse [x radius=2.2mm,y radius=1.7mm];
+\fill (0,11.7) ellipse [x radius=0.8mm,y radius=0.55mm];
+\draw (0,11.1) -- (0,10.4);
+\draw (0,10.4) .. controls (-0.8,9.8) and (-1.2,10.4) .. (-1.4,10.6);
+\draw (0,10.4) .. controls (0.8,9.8) and (1.2,10.4) .. (1.4,10.6);
+\fill (-1.6,12.9) circle (0.4);
+\fill (1.6,12.9) circle (0.4);
+\draw[fill=gray!20] (0,5.4) ellipse [x radius=2.3mm,y radius=2.6mm];
+\draw[fill=white] (-3.0,2.0) ellipse [x radius=1.3mm,y radius=1.4mm];
+\draw[fill=white] (3.0,2.0) ellipse [x radius=1.3mm,y radius=1.4mm];
+\end{tikzpicture}}
+\newcommand{\busscenepic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt,line join=round]
+\draw (0,0) rectangle (52,27);
+\begin{scope}
+\clip (0,0) rectangle (52,27);
+% 背景建筑
+\fill[gray!25] (1,16) rectangle (9,27);
+\fill[gray!18] (10,14) rectangle (17,27);
+\fill[gray!25] (40,15) rectangle (51,27);
+\draw[white,line width=0.6pt] (2.5,18) -- (2.5,25); \draw[white,line width=0.6pt] (5,18) -- (5,25);
+\draw[white,line width=0.6pt] (7,18) -- (7,25); \draw[white,line width=0.6pt] (12,16) -- (12,25);
+\draw[white,line width=0.6pt] (15,16) -- (15,25); \draw[white,line width=0.6pt] (42,17) -- (42,25);
+\draw[white,line width=0.6pt] (46,17) -- (46,25); \draw[white,line width=0.6pt] (49,17) -- (49,25);
+% 路面
+\fill[gray!12] (0,0) -- (52,0) -- (37,16) -- (18,16) -- cycle;
+\draw (0,0) -- (18,16);
+\draw (52,0) -- (37,16);
+\draw[dashed,line width=0.3pt] (27,2) -- (27.5,7);
+\draw[dashed,line width=0.3pt] (28,8.5) -- (28.5,14);
+% 距离牌
+\draw[rounded corners=0.6mm,fill=white] (28.5,17) rectangle (50.5,25.5);
+\draw (30,17) -- (28,15.2) -- (33,17);
+\node[align=center,font=\fontsize{6}{7.2}\selectfont] at (39.5,21.2) {距北京240千米\\距天津335千米};
+% 大客车
+\draw[rounded corners=1mm,fill=white] (24,3.5) -- (46.5,3.5) -- (46.5,14.5) -- (29.5,14.5) -- (24,11.2) -- cycle;
+\draw[rounded corners=0.4mm] (24.8,10.7) -- (28.9,10.7) -- (28.9,13.8) -- (25.6,13.8) -- cycle;
+\draw[rounded corners=0.4mm] (30.0,10.7) rectangle (34.5,13.8);
+\draw[rounded corners=0.4mm] (35.6,10.7) rectangle (40.1,13.8);
+\draw[rounded corners=0.4mm] (41.2,10.7) rectangle (45.7,13.8);
+\draw (29.4,4.1) -- (29.4,10.6);
+\draw (40.6,4.1) -- (40.6,10.6);
+\draw[fill=white] (29.5,3.5) circle (2.0); \draw (29.5,3.5) circle (0.8);
+\draw[fill=white] (42.0,3.5) circle (2.0); \draw (42.0,3.5) circle (0.8);
+\fill (24.7,5.2) circle (0.35);
+% 小汽车
+\draw[rounded corners=0.7mm,fill=white] (8,4.2) -- (16,4.2) -- (16,7.0) -- (13.4,7.0) -- (11.8,8.8) -- (9.6,8.8) -- (8,7.0) -- cycle;
+\draw[fill=white] (8.6,4.2) circle (1.1); \draw (8.6,4.2) circle (0.45);
+\draw[fill=white] (14.8,4.2) circle (1.1); \draw (14.8,4.2) circle (0.45);
+\draw (10.0,7.0) -- (13.2,7.0);
+\end{scope}
+\draw (0,0) rectangle (52,27);
+\end{tikzpicture}}
+\newcommand{\volleypic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt]
+\draw[line width=0.45pt] (0,0) circle (5.5);
+\begin{scope}
+\clip (0,0) circle (5.5);
+\fill[gray!30] (-6,1.5) .. controls (-2,4.2) and (1.5,3.6) .. (6,0.8) -- (6,-1.0) .. controls (1.5,1.8) and (-2,2.4) .. (-6,-0.3) -- cycle;
+\fill[gray!70] (-6,-1.6) .. controls (-2,0.9) and (1.5,0.2) .. (6,-2.6) -- (6,-4.2) .. controls (1.5,-1.5) and (-2,-0.8) .. (-6,-3.3) -- cycle;
+\fill[gray!30] (-6,-4.6) .. controls (-2,-2.4) and (1.5,-3.1) .. (6,-5.2) -- (6,-7) -- (-6,-7) -- cycle;
+\draw[line width=0.3pt] (-2.7,6) .. controls (-1.0,2.5) and (-1.6,-1) .. (-3.4,-6);
+\draw[line width=0.3pt] (2.7,6) .. controls (1.0,2.5) and (1.6,-1) .. (3.4,-6);
+\draw[line width=0.3pt] (-5.6,0.2) .. controls (-2.5,-0.3) and (2.5,-1.0) .. (5.6,-2.8);
+\draw[line width=0.3pt] (-5.6,-3.6) .. controls (-2.5,-1.8) and (2.5,-2.4) .. (5.6,-4.8);
+\end{scope}
+\draw[line width=0.45pt] (0,0) circle (5.5);
+\node[anchor=north,font=\small] at (0,-6.3) {售价：99元};
+\end{tikzpicture}}
+
+\sechead{一、细心填写。（每空2分，共28分）}
+\q{1.}{一盒积木玩具售价198元，可以写成\parenblankw{1.0cm}，读作\parenblankw{2.1cm}。}
+\subq{蜜蜂每分钟飞行约500米，可以写成\parenblankw{1.0cm}，读作\parenblankw{2.1cm}。}
+\q{2.}{《环球科学》杂志每月一期，每期售价30元。}
+\subq{文文订购一年需要\parenblankw{0.9cm}元。}
+\subq{根据题意，解决问题所用的数量关系式是\parenblankw{2.6cm}。}
+\q{3.}{洲际导弹2秒飞行16千米，平均每秒飞行\parenblankw{0.9cm}千米。根据题意，解决问题所用的数量关系式是\parenblankw{2.6cm}。}
+\q{4.}{甲、乙两地相距320千米，汽车从甲地开往乙地，2小时行驶了128千米。照这样计算，行驶完全程还需要\parenblankw{0.9cm}小时。}
+\q{5.}{甲、乙两个修路队共同修一段公路，甲队每天修路280米，乙队每天修路320米，15天完工。甲队一共修了\parenblankw{0.9cm}米，乙队一共修了\parenblankw{0.9cm}米，甲队比乙队少修\parenblankw{0.9cm}米，这段公路长为\parenblankw{0.9cm}米。}
+\q{6.}{小刚驾驶汽车2小时行驶了220千米。照这样计算，他6小时可以行驶\parenblankw{0.9cm}千米。}
+
+\sechead{二、对号入座。（将正确答案的序号填在括号里。每题2分，共14分）}
+\tq{1.}{两车从甲、乙两地同时出发，相向而行。相遇时，两车的\parenblankw{0.9cm}。}
+\choices{\hspace*{1.65em}A.速度相同\qquad B.所行距离相同\qquad C.所用时间相同}
+\tq{2.}{两艘轮船从相距480千米的两地同时出发，相向而行。甲船平均每小时航行35千米，乙船平均每小时航行55千米，5小时后它们\parenblankw{0.9cm}。}
+\choices{\hspace*{1.65em}A.正好相遇\qquad B.相距450千米\qquad C.相距30千米}
+\tq{3.}{某爱心组织捐赠棉衣给福利院，每包棉衣的快递费是40元。王阿姨付给快递员400元钱，找回80元。求一共邮寄了多少包棉衣。下面列出的算式正确的是\parenblankw{0.9cm}。}
+\choices{\hspace*{1.65em}A.\,$400-80\div40$\qquad B.\,$(400-80)\div40$\qquad C.\,$80-400\div40$}
+
+\newpage
+
+\tq{4.}{两地相距300千米，货车和客车同时从两地出发，相向而行。货车的速度是45千米/时，客车的速度是55千米/时。相遇时，货车行驶了\parenblankw{0.9cm}千米。}
+\choices{\hspace*{1.65em}A.135\qquad B.165\qquad C.45}
+\tq{5.}{甲、乙两地相距150千米，一辆汽车从甲地开往乙地，行驶了3小时后，离乙地还有15千米。这辆汽车平均每小时行驶\parenblankw{0.9cm}千米。}
+\choices{\hspace*{1.65em}A.50\qquad B.35\qquad C.45}
+\tq{6.}{两艘轮船从同一港口同时出发，同向而行。甲船平均每小时航行35千米，乙船平均每小时航行45千米，6小时后它们\parenblankw{0.9cm}。}
+\choices{\hspace*{1.65em}A.正好相遇\qquad B.相距60千米\qquad C.相距480千米}
+\tq{7.}{甲款笔记本每本售价3元，乙款笔记本每本售价2元。赵老师用100元买30本笔记本，最多还剩\parenblankw{0.9cm}元。}
+\choices{\hspace*{1.65em}A.10\qquad B.40\qquad C.95}
+
+\sechead{三、填表。（每空3分，共12分）}
+\q{}{\vspace{-1.2mm}{\centering\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}%
+\begin{tabular}{|>{\centering\arraybackslash}m{14mm}|>{\centering\arraybackslash}m{23mm}|>{\centering\arraybackslash}m{23mm}|>{\centering\arraybackslash}m{23mm}|>{\centering\arraybackslash}m{23mm}|}
+\hline
+商品 & \toytruck & \dresspic & \soccerpic & \teddypic \\[0.4mm]
+\hline
+单价 & 28元/辆 & 42元/件 & 50元/个 & \parenblankw{0.7cm}元/个 \\
+\hline
+数量 & 20辆 & \parenblankw{0.7cm}件 & 21个 & 28个 \\
+\hline
+总价 & \parenblankw{0.7cm}元 & 504元 & \parenblankw{0.7cm}元 & 448元 \\
+\hline
+\end{tabular}}\par}
+
+\vspace*{1.2mm}
+\begingroup
+\xeCJKsetup{CJKecglue={\hskip 0.05em plus 0.05em minus 0.05em}}
+\sechead{\small 四、解决问题。（第1题10分，第2、3、4、6题每题6分，第5题12分，共46分）}
+\endgroup
+\q{1.}{(1)一辆客车的速度是60千米/时，它需要多长时间能到达北京？}
+\vspace{2.8mm}
+\noindent\hfill\busscenepic\hspace*{3mm}
+
+\newpage
+
+\noindent(2)一辆大货车的速度是45千米/时，它行驶7小时能否到达天津？
+\gap{32mm}
+\q{2.}{学校购买30套桌椅（1套桌椅含1把椅子和1张桌子），共花费了3600元。已知椅子的单价是45元，桌子的单价是多少元？}
+\gap{35.6mm}
+\q{3.}{利民商场批发了120个排球，每个排球的进价是85元，卖完这些排球后能赚多少元？}
+\vspace{2mm}
+\noindent\hfill\volleypic\hspace*{8mm}
+\gap{15mm}
+\q{4.}{某市场5个菜篮子售价120元。照这样计算，360元可以买多少个这样的菜篮子？}
+
+\newpage
+
+\q{5.}{甲、乙两列火车从A、B两车站同时相对而行，甲车平均每小时行驶130千米，乙车平均每小时行驶120千米，4小时后两车相遇。}
+\subq{(1)A、B两车站相距多少千米？（先画图整理条件和问题，再列式解答）}
+\gap{38mm}
+\subq{(2)相遇时，甲车比乙车多行驶了多少千米？}
+\gap{35mm}
+\q{6.}{两名航天员进行地面项目的训练，需向距离当前位置600米的探测目标行进。两人从同一地点同时出发，航天员甲平均每分钟前进60米，航天员乙平均每分钟前进75米，航天员甲比航天员乙晚到几分钟？}

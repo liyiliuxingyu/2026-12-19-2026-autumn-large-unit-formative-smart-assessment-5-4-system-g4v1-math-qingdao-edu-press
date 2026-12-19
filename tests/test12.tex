@@ -1,0 +1,151 @@
+\testhead{期中形成性测评（二）}
+
+% 本文件局部使用的辅助宏
+\newcommand{\qwithfig}[4]{\par\addvspace{1.0mm}\noindent\scorebox\begin{minipage}[t]{\dimexpr\linewidth-#3\relax}\vspace{0pt}\hangindent=1.65em\hangafter=1\textbf{#1}\ #2\end{minipage}\hfill\begin{minipage}[t]{#3}\vspace{0pt}#4\end{minipage}\par}
+\newcommand{\qplain}[1]{\par\addvspace{1.0mm}\noindent\scorebox\hangindent=1.65em\hangafter=1 #1\par}
+\newcommand{\optthree}[3]{\choices{\hspace*{1.65em}\makebox[0.315\linewidth][l]{#1}\makebox[0.315\linewidth][l]{#2}\makebox[0.315\linewidth][l]{#3}}\vspace{1.3mm}}
+
+\sechead{一、细心填写。（每空1分，共36分）}
+\q{1.}{路程$=$\parenblank$\times$\parenblank，速度$=$\parenblank$\div$\parenblank，时间$=$\parenblank$\div$\parenblank。根据这些数量关系，填写下表。}
+\vspace{1.2mm}
+\begin{center}
+{\renewcommand{\arraystretch}{1.32}
+\begin{tabular}{|c|c|c|c|}
+\hline
+交通工具 & 自行车 & 摩托车 & 轿车\\ \hline
+路程/千米 & 30 & 120 & \\ \hline
+时间/时 & 3 & & 4\\ \hline
+速度/（千米/时） & & 60 & 80\\ \hline
+\end{tabular}}
+\end{center}
+\vspace{0.2mm}
+\q{2.}{在\sq 里填上合适的数。}
+\vspace{1.0mm}
+{\small\noindent\hspace*{1.65em}\begin{tabular}{@{}l@{\hspace{11.5mm}}l@{}}
+$12+75=75+$\sq & $120+(280+276)=(120+$\sq$)+276$\\[3.0mm]
+$73\times24=24\times$\sq & $25\times(13\times4)=(25\times$\sq$)\times$\sq\\[3.0mm]
+$356\times3+356\times7=$\sq$\times($\sq$+$\sq$)$ & $345-27-73=345-($\sq$+$\sq$)$
+\end{tabular}\par}
+\q{3.}{解决问题常用的两种方法分别是从\parenblankw{8mm}开始分析数量关系和从\parenblankw{8mm}开始分析数量关系。}
+\q{4.}{一个三角形的两个内角的度数和是$85^\circ$，这是一个\parenblank 三角形。}
+\q{5.}{添加括号使得 $90\times54+216\div18$ 的运算顺序变为先求和，再求商，最后求积，添加括号后的算式为\parenblankw{2.6cm}。}
+\q{6.}{(1)$35\times2\times5=35\times10$，运用了\parenblank 律，用字母表示为\parenblankw{2.4cm}。}
+\subq{(2)$25\times38\times4=38\times100$，运用了\parenblank 律和\parenblank 律，用字母分别表示为\parenblankw{2.4cm}和\parenblankw{2.4cm}。}
+\qwithfig{7.}{在右图中，有\parenblankw{0.8mm}个三角形，\parenblankw{0.8mm}个平行四边形，\parenblankw{0.8mm}个梯形。}{13mm}{\centering
+\begin{tikzpicture}[scale=1.0,line width=0.45pt,x=10mm,y=10mm]
+\coordinate (A) at (0,0.95);
+\coordinate (B) at (-0.55,0);
+\coordinate (C) at (0.55,0);
+\coordinate (D) at (-0.275,0.475);
+\coordinate (E) at (0.275,0.475);
+\coordinate (F) at (0,0);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw (D) -- (E) -- (F) -- cycle;
+\end{tikzpicture}}
+
+\newpage
+\qwithfig{8.}{右图中，在直角三角形 $ABC$（单位：厘米）中，$AC$ 边上的高是\parenblankw{3mm}厘米，$BC$ 边上的高是\parenblankw{3mm}厘米。三角形\parenblankw{3mm}中\parenblankw{3mm}边上的高是 $2.4$ 厘米。}{36mm}{\raggedleft
+\begin{tikzpicture}[scale=0.80,line width=0.45pt,font=\scriptsize]
+\coordinate (B) at (0,0);
+\coordinate (A) at (0,1.55);
+\coordinate (C) at (3.3,0);
+\coordinate (D) at ($(A)!(B)!(C)$);
+\coordinate (E) at (D |- B);
+\draw (A) -- (B) -- (C) -- cycle;
+\draw[dashed] (B) -- (D);
+\draw[dashed] (D) -- (E);
+% right angle at B
+\draw (0.13,0) -- (0.13,0.13) -- (0,0.13);
+% right angle at D (between DB and DA)
+\coordinate (D1) at ($(D)!0.17cm!(B)$);
+\coordinate (D2) at ($(D)!0.17cm!(A)$);
+\draw (D1) -- ($(D1)+(D2)-(D)$) -- (D2);
+% right angle at E
+\draw ($(E)+(0.13,0)$) -- ++(0,0.13) -- ++(-0.13,0);
+\node[above left] at (A) {$A$};
+\node[below left] at (B) {$B$};
+\node[below right] at (C) {$C$};
+\node[above right] at (D) {$D$};
+\node[left] at ($(A)!0.5!(B)$) {$5$};
+\node[left] at ($(B)!0.55!(D)$) {$3$};
+\node[right] at ($(D)!0.5!(E)$) {$2.4$};
+\end{tikzpicture}}
+
+\sechead{二、对号入座。（将正确答案的序号填在括号里。每题2分，共16分）}
+\tq{1.}{等边三角形的3个内角的度数都是\parenblank。}
+\optthree{A.\,$30^\circ$}{B.\,$60^\circ$}{C.\,$180^\circ$}
+\tq{2.}{一个三角形的一个角是$55^\circ$，另外两个角的度数可能是\parenblank。}
+\optthree{A.\,$95^\circ$和$10^\circ$}{B.\,$45^\circ$和$80^\circ$}{C.\,$45^\circ$和$70^\circ$}
+\tq{3.}{一个等腰三角形的底角是$50^\circ$，它的顶角的度数是\parenblank。}
+\optthree{A.\,$40^\circ$}{B.\,$80^\circ$}{C.\,$100^\circ$}
+\tq{4.}{下列算式中，与$(120+200)\div20$计算结果相等的是\parenblank。}
+\optthree{A.\,$120\div20+200\div20$}{B.\,$120\div20+200$}{C.\,$(120+200)\times20$}
+\tq{5.}{$986-297$ 的简便算法是\parenblank。}
+\optthree{A.\,$986-300-3$}{B.\,$986-300+3$}{C.\,$986-200-97$}
+\tq{6.}{一个等腰三角形的一个底角是$45^\circ$，这个三角形是\parenblank。}
+\optthree{A.\,钝角三角形}{B.\,锐角三角形}{C.\,直角三角形}
+\tq{7.}{一个三角形的两个内角和小于$90^\circ$，它一定是\parenblank 三角形。}
+\optthree{A.\,锐角}{B.\,直角}{C.\,钝角}
+\tq{8.}{下列算式中，只有\parenblank 是正确的。}
+\choices{\hspace*{1.65em}A.\,$101\times6=100\times6+1$\\[1.2mm]
+\hspace*{1.65em}B.\,$450\div(9\times2)=450\div9\times2$\\[1.2mm]
+\hspace*{1.65em}C.\,$125\times32=125\times8\times4$}
+
+\sechead{三、脱式计算，能简算的要简算。（每题3分，共18分）}
+\choices{\hspace*{1.65em}\makebox[0.315\linewidth][l]{$88\times125$}\makebox[0.315\linewidth][l]{$371-236+129-64$}\makebox[0.315\linewidth][l]{$548-179-121$}}
+\gap{26mm}
+
+\newpage
+\noindent\hspace*{1.65em}\makebox[0.315\linewidth][l]{$65\times101$}\makebox[0.315\linewidth][l]{$460\div25\div4$}\makebox[0.315\linewidth][l]{$42\times[169-(78+35)]$}
+\gap{30mm}
+\sechead{四、巧手实践。（每图2分，共6分）}
+\qplain{在下面的点子图上分别画出一个钝角三角形、一个平行四边形、一个梯形，并画出它们的一条高。}
+\begin{center}
+\begin{tikzpicture}[x=3.5mm,y=3.5mm,line width=0.6pt]
+\draw (-0.45,-0.4) rectangle (15.45,7.4);
+\foreach \i in {0,...,15} {\foreach \j in {0,...,7} {\fill (\i,\j) circle (0.62pt);}}
+\end{tikzpicture}
+\end{center}
+\vspace{-2.5mm}
+\sechead{五、解决问题。（第1、2、4、5题每题4分，第3题8分，共24分）}
+\q{1.}{两列火车从甲、乙两地同时出发，相向而行。第一列火车平均每小时行驶168千米，第二列火车平均每小时行驶132千米，经过4小时后两列火车相遇。甲、乙两地间的铁路长多少千米？}
+\gap{28mm}
+\q{2.}{一个等腰梯形的周长是86分米，上底与下底的和是48分米。这个等腰梯形的一条腰长是多少分米？}
+\gap{30mm}
+
+\newpage
+% 货车矢量示意图
+\newcommand{\truck}[1]{\begin{tikzpicture}[x=1mm,y=1mm,scale=0.78,line width=0.5pt]
+\fill[black!80] (0.5,2.5) rectangle (30.2,3.4);
+\filldraw[fill=white,draw=black] (0,3.2) rectangle (21,11.8);
+\fill[black!78] (0,10.6) rectangle (21,11.8);
+\fill[black!78] (0,3.2) rectangle (1.2,10.6);
+\fill[black!78] (19.8,3.2) rectangle (21,10.6);
+\draw[fill=white,line width=0.4pt] (2.2,4.3) rectangle (18.8,10.0);
+\node[font=\fontsize{8}{9}\selectfont] at (10.5,7.15) {#1};
+\filldraw[fill=white,draw=black] (21.4,3.0) -- (21.4,10.6) -- (24.2,11.0) -- (27.2,11.0) -- (28.4,9.5) -- (30.2,9.0) -- (30.8,7.0) -- (30.8,3.0) -- cycle;
+\draw[fill=white,line width=0.4pt] (22.4,7.6) rectangle (24.0,10.0);
+\draw[fill=white,line width=0.4pt] (24.8,7.6) -- (27.0,7.6) -- (27.9,9.8) -- (24.8,9.8) -- cycle;
+\draw[line width=0.35pt] (24.0,3.4) -- (24.0,7.4);
+\draw[line width=0.35pt] (25.9,6.8) -- (26.6,6.8);
+\draw[line width=0.35pt] (28.4,9.0) -- (28.4,3.0);
+\draw[fill=white] (29.7,6.0) circle (0.35);
+\fill[black!80] (29.2,2.7) rectangle (31.2,3.6);
+\fill[black] (5.3,2.05) circle (2.02);
+\fill[white] (5.3,2.05) circle (1.05);
+\fill[black!80] (5.3,2.05) circle (0.35);
+\fill[black] (25.7,2.05) circle (2.02);
+\fill[white] (25.7,2.05) circle (1.05);
+\fill[black!80] (25.7,2.05) circle (0.35);
+\end{tikzpicture}}
+\q{3.}{两辆车同时运水果，分别运了15次。}
+\subq{(1)梨和苹果一共运了多少箱？}
+\vspace{1.5mm}
+{\centering\hspace*{24mm}\truck{梨36箱}\hspace{4mm}\truck{苹果34箱}\par}
+\gap{20mm}
+\subq{(2)梨比苹果多运了多少箱？}
+\gap{30mm}
+\q{4.}{一块直角三角形木板的其中一个锐角度数是另一个锐角度数的5倍。这块三角形木板中较大的锐角是多少度？}
+\gap{34mm}
+\q{5.}{实验小学进行“阳光体育大课间”活动，四年级有12个班级参加，每班排2列，每列有20人。四年级一共有多少人参加这次活动？}
+\gap{40mm}

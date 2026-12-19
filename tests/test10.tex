@@ -1,0 +1,303 @@
+\testhead{第五单元形成性测评（二）}
+\xeCJKDeclareCharClass{CJK}{"2460 -> "2473}
+
+\tikzset{
+  fig/.style={line width=0.45pt,line join=round,line cap=round},
+  scissor/.pic={
+    \draw[line width=0.3pt] (0,0) -- (0.75,-1.45);
+    \draw[line width=0.3pt] (0,0) -- (-0.75,-1.45);
+    \draw[line width=0.35pt] (0.82,-1.85) circle (0.42);
+    \draw[line width=0.35pt] (-0.82,-1.85) circle (0.42);
+    \fill[white] (0,0) circle (0.28);
+    \draw[line width=0.25pt] (0,0) circle (0.28);
+  }
+}
+\newcommand{\straw}[3]{%
+\begin{scope}[xshift=#1mm]
+  \node[anchor=east,font=\small,inner sep=1pt] at (-1,2) {#3.};
+  \draw (0,0) -- (31,0);
+  \pic at (7.75,0) {scissor};
+  \pic at (#2*2.5833,0) {scissor};
+  \draw[decorate,decoration={brace,amplitude=1.2mm}] (0,2.6) -- (7.75,2.6)
+    node[midway,above=1.2mm,font=\scriptsize] {3\,cm};
+  \draw[decorate,decoration={brace,amplitude=1.2mm,mirror}] (0,-2.6) -- (#2*2.5833,-2.6)
+    node[midway,below=1.2mm,font=\scriptsize] {#2\,cm};
+\end{scope}}
+
+\sechead{一、细心填写。（每空1分，共19分）}
+\q{1.}{一个三角形中最少有\parenblank 个锐角，最多有\parenblank 个钝角。}
+\vspace{3.9mm}
+{\xeCJKsetup{CJKecglue={}}\q{2.}{一个三角形中最大的角是$87^\circ$，按“角”分类，这个三角形是\parenblank 三角形。}\par}
+\vspace{3.6mm}
+\q{3.}{一个等腰三角形的两条边分别长 $5$ cm 和 $10$ cm，第三条边长\parenblank cm。}
+\vspace{4.3mm}
+\noindent\begin{minipage}[t]{0.69\textwidth}
+\q{4.}{将一张长方形纸按图①所示折一折，展开后沿折痕剪下一个三角形（如图②所示），剪下的三角形是\parenblank 三角形，三个角的度数分别是\parenblank 度、\parenblank 度、\parenblank 度。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.29\textwidth}
+\vspace{0.4mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\scriptsize,inner sep=1pt}]
+  \begin{scope}
+    \draw[dashed] (0,0) -- (0,6) -- (6,6);
+    \draw (0,0) -- (6,6);
+    \draw (0,0) -- (11,0) -- (11,6) -- (6,6);
+    \draw (6,0) -- (6,6);
+    \node at (5.5,-3.0) {图①};
+  \end{scope}
+  \begin{scope}[xshift=14.5mm]
+    \draw (0,0) rectangle (11.5,7);
+    \draw[dashed] (0,0) -- (7,7);
+    \pic at (1,0) {scissor};
+    \node at (5.75,-3.6) {图②};
+  \end{scope}
+\end{tikzpicture}
+\end{minipage}\par
+\q{5.}{小聪和小明都用4根小棒（有2根长6厘米，另外2根长4厘米）摆一个平行四边形，他们摆的图形的\parenblank 一定相等，是\parenblank 厘米。}
+\noindent\begin{minipage}[t]{0.70\textwidth}
+\q{6.}{在右图中，有\parenblank 个三角形，有\parenblank 个平行四边形，有\parenblank 个梯形。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.27\textwidth}
+\vspace{0.2mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (16,18) -- (32,0) -- cycle;
+  \draw (8,9) -- (24,9);
+  \draw (8,9) -- (16,0);
+  \draw (24,9) -- (16,0);
+\end{tikzpicture}
+\end{minipage}\par
+\q{7.}{把一个平行四边形框架拉成一个长方形后，它的周长\parenblank。（填“变大”“变小”或“不变”）}
+\noindent\begin{minipage}[t]{0.69\textwidth}
+\q{8.}{如右图所示，若 $AB=BC=CA$，则 $\angle 1=$\parenblank 度，$\angle 2=$\parenblank 度。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.29\textwidth}
+\vspace{0.2mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\scriptsize,inner sep=1pt}]
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (16,0);
+  \coordinate (A) at (8,13.86);
+  \coordinate (D) at (16,13.86);
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (A) -- (D) -- (C);
+  \draw (A) ++(240:2.6) arc (240:300:2.6);
+  \node at (8,8.6) {2};
+  \draw (C) ++(90:2.2) arc (90:120:2.2);
+  \node at (14.4,3.35) {1};
+  \draw (D) ++(180:1.5) -- ++(-90:1.5) -- ++(0:1.5);
+  \draw (C) ++(180:1.5) -- ++(90:1.5) -- ++(0:1.5);
+  \node[anchor=south east] at (A) {$A$};
+  \node[anchor=south west] at (D) {$D$};
+  \node[anchor=north east] at (B) {$B$};
+  \node[anchor=north west] at (C) {$C$};
+\end{tikzpicture}
+\end{minipage}\par
+\q{9.}{已知三角形三条边的长度分别是 $a$、$b$、$c$。比一比，在 $\bigcirc$ 里填上“$>$”“$<$”或“$=$”。}
+\choices{\hspace*{1.65em}$a+b\bigcirc c$\qquad $b+c\bigcirc a$\qquad $b\bigcirc a+c$}
+
+\newpage
+\sechead{二、对号入座。（将正确答案的序号填在括号里。每题3分，共24分）}
+\noindent\begin{minipage}[t]{0.70\textwidth}
+\tq{1.}{在右图所示的三角形中，底边 $BC$ 上的高是\parenblank。}
+\choices{\hspace*{1.65em}A.\,BD\\[0.2mm]
+\hspace*{1.65em}B.\,AE\\[0.2mm]
+\hspace*{1.65em}C.\,CF}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.28\textwidth}
+\vspace{0.2mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\scriptsize,inner sep=1pt}]
+  \coordinate (A) at (0,0);
+  \coordinate (C) at (24,0);
+  \coordinate (B) at (15,15);
+  \coordinate (D) at (15,0);
+  \coordinate (E) at (17.65,10.59);
+  \coordinate (F) at (12,12);
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw[dashed] (B) -- (D);
+  \draw[dashed] (A) -- (E);
+  \draw[dashed] (C) -- (F);
+  \draw (D) ++(90:1.4) -- ++(0:1.4) -- ++(-90:1.4);
+  \draw (E) ++(121:1.4) -- ++(211:1.4) -- ++(301:1.4);
+  \draw (F) ++(-45:1.4) -- ++(225:1.4) -- ++(135:1.4);
+  \node[anchor=north east] at (A) {$A$};
+  \node[anchor=south] at (B) {$B$};
+  \node[anchor=north west] at (C) {$C$};
+  \node[anchor=north] at (D) {$D$};
+  \node[anchor=west] at (E) {$E$};
+  \node[anchor=south east] at (F) {$F$};
+\end{tikzpicture}
+\end{minipage}\par
+\tq{2.}{下列物品中，没有应用三角形的稳定性的是\parenblank。}
+\begin{center}
+\begin{tikzpicture}[x=0.86mm,y=0.86mm,fig,every node/.style={font=\small,inner sep=1.5pt}]
+  \node[anchor=east] at (-11,15) {A.};
+  \draw (0,0) -- (0,13);
+  \draw[line width=1.1pt] (0,27) -- (-9,13) -- (9,13) -- cycle;
+  \draw[line width=0.45pt] (0,23.2) -- (-5.2,15.2) -- (5.2,15.2) -- cycle;
+  \draw[line width=0.7pt] (-1.5,17.2) -- (-1.5,19.6) -- (-2.3,21.2);
+  \draw[line width=0.7pt] (1.5,17.2) -- (1.5,19.6) -- (2.3,21.2);
+  \begin{scope}[xshift=40mm]
+    \node[anchor=east] at (-6,15) {B.};
+    \begin{scope}
+      \clip (0,20) -- (19,23) -- (15,18) -- (-4,15) -- cycle;
+      \foreach \k in {0,...,8} {
+        \draw[line width=0.3pt] (-4+2.4*\k,14) -- (-2+2.4*\k,24);
+      }
+    \end{scope}
+    \draw (0,20) -- (19,23) -- (15,18) -- (-4,15) -- cycle;
+    \draw (-3,15.2) -- (3,-1);
+    \draw (15,18.2) -- (11,-1);
+    \draw (17,21.7) -- (6,-1);
+    \draw (-2.6,15.4) -- (8,-1);
+    \draw (0,-1) -- (16,-1);
+    \draw (1,9) -- (13,8);
+  \end{scope}
+  \begin{scope}[xshift=85mm]
+    \node[anchor=east] at (-14,15) {C.};
+    \draw (0,13) -- (-11,0);
+    \draw (0,13) -- (11,0);
+    \draw (0,13) -- (0,2);
+    \draw (-8,3.2) -- (8,3.2);
+    \draw[line width=0.7pt] (0,13) -- (0,21);
+    \draw[line width=0.5pt,rounded corners=0.5mm] (-8.5,22) rectangle (-1,27.5);
+    \draw[line width=0.5pt,rounded corners=0.5mm] (1,22) rectangle (8.5,27.5);
+    \draw (-8.5,25) -- (8.5,25);
+    \draw (-6.2,20.6) -- (-6.2,22);
+    \draw (6.2,20.6) -- (6.2,22);
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\tq{3.}{下面说法中不正确的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,钝角三角形中只有一个钝角\\[0.2mm]
+\hspace*{1.65em}B.\,任意一个三角形中最多有三个锐角\\[0.2mm]
+\hspace*{1.65em}C.\,直角三角形中可能有两个直角}
+\tq{4.}{在钝角三角形中，两个锐角的度数和\parenblank $90^\circ$。}
+\choices{\hspace*{1.65em}A.\,大于\qquad B.\,小于\qquad C.\,等于}
+\tq{5.}{从平行四边形的一条边上的一点到对边可以画\parenblank 条高。}
+\choices{\hspace*{1.65em}A.\,1\qquad B.\,2\qquad C.\,无数}
+\tq{6.}{下列图形中，不具备平行四边形特征的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,长方形\qquad B.\,正方形\qquad C.\,等腰梯形}
+\tq{7.}{一个等腰钝角三角形，它的一个底角的度数可能是\parenblank。}
+\choices{\hspace*{1.65em}A.\,$60^\circ$\qquad B.\,$45^\circ$\qquad C.\,$30^\circ$}
+\tq{8.}{小刚准备把一根长 $12$ cm 的吸管剪成 $3$ 段，再用所剪得的 $3$ 根吸管围成一个三角形。下面的三种剪法中，能使剪得的 $3$ 根吸管围成一个三角形的是\parenblank。}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \straw{0}{4}{A}
+  \straw{58}{7}{B}
+  \begin{scope}[yshift=-15.5mm]
+    \straw{0}{10}{C}
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\newpage
+\sechead{{\xeCJKsetup{CJKecglue={}}三、巧手实践。（第1、5题每题6分，第2题9分，第3、4题每题3分，共27分）}}
+\q{1.}{画出下面各图形指定底边上的高。}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (16,15) -- (32,0) -- cycle;
+  \node[font=\small] at (16,-3.2) {底};
+  \begin{scope}[xshift=42mm]
+    \draw (0,0) -- (25,0) -- (35,14) -- (10,14) -- cycle;
+    \node[font=\small] at (12.5,-3.2) {底};
+  \end{scope}
+  \begin{scope}[xshift=81mm]
+    \draw (0,0) -- (33,0) -- (26,14) -- (7,14) -- cycle;
+    \node[font=\small] at (16.5,-3.2) {底};
+  \end{scope}
+\end{tikzpicture}
+\vspace*{-3mm}
+\end{center}
+\q{2.}{在下列每组平行线上分别添加两条线段，使其首尾相接组成一个四边形，并在括号里填上组成图形的名称。}
+\begin{center}
+\begin{tabular}{@{}c@{\hspace{12mm}}c@{\hspace{12mm}}c@{}}
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (26,0);
+  \draw (4.5,10) -- (30.5,10);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (26,0);
+  \draw (4.2,10) -- (21.9,10);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (26,0);
+  \draw (0,10) -- (26,10);
+\end{tikzpicture} \\[0.2mm]
+① & ② & ③ \\[0.4mm]
+\parenblankw{1.2cm} & \parenblankw{1.2cm} & \parenblankw{1.2cm}
+\end{tabular}
+\end{center}
+\noindent\begin{minipage}[t]{0.67\textwidth}
+\q{3.}{在右边的格子图上找一点 $D$（$D$ 点在格点上），依次连接 $A$、$B$、$C$、$D$ 点组成一个梯形。想一想：符合条件的 $D$ 点的位置一共有\parenblank 个。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.30\textwidth}
+\vspace{0.2mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\small,inner sep=1pt}]
+  \draw[step=4.6mm] (0,0) grid (27.6mm,-23mm);
+  \draw (0,-23mm) -- (27.6mm,-23mm);
+  \fill (9.2mm,-4.6mm) circle (0.45mm);
+  \fill (23mm,-4.6mm) circle (0.45mm);
+  \fill (27.6mm,-18.4mm) circle (0.45mm);
+  \node[anchor=south east] at (9.2mm,-4.6mm) {$A$};
+  \node[anchor=south east] at (23mm,-4.6mm) {$B$};
+  \node[anchor=west] at (27.6mm,-18.4mm) {$C$};
+\end{tikzpicture}
+\end{minipage}\par
+\q{4.}{线段 $AB$ 的端点 $A$ 在直线 $\alpha$ 上（线段 $AB$ 与直线 $\alpha$ 不垂直），用圆规在直线 $\alpha$ 上另找一点 $C$，使三角形 $ABC$ 是等腰三角形。}
+\begin{center}\vspace*{-2.5mm}
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\small,inner sep=1pt}]
+  \draw (0,0) -- (55,0);
+  \node at (57.5,0) {$\alpha$};
+  \draw (12,0) -- (22,14);
+  \node[anchor=north] at (12,-0.4) {$A$};
+  \node[anchor=south west] at (22,14) {$B$};
+\end{tikzpicture}
+\vspace*{-4mm}
+\end{center}
+\q{5.}{把所有的三角形看作一个整体，锐角三角形、钝角三角形、直角三角形都是这个整体的一部分。请你选择合适的图表示它们之间的关系，并在图中标注出来。}
+\begin{center}\vspace*{-2mm}
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) circle (12);
+  \draw (0,0) -- (0,12);
+  \draw (0,0) -- (-10.39,-6);
+  \draw (0,0) -- (10.39,-6);
+  \node[font=\small] at (0,-16.2) {三角形};
+  \begin{scope}[xshift=50mm]
+    \draw (0,0) ellipse [x radius=15.5, y radius=11];
+    \draw (0,-1.4) ellipse [x radius=11, y radius=7.8];
+    \draw (0,-2.8) ellipse [x radius=6.4, y radius=4.1];
+    \node[font=\small] at (0,-16.2) {三角形};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+
+\newpage
+\sechead{四、解决问题。（每题6分，共30分）}
+\noindent\begin{minipage}[t]{0.72\textwidth}
+\q{1.}{小明想在下列木棍中选三根做成一个等腰三角形的风筝框架，你能求出这个风筝框架的周长吗？}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.25\textwidth}
+\vspace{0.3mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\scriptsize,inner sep=0.8pt}]
+  \draw[rounded corners=1mm] (0,16) rectangle (2.6,30);
+  \draw[rounded corners=1mm] (7.5,16) rectangle (10.1,30);
+  \draw[rounded corners=1mm] (15.2,2) rectangle (17.8,30);
+  \draw[rounded corners=1mm] (22.7,2) rectangle (25.3,30);
+  \node at (1.3,13.4) {6\,cm};
+  \node at (8.8,13.4) {6\,cm};
+  \node at (16.5,-0.6) {12\,cm};
+  \node at (24,-0.6) {12\,cm};
+\end{tikzpicture}
+\end{minipage}\par
+\gap{8mm}
+\q{2.}{一条彩带可以围成一个边长为12厘米的正方形装饰物。如果用它围成一个等边三角形的装饰物，那么这个等边三角形的边长是多少厘米？}
+\gap{19mm}
+\q{3.}{一个平行四边形相框的一条边长为12厘米，它的邻边比这条边少2厘米。这个平行四边形相框的周长是多少厘米？}
+\gap{20mm}
+\q{4.}{红领巾的形状是一个等腰三角形，它的顶角是底角的4倍。红领巾的底角和顶角分别是多少度？}
+\gap{20mm}
+\q{5.}{用一根216厘米长的铁丝正好可以围成一个等腰梯形。这个等腰梯形的上底长32厘米，下底长64厘米。它的一条腰长是多少厘米？}

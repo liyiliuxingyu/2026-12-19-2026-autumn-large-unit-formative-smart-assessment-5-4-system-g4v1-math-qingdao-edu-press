@@ -1,0 +1,46 @@
+\input{answers_preamble}
+\newtcolorbox{answersolution}{%
+  breakable, enhanced, colback=black!2, colframe=black!18,
+  boxrule=0.25pt, arc=1mm, left=1.8mm, right=1.8mm,
+  top=1mm, bottom=1mm, before skip=1mm, after skip=2mm,
+  fontupper=\normalsize
+}
+\fancypagestyle{inlinebook}{%
+  \fancyhf{}%
+  \fancyhead[L]{\small 数学\quad 四年级\quad 上册}%
+  \fancyhead[R]{\small 题目与参考答案及解析}%
+  \fancyfoot[C]{\small 第 \thepage 页}%
+  \renewcommand{\headrulewidth}{0.3pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+}
+\pagestyle{inlinebook}
+\newcommand{\interleavedchapter}[2]{%
+  \clearpage
+  \phantomsection
+  \addcontentsline{toc}{section}{第#1套\quad #2\quad（逐题）}%
+  \begin{center}
+    {\Large\bfseries 第#1套\quad #2}\par\vspace{1.2mm}
+    {\large\bfseries 题目与参考答案及解析}\par\vspace{0.8mm}
+    {\small 建议作答时长：40分钟\quad 满分：100分}
+  \end{center}
+  \vspace{1mm}
+}
+\newcommand{\QSTARTVIII}{}
+\newcommand{\scorebox}{}
+\newcommand{\tfbox}{}
+\newcommand{\q}[2]{\par\addvspace{1.2mm}\noindent\textbf{#1}\ #2\par}
+\newcommand{\tq}[2]{\par\addvspace{1.2mm}\noindent\textbf{#1}\ #2\par}
+\newcommand{\subq}[1]{\par\noindent\hangindent=1.5em\hangafter=1\hspace*{1.65em}#1\par}
+\newcommand{\sechead}[1]{\par\addvspace{1.8mm}\noindent\textbf{#1}\par\vspace{0.5mm}}
+\newcommand{\choices}[1]{\par\noindent#1\par}
+\newcommand{\gap}[1]{\par\vspace{1mm}}
+\newcommand{\blankpar}{\par}
+\newcommand{\answerline}[1][2.2cm]{\underline{\hspace{#1}}}
+\newcommand{\studentidgrid}{\tikz[baseline=(current bounding box.south)]{\foreach \i in {0,...,9}{\draw (\i*3.2mm,0) rectangle ++(3.2mm,4.6mm);}}}
+\newcommand{\testhead}[1]{\begin{center}{\fontsize{18}{22}\selectfont\bfseries #1}\par\vspace{1.2mm}{\small 建议作答时长：40分钟\quad 满分：100分}\end{center}}
+\newcommand{\answers}[1]{\par\noindent#1\par}
+\newcommand{\parenblank}{（\hspace{1.6em}）}
+\newcommand{\parenblankw}[1]{（\hspace{#1}）}
+\newcommand{\sq}{\tikz[baseline=-0.6ex]{\draw (0,0) rectangle (4.2mm,3.2mm);}}
+\newcommand{\bigsq}{\tikz[baseline=-0.6ex]{\draw (0,0) rectangle (7mm,4.5mm);}}
+\newcommand{\keyword}[1]{\textbf{#1}}

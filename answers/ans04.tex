@@ -1,0 +1,169 @@
+\answerchapter{4}{第二单元形成性测评（二）}
+
+\answerpart{一、细心填写。（每空2分，共26分）}
+\ansitem{1.}{线段；垂线段。\\
+\answernote{解析：两点之间所有连线中线段最短；从直线外一点到这条直线所画的线段中，垂线段最短。}}
+
+\ansitem{2.}{垂直；$90$。\\
+\answernote{解析：直角三角板的两条短边是夹直角的两条直角边，它们互相垂直，夹角是 $90^\circ$。}}
+
+\ansitem{3.}{平行；垂直。\\
+\answernote{解析：马路上的斑马线方向相同且不相交，互相平行；单杠的横杠与竖杠相交成直角，互相垂直。}}
+
+\ansitem{4.}{相交。\\
+\answernote{解析：在同一平面内，两条直线的位置关系只有相交和平行两种，不平行就一定相交。}}
+
+\ansitem{5.}{互相垂直。\\
+\answernote{解析：两条虚线所夹的角是 $180^\circ-40^\circ-50^\circ=90^\circ$，所以两条虚线互相垂直。}}
+
+\ansitem{6.}{点到直线的距离。\\
+\answernote{解析：从直线外一点到这条直线所画垂线段的长度，叫作点到直线的距离。}}
+
+\ansitem{7.}{$7$；两点之间线段最短。\\
+\answernote{解析：$A$、$B$、$C$ 三点在同一条直线上，沿线段 $AC$ 走最近，$AC=3+4=7$（米）；走其他弧线的路程都比线段 $AC$ 长。}}
+
+\ansitem{8.}{$8$；$6$。\\
+\answernote{解析：图中 $\angle A=90^\circ$，$AB\perp AC$。$B$ 点到 $AC$ 的垂线段是 $BA$，长 $8$ 厘米；$C$ 点到 $AB$ 的垂线段是 $CA$，长 $6$ 厘米。}}
+
+\answerpart{二、对号入座。（将正确答案的序号填在括号里。每题2分，共14分）}
+\ansitem{1.}{A。\\
+\answernote{解析：A中两条直线方向相同、不相交，互相平行；B中两条直线相交；C中两条直线互相垂直。}}
+
+\ansitem{2.}{C。\\
+\answernote{解析：一条已知直线的平行线有无数条；过直线外一点画已知直线的平行线才只有一条。}}
+
+\ansitem{3.}{A；B。\\
+\answernote{解析：沿同一方向对折两次，两条折痕方向相同，互相平行；沿不同方向（互相垂直的两个方向）对折两次，两条折痕互相垂直。}}
+
+\ansitem{4.}{C。\\
+\answernote{解析：立定跳远的成绩是落地点到起跳线的垂直距离，利用的是点到直线的距离的原理。}}
+
+\ansitem{5.}{C。\\
+\answernote{解析：两条平行线之间的距离处处相等，所以夹在平行线之间的三条垂线段长度相等，即 $a=b=c$。}}
+
+\ansitem{6.}{C。\\
+\answernote{解析：正方形四个顶点处各有 $1$ 组互相垂直的线段，共 $4$ 组；两条对角线相交成直角，是 $1$ 组；中间的竖线与底边垂直，是 $1$ 组。共 $4+1+1=6$（组）。}}
+
+\ansitem{7.}{C。\\
+\answernote{解析：A错，必须强调“在同一平面内”；B错，下午3时30分时针与分针的夹角是 $75^\circ$，不垂直；C正确，过直线外一点可以画一条已知直线的平行线。}}
+
+\answerpart{三、巧手实践。（第1、4题每题6分，第2题8分，第3题12分，共32分）}
+\ansitem{1.}{画法示例（图中 $b$、$c$ 为所画的平行线）：
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+\draw (0,0)--(5.2,0);
+\node[right] at (5.2,0) {$a$};
+\draw (0,0.85)--(5.2,0.85);
+\node[right] at (5.2,0.85) {$b$};
+\draw (0,-0.85)--(5.2,-0.85);
+\node[right] at (5.2,-0.85) {$c$};
+\end{tikzpicture}
+\end{center}
+我发现：直线 $b$ 和直线 $c$ 互相平行。\\
+\answernote{解析：在同一平面内，平行于同一条直线的两条直线互相平行。}}
+
+\ansitem{2.}{画法示例（图中 $b$、$c$、$d$ 为所画的三条垂线）：
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+\draw (0,0)--(5.8,0);
+\node[right] at (5.8,0) {$a$};
+\foreach \x/\lab in {1/b,2.9/c,4.8/d}{
+  \draw (\x,0)--(\x,1.7);
+  \node[above] at (\x,1.7) {$\lab$};
+  \draw (\x,0)--(\x+0.18,0)--(\x+0.18,0.18)--(\x,0.18);
+}
+\end{tikzpicture}
+\end{center}
+我发现：三条垂线 $b$、$c$、$d$ 互相平行。\\
+\answernote{解析：同一平面内，垂直于同一条直线的两条直线互相平行，所以 $b$、$c$、$d$ 两两平行。}}
+
+\ansitem{3.}{画法示例（图中虚线为所画的直线）：
+\begin{center}
+\begin{tikzpicture}[scale=0.92,every node/.style={font=\small}]
+\draw[dashed] (0,-1.4)--(0,1.4);
+\coordinate (L) at (-1.1,0);
+\draw (L)--($(L)+(142:1.85)$);
+\draw (L)--($(L)+(218:1.85)$);
+\draw ($(L)+(142:0.42)$) arc[start angle=142,end angle=218,radius=0.42];
+\node at ($(L)+(180:0.62)$) {$a$};
+\coordinate (A) at ($(L)+(-1.28,-0.08)$);
+\fill (A) circle (1.2pt);
+\node[below] at (A) {$A$};
+\draw[dashed] (A)--($(A)+(142:1.3)$);
+\draw[dashed] (A)--($(A)+(218:1.3)$);
+\draw[dashed] (A)--($(A)+(322:0.85)$);
+\draw[dashed] (A)--($(A)+(38:0.85)$);
+\coordinate (R) at (1.1,0);
+\draw (R)--($(R)+(38:1.85)$);
+\draw (R)--($(R)+(-38:1.85)$);
+\draw ($(R)+(38:0.42)$) arc[start angle=38,end angle=-38,radius=0.42];
+\node at ($(R)+(0:0.62)$) {$b$};
+\coordinate (B) at ($(R)+(1.36,-0.08)$);
+\fill (B) circle (1.2pt);
+\node[right] at (B) {$B$};
+\coordinate (F1) at (1.9057,0.6295);
+\coordinate (F2) at (1.9833,-0.6901);
+\draw[dashed] (B)--(F1);
+\draw[dashed] (B)--(F2);
+\draw ($(F1)+(38:0.14)$) -- ($(F1)+(38:0.14)+(-52:0.14)$) -- ($(F1)+(-52:0.14)$);
+\draw ($(F2)+(-38:0.14)$) -- ($(F2)+(-38:0.14)+(52:0.14)$) -- ($(F2)+(52:0.14)$);
+\end{tikzpicture}
+\end{center}
+\answernote{画法：用三角板和平移法过 $A$ 点分别画角 $a$ 两条边的平行线；用三角板的直角过 $B$ 点分别画角 $b$ 两条边的垂线。}}
+
+\ansitem{4.}{画法示例（图中较粗的边是题目给出的边）：
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+\draw[line width=1.1pt] (0,0)--(3.5,0);
+\draw (0,0)--(0,3.5)--(3.5,3.5)--(3.5,0);
+\draw (0,0.24)--(0.24,0.24)--(0.24,0);
+\draw (3.5,0.24)--(3.26,0.24)--(3.26,0);
+\end{tikzpicture}
+\end{center}
+\answernote{画法：过已知这条边的两个端点分别画它的垂线，在两条垂线上截取与已知边同样长的线段，再把两个端点连接起来，就画成了一个正方形。}}
+
+\answerpart{四、解决问题。（第1题12分，第2题10分，第3题6分，共28分）}
+\ansitem{1.}{（1）$a$ 与 $d$ 互相平行。\\
+（2）$a$ 与 $b$、$a$ 与 $c$、$b$ 与 $c$、$c$ 与 $d$ 互相垂直。\\
+（3）$b$ 与 $d$ 既不相交，也不平行。\\
+\answernote{解析：长方体的每个面都是长方形，同一面内相邻的两条棱互相垂直。$a$ 和 $d$ 是前面上相对的两条棱，互相平行；在下面上 $a$ 与 $b$ 垂直，在右面上 $b$ 与 $c$ 垂直，在前面上 $a$ 与 $c$、$c$ 与 $d$ 分别垂直；$b$ 与 $d$ 不在长方体的同一个面上，既不相交，也不平行。}}
+
+\ansitem{2.}{补画后的道路图示例（图中虚线为补画的两条道路）：
+\begin{center}
+\begin{tikzpicture}[x=1.3cm,y=1cm,every node/.style={font=\small}]
+\draw (0,1.45)--(4.6,1.85);
+\draw (2.0,2.8)--(3.35,0.8);
+\draw[dashed] (-0.25,2.567)--(4.55,2.984);
+\draw[dashed] (0.15,-0.104)--(3.6,2.225);
+\node[anchor=west] at (4.68,1.95) {幸福路};
+\node[anchor=west] at (3.45,0.68) {民生路};
+\node[anchor=west] at (2.95,1.28) {龙腾广场};
+\node[anchor=east] at (0.75,2.66) {凤翔新村};
+\fill (0.82,2.66) circle (1.2pt);
+\node[anchor=east] at (1.73,1.01) {观东村};
+\fill (1.8,1.01) circle (1.2pt);
+\node[anchor=west] at (4.58,3.03) {跃北路};
+\node[anchor=west] at (3.63,2.25) {祥和路};
+\end{tikzpicture}
+\end{center}
+\answernote{解析：过凤翔新村画与幸福路平行的直线，就是跃北路；过观东村画与民生路垂直的直线，就是祥和路。}}
+
+\ansitem{3.}{画法示例（线段 $AB$ 就是最短路线，$B$ 为垂足）：
+\begin{center}
+\begin{tikzpicture}[x=1.6cm,y=1cm,every node/.style={font=\small}]
+\draw (0,0.2)--(0.55,0.75)--(0.95,1.05)--(1.55,1.55)--(1.8,1.62)--(2.45,2.15);
+\node[rotate=40] at (0.18,0.9) {河岸};
+\draw[dotted,line width=0.7pt] (0.45,-0.1) .. controls (0.9,0.1) and (0.9,0.55) .. (1.25,0.65) .. controls (1.55,0.75) and (1.6,1.1) .. (1.95,1.15) .. controls (2.25,1.2) and (2.3,1.45) .. (2.75,1.55);
+\draw[dotted,line width=0.7pt] (0.8,-0.25) .. controls (1.2,0.0) and (1.25,0.35) .. (1.55,0.45) .. controls (1.85,0.55) and (1.95,0.85) .. (2.25,0.9) .. controls (2.5,0.95) and (2.55,1.2) .. (3.0,1.3);
+\fill (1.65,-0.55) circle (1.3pt);
+\node[below] at (1.65,-0.55) {$A$};
+\draw[line width=1pt] (1.65,-0.55)--(0.45,0.65);
+\fill (0.45,0.65) circle (1.1pt);
+\node[below left] at (0.45,0.65) {$B$};
+\begin{scope}[shift={(0.45,0.65)},rotate=-45]
+\draw (0.14,0)--(0.14,0.14)--(0,0.14);
+\end{scope}
+\end{tikzpicture}
+\end{center}
+这样画的理由：过直线外一点 $A$ 画河岸的垂线，垂线段 $AB$ 最短，即点到直线的距离最短。\\
+\answernote{解析：从直线外一点到这条直线所画的线段中，垂线段最短，所以沿垂线段 $AB$ 划行路线最短。}}

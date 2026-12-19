@@ -1,0 +1,69 @@
+\documentclass[a5paper,10pt]{article}
+\usepackage[paperwidth=148mm,paperheight=210mm,left=11mm,right=9mm,top=5mm,bottom=5mm]{geometry}
+\usepackage{xeCJK}
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\usepackage{tikz}
+\usepackage{xcolor}
+\usepackage{array}
+\usetikzlibrary{calc}
+\definecolor{guideblue}{HTML}{4A6C86}
+\definecolor{guideblue2}{HTML}{77A5C4}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\setlength{\fboxsep}{0.55mm}
+\newcommand{\okmark}{\tikz[baseline=-0.6ex]{\draw[green!45!black,line width=.7pt] (0,0) circle (2.1mm); \draw[green!45!black,line width=.8pt] (-1.2mm,-.1mm) -- (-0.35mm,-1.0mm) -- (1.2mm,.9mm);}}
+\newcommand{\badmark}{\tikz[baseline=-0.6ex]{\draw[red!70!black,line width=.7pt] (0,0) circle (2.1mm); \draw[red!70!black,line width=.8pt] (-.9mm,-.9mm) -- (.9mm,.9mm); \draw[red!70!black,line width=.8pt] (-.9mm,.9mm) -- (.9mm,-.9mm);}}
+\newcommand{\gcard}[3]{%
+  \begin{minipage}[t]{.475\linewidth}
+    \fbox{\begin{minipage}[t]{.43\linewidth}
+      \raggedright\fontsize{5.8}{6.6}\selectfont
+      \textbf{#1}\hspace{0.5em}{\normalsize #3}\par\vspace{0.4mm}
+      {\fontsize{5.0}{5.8}\selectfont #2\par}
+    \end{minipage}}
+  \end{minipage}}
+\newcommand{\grow}[6]{%
+  \noindent\gcard{#1}{#2}{#3}\hfill\gcard{#4}{#5}{#6}\par\vspace{0.35mm}}
+\newcommand{\banner}[1]{\begin{center}\begin{tikzpicture}
+  \fill[guideblue] (-24mm,-2.9mm) -- (20mm,-2.9mm) -- (23mm,0) -- (20mm,2.9mm) -- (-24mm,2.9mm) -- cycle;
+  \node[white,font=\fontsize{10.5}{12}\selectfont\bfseries] at (-1mm,0) {#1};
+\end{tikzpicture}\end{center}\vspace{-1.5mm}}
+\newcommand{\smallheading}[1]{{\fontsize{7.5}{8.6}\selectfont\bfseries #1}\par\vspace{0.3mm}}
+\begin{document}
+\thispagestyle{empty}
+\null
+\newpage
+\thispagestyle{empty}
+\begin{center}
+{\fontsize{20}{23}\selectfont\sffamily\bfseries 操作指南}\par\vspace{1mm}
+\rule{\linewidth}{0.8pt}\par\vspace{0.8mm}
+{\fontsize{6.8}{8.0}\selectfont\bfseries 请学生和老师严格按照本指南操作，否则大数据系统无法准确识别结果。}\par\vspace{0.6mm}
+\rule{\linewidth}{0.4pt}
+\end{center}
+\vspace{0.5mm}
+\banner{学生答题}
+\smallheading{第一步，填写信息}
+\grow{正确：将学校、班级、姓名填写在横线上，学号填写在方框内}{学校：××学校\ \ 班级：××班\ \ 姓名：王明\par 学号：\fbox{0\,0\,8\,8\,0\,7\,0\,1\,1\,3\,5\,5}}{\okmark}
+{错误1：学生所填学号与系统内学号不一致}{学生所填学号：0\,0\,8\,8\,0\,7\,0\,3\,1\,1\,3\,8\par 系统内学号：0\,0\,8\,8\,0\,7\,0\,1\,1\,3\,5\,5}{\badmark}
+\grow{错误2：将数字填写在方框外}{学号：0\,0\,8\,8\,0\hspace{-1mm}\raisebox{1.2mm}{7}\,1\,0\,1\,1\,3\,5\,5}{\badmark}
+{错误3：一个方框内填写多个数字}{学号：0\,0\,8\,8\,0\,7\,\fbox{0\,1\,1}\,3\,5\,5}{\badmark}
+\vspace{1mm}
+\smallheading{第二步，作答}
+\grow{正确：在规定答题区答题}{{\bfseries 二、选择。（每题2分，共14分）}\par \fbox{\small 对错}\ 1. 大于4.8且小于4.9的两位小数有（\quad）个。\par A.\,1\hspace{8mm}B.\,9\hspace{8mm}C.\,10\hspace{8mm}D.\,无数}{\okmark}
+{错误：在批改区作答}{把答案写在左侧“老师批改区”里，按错误处理。}{\badmark}
+\banner{老师批改}
+\begin{center}{\fontsize{6.8}{8.2}\selectfont 整份试卷均需批改，客观题在对错框相应位置画斜线确定对错，主观题在得分框内填写分数。}\end{center}
+\smallheading{客观题批改}
+\grow{正确：根据学生答案对错，在对应的方框上画斜线}{括号内填“C”，就在“对/错”框对应位置画斜线。}{\okmark}
+{错误1：斜线画过两个方框}{\fbox{\small 对错}\ 斜线穿过相邻两框，无法判定对错。}{\badmark}
+\grow{正确：如果学生作答正确，老师批改时可不画线}{学生答案正确时，对错框可不画线。}{\okmark}
+{错误2：未使用斜线批改}{打勾、打叉或涂黑都不能替代斜线。}{\badmark}
+\smallheading{主观题批改}
+\grow{正确：得分工整填写在试题对应的得分框内}{得分写在题干左侧对应的空白框内，不出框。}{\okmark}
+{错误1：得分未填写在对应的得分框内}{写错位置会记到别的题目上。}{\badmark}
+\grow{错误2：得分填写超出得分框线，系统无法准确识别}{得分写出框线外，系统无法准确识别。}{\badmark}
+{错误3：两个数位上的数填写在一个得分框内}{每个得分框只填一个数位。}{\badmark}
+\vfill
+
+\end{document}

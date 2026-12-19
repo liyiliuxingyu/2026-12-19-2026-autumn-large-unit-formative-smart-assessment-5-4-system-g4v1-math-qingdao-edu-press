@@ -1,0 +1,521 @@
+\newcommand{\straw}[3]{%
+\begin{scope}[xshift=#1mm]
+  \node[anchor=east,font=\small,inner sep=1pt] at (-1,2) {#3.};
+  \draw (0,0) -- (31,0);
+  \pic at (7.75,0) {scissor};
+  \pic at (#2*2.5833,0) {scissor};
+  \draw[decorate,decoration={brace,amplitude=1.2mm}] (0,2.6) -- (7.75,2.6)
+    node[midway,above=1.2mm,font=\scriptsize] {3\,cm};
+  \draw[decorate,decoration={brace,amplitude=1.2mm,mirror}] (0,-2.6) -- (#2*2.5833,-2.6)
+    node[midway,below=1.2mm,font=\scriptsize] {#2\,cm};
+\end{scope}}
+\xeCJKDeclareCharClass{CJK}{"2460 -> "2473}
+
+\tikzset{
+  fig/.style={line width=0.45pt,line join=round,line cap=round},
+  scissor/.pic={
+    \draw[line width=0.3pt] (0,0) -- (0.75,-1.45);
+    \draw[line width=0.3pt] (0,0) -- (-0.75,-1.45);
+    \draw[line width=0.35pt] (0.82,-1.85) circle (0.42);
+    \draw[line width=0.35pt] (-0.82,-1.85) circle (0.42);
+    \fill[white] (0,0) circle (0.28);
+    \draw[line width=0.25pt] (0,0) circle (0.28);
+  }
+}
+\interleavedchapter{10}{第五单元形成性测评（二）}
+\answerpart{一、细心填写。（每空1分，共19分）}
+\q{1.}{一个三角形中最少有\parenblank 个锐角，最多有\parenblank 个钝角。}
+\vspace{3.9mm}
+{\xeCJKsetup{CJKecglue={}}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$2$；$1$。\\
+\answernote{解析：三角形内角和是 $180^\circ$。一个三角形中至少有两个锐角；若是两个钝角，则两个钝角的和已经大于 $180^\circ$，所以最多只有一个钝角。}
+\end{answersolution}
+\q{2.}{一个三角形中最大的角是$87^\circ$，按“角”分类，这个三角形是\parenblank 三角形。}\par}
+\vspace{3.6mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+锐角。\\
+\answernote{解析：最大的角是 $87^\circ$，比 $90^\circ$ 小，其余两个角更小，所以三个角都是锐角。}
+\end{answersolution}
+\q{3.}{一个等腰三角形的两条边分别长 $5$ cm 和 $10$ cm，第三条边长\parenblank cm。}
+\vspace{4.3mm}
+\noindent\begin{minipage}[t]{0.69\textwidth}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$10$。\\
+\answernote{解析：等腰三角形的两条腰相等，第三条边可能是 $5$ cm 或 $10$ cm。若为 $5$ cm，则 $5+5=10$，不能围成三角形；若为 $10$ cm，则 $5+10>10$，能围成三角形。所以第三条边长 $10$ cm。}
+\end{answersolution}
+\q{4.}{将一张长方形纸按图①所示折一折，展开后沿折痕剪下一个三角形（如图②所示），剪下的三角形是\parenblank 三角形，三个角的度数分别是\parenblank 度、\parenblank 度、\parenblank 度。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.29\textwidth}
+\vspace{0.4mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\scriptsize,inner sep=1pt}]
+  \begin{scope}
+    \draw[dashed] (0,0) -- (0,6) -- (6,6);
+    \draw (0,0) -- (6,6);
+    \draw (0,0) -- (11,0) -- (11,6) -- (6,6);
+    \draw (6,0) -- (6,6);
+    \node at (5.5,-3.0) {图①};
+  \end{scope}
+  \begin{scope}[xshift=14.5mm]
+    \draw (0,0) rectangle (11.5,7);
+    \draw[dashed] (0,0) -- (7,7);
+    \pic at (1,0) {scissor};
+    \node at (5.75,-3.6) {图②};
+  \end{scope}
+\end{tikzpicture}
+\end{minipage}\par
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+等腰直角；$90^\circ$；$45^\circ$；$45^\circ$（后两个角的顺序可交换）。\\
+\answernote{解析：按原题中的图（1）折叠后，折痕是长方形一个角的平分线；展开沿折痕剪下的三角形有一个直角，且两条直角边相等。因此它是等腰直角三角形，三个角分别是 $90^\circ$、$45^\circ$、$45^\circ$。}
+\end{answersolution}
+\q{5.}{小聪和小明都用4根小棒（有2根长6厘米，另外2根长4厘米）摆一个平行四边形，他们摆的图形的\parenblank 一定相等，是\parenblank 厘米。}
+\noindent\begin{minipage}[t]{0.70\textwidth}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+周长；$20$。\\
+\answernote{解析：平行四边形的对边相等，四个小棒摆成的图形每组邻边分别是 $6$ cm 和 $4$ cm，周长都是 $(6+4)\times2=20$（cm）。拉成不同形状时，周长不变，所以周长一定相等。}
+\end{answersolution}
+\q{6.}{在右图中，有\parenblank 个三角形，有\parenblank 个平行四边形，有\parenblank 个梯形。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.27\textwidth}
+\vspace{0.2mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (16,18) -- (32,0) -- cycle;
+  \draw (8,9) -- (24,9);
+  \draw (8,9) -- (16,0);
+  \draw (24,9) -- (16,0);
+\end{tikzpicture}
+\end{minipage}\par
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$5$；$3$；$3$。\\
+\answernote{解析：图中三条中位线把大三角形分成四个小三角形，连同大三角形共有 $4+1=5$ 个三角形；由相邻两个小三角形拼成的平行四边形有 $3$ 个；只有一组对边平行的梯形有 $3$ 个。}
+\end{answersolution}
+\q{7.}{把一个平行四边形框架拉成一个长方形后，它的周长\parenblank。（填“变大”“变小”或“不变”）}
+\noindent\begin{minipage}[t]{0.69\textwidth}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+不变。\\
+\answernote{解析：把平行四边形框架拉成长方形，四条边的长度都没有变，所以周长不变。}
+\end{answersolution}
+\q{8.}{如右图所示，若 $AB=BC=CA$，则 $\angle 1=$\parenblank 度，$\angle 2=$\parenblank 度。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.29\textwidth}
+\vspace{0.2mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\scriptsize,inner sep=1pt}]
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (16,0);
+  \coordinate (A) at (8,13.86);
+  \coordinate (D) at (16,13.86);
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw (A) -- (D) -- (C);
+  \draw (A) ++(240:2.6) arc (240:300:2.6);
+  \node at (8,8.6) {2};
+  \draw (C) ++(90:2.2) arc (90:120:2.2);
+  \node at (14.4,3.35) {1};
+  \draw (D) ++(180:1.5) -- ++(-90:1.5) -- ++(0:1.5);
+  \draw (C) ++(180:1.5) -- ++(90:1.5) -- ++(0:1.5);
+  \node[anchor=south east] at (A) {$A$};
+  \node[anchor=south west] at (D) {$D$};
+  \node[anchor=north east] at (B) {$B$};
+  \node[anchor=north west] at (C) {$C$};
+\end{tikzpicture}
+\end{minipage}\par
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$30$；$60$。\\
+\answernote{解析：因为 $AB=BC=CA$，所以 $\triangle ABC$ 是等边三角形，$\angle BAC=60^\circ$，即 $\angle2=60^\circ$。图中 $CD\perp BC$，$\angle BCD=90^\circ$，而 $\angle ACB=60^\circ$，所以 $\angle1=90^\circ-60^\circ=30^\circ$。}
+\end{answersolution}
+\q{9.}{已知三角形三条边的长度分别是 $a$、$b$、$c$。比一比，在 $\bigcirc$ 里填上“$>$”“$<$”或“$=$”。}
+\choices{\hspace*{1.65em}$a+b\bigcirc c$\qquad $b+c\bigcirc a$\qquad $b\bigcirc a+c$}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$>$；$>$；$<$。\\
+\answernote{解析：三角形任意两边之和大于第三边，所以 $a+b>c$，$b+c>a$；三角形任意两边之差小于第三边，由 $a+c>b$ 可得 $b<a+c$。}
+\end{answersolution}
+\answerpart{二、对号入座。（将正确答案的序号填在括号里。每题3分，共24分）}
+\noindent\begin{minipage}[t]{0.70\textwidth}
+\tq{1.}{在右图所示的三角形中，底边 $BC$ 上的高是\parenblank。}
+\choices{\hspace*{1.65em}A.\,BD\\[0.2mm]
+\hspace*{1.65em}B.\,AE\\[0.2mm]
+\hspace*{1.65em}C.\,CF}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.28\textwidth}
+\vspace{0.2mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\scriptsize,inner sep=1pt}]
+  \coordinate (A) at (0,0);
+  \coordinate (C) at (24,0);
+  \coordinate (B) at (15,15);
+  \coordinate (D) at (15,0);
+  \coordinate (E) at (17.65,10.59);
+  \coordinate (F) at (12,12);
+  \draw (A) -- (B) -- (C) -- cycle;
+  \draw[dashed] (B) -- (D);
+  \draw[dashed] (A) -- (E);
+  \draw[dashed] (C) -- (F);
+  \draw (D) ++(90:1.4) -- ++(0:1.4) -- ++(-90:1.4);
+  \draw (E) ++(121:1.4) -- ++(211:1.4) -- ++(301:1.4);
+  \draw (F) ++(-45:1.4) -- ++(225:1.4) -- ++(135:1.4);
+  \node[anchor=north east] at (A) {$A$};
+  \node[anchor=south] at (B) {$B$};
+  \node[anchor=north west] at (C) {$C$};
+  \node[anchor=north] at (D) {$D$};
+  \node[anchor=west] at (E) {$E$};
+  \node[anchor=south east] at (F) {$F$};
+\end{tikzpicture}
+\end{minipage}\par
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：底边是 $BC$，从顶点 $A$ 向 $BC$ 作垂线，垂足为 $E$，所以 $AE$ 是 $BC$ 边上的高。$BD$ 是 $AC$ 边上的高，$CF$ 是 $AB$ 边上的高。}
+\end{answersolution}
+\tq{2.}{下列物品中，没有应用三角形的稳定性的是\parenblank。}
+\begin{center}
+\begin{tikzpicture}[x=0.86mm,y=0.86mm,fig,every node/.style={font=\small,inner sep=1.5pt}]
+  \node[anchor=east] at (-11,15) {A.};
+  \draw (0,0) -- (0,13);
+  \draw[line width=1.1pt] (0,27) -- (-9,13) -- (9,13) -- cycle;
+  \draw[line width=0.45pt] (0,23.2) -- (-5.2,15.2) -- (5.2,15.2) -- cycle;
+  \draw[line width=0.7pt] (-1.5,17.2) -- (-1.5,19.6) -- (-2.3,21.2);
+  \draw[line width=0.7pt] (1.5,17.2) -- (1.5,19.6) -- (2.3,21.2);
+  \begin{scope}[xshift=40mm]
+    \node[anchor=east] at (-6,15) {B.};
+    \begin{scope}
+      \clip (0,20) -- (19,23) -- (15,18) -- (-4,15) -- cycle;
+      \foreach \k in {0,...,8} {
+        \draw[line width=0.3pt] (-4+2.4*\k,14) -- (-2+2.4*\k,24);
+      }
+    \end{scope}
+    \draw (0,20) -- (19,23) -- (15,18) -- (-4,15) -- cycle;
+    \draw (-3,15.2) -- (3,-1);
+    \draw (15,18.2) -- (11,-1);
+    \draw (17,21.7) -- (6,-1);
+    \draw (-2.6,15.4) -- (8,-1);
+    \draw (0,-1) -- (16,-1);
+    \draw (1,9) -- (13,8);
+  \end{scope}
+  \begin{scope}[xshift=85mm]
+    \node[anchor=east] at (-14,15) {C.};
+    \draw (0,13) -- (-11,0);
+    \draw (0,13) -- (11,0);
+    \draw (0,13) -- (0,2);
+    \draw (-8,3.2) -- (8,3.2);
+    \draw[line width=0.7pt] (0,13) -- (0,21);
+    \draw[line width=0.5pt,rounded corners=0.5mm] (-8.5,22) rectangle (-1,27.5);
+    \draw[line width=0.5pt,rounded corners=0.5mm] (1,22) rectangle (8.5,27.5);
+    \draw (-8.5,25) -- (8.5,25);
+    \draw (-6.2,20.6) -- (-6.2,22);
+    \draw (6.2,20.6) -- (6.2,22);
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+A。\\
+\answernote{解析：A 是三角形交通警示牌，做成三角形主要是为了醒目，并不是用三角形支架来加固；B 的交叉支架和 C 的三脚架都利用了三角形的稳定性。}
+\end{answersolution}
+\tq{3.}{下面说法中不正确的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,钝角三角形中只有一个钝角\\[0.2mm]
+\hspace*{1.65em}B.\,任意一个三角形中最多有三个锐角\\[0.2mm]
+\hspace*{1.65em}C.\,直角三角形中可能有两个直角}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：钝角三角形中只有一个钝角，A 正确；任意三角形最多有三个锐角，B 正确；直角三角形中只能有一个直角，不可能有两个直角，C 错误。}
+\end{answersolution}
+\tq{4.}{在钝角三角形中，两个锐角的度数和\parenblank $90^\circ$。}
+\choices{\hspace*{1.65em}A.\,大于\qquad B.\,小于\qquad C.\,等于}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：钝角大于 $90^\circ$，而三角形内角和是 $180^\circ$，所以另外两个锐角的度数和小于 $180^\circ-90^\circ=90^\circ$。}
+\end{answersolution}
+\tq{5.}{从平行四边形的一条边上的一点到对边可以画\parenblank 条高。}
+\choices{\hspace*{1.65em}A.\,1\qquad B.\,2\qquad C.\,无数}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+A。\\
+\answernote{解析：从平行四边形的一条边上确定的一点向对边作垂线，垂线段只有一条，所以可以画 $1$ 条高。平行四边形有无数条高，是针对不同的点来说的。}
+\end{answersolution}
+\tq{6.}{下列图形中，不具备平行四边形特征的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,长方形\qquad B.\,正方形\qquad C.\,等腰梯形}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：长方形和正方形都有两组对边分别平行，具备平行四边形的特征；等腰梯形只有一组对边平行，不具备平行四边形的特征。}
+\end{answersolution}
+\tq{7.}{一个等腰钝角三角形，它的一个底角的度数可能是\parenblank。}
+\choices{\hspace*{1.65em}A.\,$60^\circ$\qquad B.\,$45^\circ$\qquad C.\,$30^\circ$}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：等腰钝角三角形的两个底角相等，且顶角大于 $90^\circ$，所以两个底角的和小于 $90^\circ$，每个底角小于 $45^\circ$。三个选项中只有 $30^\circ$ 符合。}
+\end{answersolution}
+\tq{8.}{小刚准备把一根长 $12$ cm 的吸管剪成 $3$ 段，再用所剪得的 $3$ 根吸管围成一个三角形。下面的三种剪法中，能使剪得的 $3$ 根吸管围成一个三角形的是\parenblank。}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \straw{0}{4}{A}
+  \straw{58}{7}{B}
+  \begin{scope}[yshift=-15.5mm]
+    \straw{0}{10}{C}
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：A 剪成 $3$ cm、$1$ cm、$8$ cm，$3+1<8$，不能围成三角形；B 剪成 $3$ cm、$4$ cm、$5$ cm，$3+4>5$，能围成三角形；C 剪成 $3$ cm、$7$ cm、$2$ cm，$3+2<7$，不能围成三角形。}
+\end{answersolution}
+\answerpart{三、巧手实践。（第1、5题每题6分，第2题9分，第3、4题每题3分，共27分）}
+\q{1.}{画出下面各图形指定底边上的高。}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (16,15) -- (32,0) -- cycle;
+  \node[font=\small] at (16,-3.2) {底};
+  \begin{scope}[xshift=42mm]
+    \draw (0,0) -- (25,0) -- (35,14) -- (10,14) -- cycle;
+    \node[font=\small] at (12.5,-3.2) {底};
+  \end{scope}
+  \begin{scope}[xshift=81mm]
+    \draw (0,0) -- (33,0) -- (26,14) -- (7,14) -- cycle;
+    \node[font=\small] at (16.5,-3.2) {底};
+  \end{scope}
+\end{tikzpicture}
+\vspace*{-3mm}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+画法如下（虚线为高，直角符号表示垂直）：
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.5pt,line join=round,line cap=round]
+  \draw (0,0)--(16,15)--(32,0)--cycle;
+  \draw[dashed] (16,15)--(16,0);
+  \draw (16,2)--(18,2)--(18,0);
+  \node[font=\small] at (16,-3.2) {底};
+  \node[font=\small] at (19,9) {高};
+  \begin{scope}[xshift=44mm]
+    \draw (0,0)--(25,0)--(35,14)--(10,14)--cycle;
+    \draw[dashed] (10,14)--(10,0);
+    \draw (10,2)--(12,2)--(12,0);
+    \node[font=\small] at (12.5,-3.2) {底};
+    \node[font=\small] at (13,8) {高};
+  \end{scope}
+  \begin{scope}[xshift=86mm]
+    \draw (0,0)--(33,0)--(26,14)--(7,14)--cycle;
+    \draw[dashed] (7,14)--(7,0);
+    \draw (7,2)--(9,2)--(9,0);
+    \node[font=\small] at (16.5,-3.2) {底};
+    \node[font=\small] at (10,8) {高};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\answernote{说明：第1个图形从三角形顶点向底边作垂线；第2、3个图形从底边所对的顶点向底边作垂线。三条高都画成虚线并标出直角符号。}
+\end{answersolution}
+\q{2.}{在下列每组平行线上分别添加两条线段，使其首尾相接组成一个四边形，并在括号里填上组成图形的名称。}
+\begin{center}
+\begin{tabular}{@{}c@{\hspace{12mm}}c@{\hspace{12mm}}c@{}}
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (26,0);
+  \draw (4.5,10) -- (30.5,10);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (26,0);
+  \draw (4.2,10) -- (21.9,10);
+\end{tikzpicture} &
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) -- (26,0);
+  \draw (0,10) -- (26,10);
+\end{tikzpicture} \\[0.2mm]
+① & ② & ③ \\[0.4mm]
+\parenblankw{1.2cm} & \parenblankw{1.2cm} & \parenblankw{1.2cm}
+\end{tabular}
+\end{center}
+\noindent\begin{minipage}[t]{0.67\textwidth}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+所组成的四边形依次是：（1）平行四边形；（2）梯形；（3）长方形。
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.5pt,line join=round,line cap=round]
+  \draw (0,0)--(26,0); \draw (4.5,10)--(30.5,10);
+  \draw[line width=1pt] (0,0)--(4.5,10); \draw[line width=1pt] (26,0)--(30.5,10);
+  \node[font=\small] at (15.25,-2.8) {(1) 平行四边形};
+  \begin{scope}[xshift=38mm]
+    \draw (0,0)--(26,0); \draw (4.2,10)--(21.9,10);
+    \draw[line width=1pt] (0,0)--(4.2,10); \draw[line width=1pt] (26,0)--(21.9,10);
+    \node[font=\small] at (13,-2.8) {(2) 梯形};
+  \end{scope}
+  \begin{scope}[xshift=74mm]
+    \draw (0,0)--(26,0); \draw (0,10)--(26,10);
+    \draw[line width=1pt] (0,0)--(0,10); \draw[line width=1pt] (26,0)--(26,10);
+    \node[font=\small] at (13,-2.8) {(3) 长方形};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\answernote{说明：粗线表示添加的两条线段。第（1）组两线段同样长，对应端点相连得到两组对边分别平行且相等的平行四边形；第（2）组上面线段短、下面线段长，连接后只有一组对边平行，是梯形；第（3）组上下线段正对且相等，连接后四个角都是直角，是长方形。}
+\end{answersolution}
+\q{3.}{在右边的格子图上找一点 $D$（$D$ 点在格点上），依次连接 $A$、$B$、$C$、$D$ 点组成一个梯形。想一想：符合条件的 $D$ 点的位置一共有\parenblank 个。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.30\textwidth}
+\vspace{0.2mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\small,inner sep=1pt}]
+  \draw[step=4.6mm] (0,0) grid (27.6mm,-23mm);
+  \draw (0,-23mm) -- (27.6mm,-23mm);
+  \fill (9.2mm,-4.6mm) circle (0.45mm);
+  \fill (23mm,-4.6mm) circle (0.45mm);
+  \fill (27.6mm,-18.4mm) circle (0.45mm);
+  \node[anchor=south east] at (9.2mm,-4.6mm) {$A$};
+  \node[anchor=south east] at (23mm,-4.6mm) {$B$};
+  \node[anchor=west] at (27.6mm,-18.4mm) {$C$};
+\end{tikzpicture}
+\end{minipage}\par
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+符合条件的 $D$ 点一共有 $5$ 个。
+\begin{center}
+\begin{tikzpicture}[x=4.6mm,y=4.6mm,line width=.4pt]
+  \draw[step=1] (0,0) grid (6,5);
+  \fill (2,4) circle (1.7pt);
+  \fill (5,4) circle (1.7pt);
+  \fill (6,1) circle (1.7pt);
+  \foreach \x in {0,1,2,4,5} {\draw[line width=.7pt] (\x,1) circle (1.7pt);}
+  \node[above left,font=\small] at (2,4) {$A$};
+  \node[above left,font=\small] at (5,4) {$B$};
+  \node[right,font=\small] at (6,1) {$C$};
+\end{tikzpicture}
+\end{center}
+\answernote{解析：因为 $AB$ 是水平方向的线段，若 $AB\parallel CD$，则 $D$ 应和 $C$ 在同一条横格线上。这条线上共有 $7$ 个格点，除去点 $C$，还要除去会使 $ABCD$ 成为平行四边形的一个点；剩下 $5$ 个格点（图中用空心圆圈标出）。若 $AD\parallel BC$，符合条件的 $D$ 点只有使图形成为平行四边形的一个，不能组成梯形。所以共有 $5$ 个。}
+\end{answersolution}
+\q{4.}{线段 $AB$ 的端点 $A$ 在直线 $\alpha$ 上（线段 $AB$ 与直线 $\alpha$ 不垂直），用圆规在直线 $\alpha$ 上另找一点 $C$，使三角形 $ABC$ 是等腰三角形。}
+\begin{center}\vspace*{-2.5mm}
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\small,inner sep=1pt}]
+  \draw (0,0) -- (55,0);
+  \node at (57.5,0) {$\alpha$};
+  \draw (12,0) -- (22,14);
+  \node[anchor=north] at (12,-0.4) {$A$};
+  \node[anchor=south west] at (22,14) {$B$};
+\end{tikzpicture}
+\vspace*{-4mm}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+作图方法如下（图中给出方法一的示例）：
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.5pt,line join=round,line cap=round]
+  \draw (0,0)--(40,0);
+  \node[font=\small] at (41.5,0.7) {$\alpha$};
+  \coordinate (A) at (12,0);
+  \coordinate (B) at (22,14);
+  \coordinate (C) at (29.2,0);
+  \draw (A)--(B)--(C)--cycle;
+  \draw[dashed] (A) ++(10:17.20465) arc (10:-10:17.20465);
+  \fill (A) circle (1.1pt); \fill (B) circle (1.1pt); \fill (C) circle (1.1pt);
+  \node[below,font=\small] at (A) {$A$};
+  \node[above,font=\small] at (B) {$B$};
+  \node[below,font=\small] at (C) {$C$};
+\end{tikzpicture}
+\end{center}
+\method{方法一}{以 $A$ 为圆心、$AB$ 长为半径画弧，与直线 $\alpha$ 相交，取其中一个交点作为 $C$，连接 $BC$，则 $AB=AC$，$\triangle ABC$ 是等腰三角形。}
+\method{方法二}{以 $B$ 为圆心、$BA$ 长为半径画弧，与直线 $\alpha$ 除点 $A$ 外还交于另一点 $C$，连接 $BC$，则 $BA=BC$，$\triangle ABC$ 是等腰三角形。}
+\method{方法三}{作线段 $AB$ 的垂直平分线，与直线 $\alpha$ 交于点 $C$，连接 $AC$、$BC$，则 $CA=CB$，$\triangle ABC$ 是等腰三角形。}
+\answernote{说明：方法一画弧时，弧与直线 $\alpha$ 通常有两个交点，任取其中一个作为 $C$ 即可；图中取的是 $A$ 右侧的交点。因为 $AB$ 与 $\alpha$ 不垂直，方法二所画的弧除点 $A$ 外还能交直线 $\alpha$ 于另一点，所以也能得到等腰三角形。三种方法任选一种按要求作图即可。}
+\end{answersolution}
+\q{5.}{把所有的三角形看作一个整体，锐角三角形、钝角三角形、直角三角形都是这个整体的一部分。请你选择合适的图表示它们之间的关系，并在图中标注出来。}
+\begin{center}\vspace*{-2mm}
+\begin{tikzpicture}[x=1mm,y=1mm,fig]
+  \draw (0,0) circle (12);
+  \draw (0,0) -- (0,12);
+  \draw (0,0) -- (-10.39,-6);
+  \draw (0,0) -- (10.39,-6);
+  \node[font=\small] at (0,-16.2) {三角形};
+  \begin{scope}[xshift=50mm]
+    \draw (0,0) ellipse [x radius=15.5, y radius=11];
+    \draw (0,-1.4) ellipse [x radius=11, y radius=7.8];
+    \draw (0,-2.8) ellipse [x radius=6.4, y radius=4.1];
+    \node[font=\small] at (0,-16.2) {三角形};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+应选左图（把圆分成三个扇形）。三个扇形分别表示锐角三角形、钝角三角形、直角三角形，标注如下：
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.5pt]
+  \draw (0,0) circle (22);
+  \draw (0,0)--(0,22);
+  \draw (0,0)--(-19.05,-11);
+  \draw (0,0)--(19.05,-11);
+  \node[align=center,font=\footnotesize] at (150:13) {锐角\\三角形};
+  \node[align=center,font=\footnotesize] at (270:13) {钝角\\三角形};
+  \node[align=center,font=\footnotesize] at (30:13) {直角\\三角形};
+  \node[font=\small] at (0,-29) {三角形};
+\end{tikzpicture}
+\end{center}
+\answernote{解析：锐角三角形、钝角三角形、直角三角形是三类不同的三角形，它们互不包含、互不重叠，合起来正好是全部三角形。左图用一个圆表示所有三角形，并把圆分成三个部分，能正确表示这种“整体与部分”的关系；右图的三个椭圆互相包含，表示的是包含关系，不合适。}
+\end{answersolution}
+\answerpart{四、解决问题。（每题6分，共30分）}
+\noindent\begin{minipage}[t]{0.72\textwidth}
+\q{1.}{小明想在下列木棍中选三根做成一个等腰三角形的风筝框架，你能求出这个风筝框架的周长吗？}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.25\textwidth}
+\vspace{0.3mm}
+\centering
+\begin{tikzpicture}[x=1mm,y=1mm,fig,every node/.style={font=\scriptsize,inner sep=0.8pt}]
+  \draw[rounded corners=1mm] (0,16) rectangle (2.6,30);
+  \draw[rounded corners=1mm] (7.5,16) rectangle (10.1,30);
+  \draw[rounded corners=1mm] (15.2,2) rectangle (17.8,30);
+  \draw[rounded corners=1mm] (22.7,2) rectangle (25.3,30);
+  \node at (1.3,13.4) {6\,cm};
+  \node at (8.8,13.4) {6\,cm};
+  \node at (16.5,-0.6) {12\,cm};
+  \node at (24,-0.6) {12\,cm};
+\end{tikzpicture}
+\end{minipage}\par
+\gap{8mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+这个风筝框架的周长是 $30$ 厘米。\\
+\answernote{解析：等腰三角形有两条腰相等。三根木棍有以下两种可能：$6$ cm、$6$ cm、$12$ cm 和 $12$ cm、$12$ cm、$6$ cm。因为 $6+6=12$，第一种不能围成三角形；$12+6>12$，第二种能围成三角形。所以三条边长是 $12$ cm、$12$ cm、$6$ cm，周长是 $12+12+6=30$（cm）。\\
+答：这个风筝框架的周长是 $30$ 厘米。}
+\end{answersolution}
+\q{2.}{一条彩带可以围成一个边长为12厘米的正方形装饰物。如果用它围成一个等边三角形的装饰物，那么这个等边三角形的边长是多少厘米？}
+\gap{19mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+这个等边三角形的边长是 $16$ 厘米。\\
+正方形装饰物的周长是 $12\times4=48$（厘米），等边三角形三条边一样长，每条边长 $48\div3=16$（厘米）。综合算式：$12\times4\div3=48\div3=16$（厘米）。\\
+\answernote{答：这个等边三角形的边长是 $16$ 厘米。}
+\end{answersolution}
+\q{3.}{一个平行四边形相框的一条边长为12厘米，它的邻边比这条边少2厘米。这个平行四边形相框的周长是多少厘米？}
+\gap{20mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+这个平行四边形相框的周长是 $44$ 厘米。\\
+邻边长 $12-2=10$（厘米），周长 $(12+10)\times2=44$（厘米）。\\
+\answernote{答：这个平行四边形相框的周长是 $44$ 厘米。}
+\end{answersolution}
+\q{4.}{红领巾的形状是一个等腰三角形，它的顶角是底角的4倍。红领巾的底角和顶角分别是多少度？}
+\gap{20mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+每个底角是 $30^\circ$，顶角是 $120^\circ$。\\
+\method{方法一（方程法）}{设一个底角是 $x^\circ$，则顶角是 $4x^\circ$。由三角形内角和是 $180^\circ$，得 $x+x+4x=180$，$6x=180$，$x=30$；$4x=4\times30=120$。所以底角是 $30^\circ$，顶角是 $120^\circ$。}
+\method{方法二（份数法）}{把每个底角看作 $1$ 份，顶角看作 $4$ 份，两个底角和一个顶角共 $1+1+4=6$ 份。每份是 $180\div6=30^\circ$，所以底角是 $30^\circ$，顶角是 $30\times4=120^\circ$。}
+\answernote{答：红领巾的每个底角是 $30^\circ$，顶角是 $120^\circ$。}
+\end{answersolution}
+\q{5.}{用一根216厘米长的铁丝正好可以围成一个等腰梯形。这个等腰梯形的上底长32厘米，下底长64厘米。它的一条腰长是多少厘米？}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+这个等腰梯形的一条腰长是 $60$ 厘米。\\
+\method{方法一（算术法）}{梯形周长减去上底和下底，剩下的就是两条腰长的和：$216-32-64=120$（厘米）。等腰梯形的两条腰相等，所以一条腰长 $120\div2=60$（厘米）。}
+\method{方法二（方程法）}{设一条腰长 $x$ 厘米。根据周长关系，得 $32+64+2x=216$，$96+2x=216$，$2x=120$，$x=60$。}
+\answernote{答：这个等腰梯形的一条腰长是 $60$ 厘米。}
+\end{answersolution}

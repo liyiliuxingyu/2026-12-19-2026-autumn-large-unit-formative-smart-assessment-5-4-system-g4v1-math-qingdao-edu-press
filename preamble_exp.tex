@@ -1,0 +1,84 @@
+\documentclass[a5paper,10pt]{article}
+\usepackage[paperwidth=148mm,paperheight=210mm,left=21.5mm,right=8mm,top=14mm,bottom=11mm,headheight=8mm,headsep=2mm,footskip=5.5mm]{geometry}
+\usepackage{xeCJK}
+\setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolSong-Bold.otf,ItalicFont=FandolKai-Regular.otf]
+\setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+\setCJKmonofont{FandolFang-Regular.otf}
+\usepackage{amsmath,amssymb}
+\usepackage{tikz}
+\usetikzlibrary{calc,positioning,arrows.meta,shapes.geometric,patterns,decorations.pathreplacing}
+\usepackage{fancyhdr}
+\usepackage{marginnote}
+\usepackage{eso-pic}
+\usepackage{array,tabularx,multicol,enumitem}
+\usepackage{graphicx,xcolor}
+\usepackage{booktabs,longtable}
+\usepackage{caption}
+\usepackage[hidelinks]{hyperref}
+\reversemarginpar
+\setlength{\marginparwidth}{12.5mm}
+\setlength{\marginparsep}{1.2mm}
+\linespread{1.25}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\fancypagestyle{test}{%
+  \fancyhf{}%
+  \renewcommand{\headrulewidth}{0pt}%
+  \renewcommand{\footrulewidth}{0pt}%
+}
+\pagestyle{test}
+\AddToShipoutPictureBG{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \draw[dashed,line width=0.3pt] ([xshift=19.3mm,yshift=-12mm]current page.north west) -- ([xshift=19.3mm,yshift=11mm]current page.south west);
+  \end{tikzpicture}}
+\AddToShipoutPictureBG{%
+  \begin{tikzpicture}[remember picture,overlay]
+    \pgfmathtruncatemacro{\bookr}{mod(\value{page}-1,4)+1}
+    \ifcase\bookr
+    \or
+      \node[anchor=north,font=\fontsize{7.5}{9}\selectfont] at ([yshift=-5.5mm]current page.north) {数学\quad 四年级\quad 上册};
+      \node[anchor=south west,font=\fontsize{5}{6}\selectfont,align=center] at ([xshift=4mm,yshift=3.5mm]current page.south west) {（请勿合\\并打分）};
+    \or
+      \node[anchor=south west,font=\fontsize{5.5}{6.5}\selectfont,align=left] at ([xshift=4mm,yshift=4mm]current page.south west) {老师批改区\\学生勿填};
+      \pgfmathtruncatemacro{\bookn}{\value{page}/2}
+      \node[draw,circle,line width=.35pt,inner sep=1.05pt,font=\fontsize{6.3}{6.8}\selectfont] at ([xshift=-10mm,yshift=6mm]current page.south east) {\bookn};
+    \or
+      \node[anchor=south west,font=\fontsize{5.5}{6.5}\selectfont,align=left] at ([xshift=4mm,yshift=4mm]current page.south west) {老师批改区\\学生勿填};
+      \pgfmathtruncatemacro{\bookn}{(\value{page}+1)/2}
+      \node[draw,circle,line width=.35pt,inner sep=1.05pt,font=\fontsize{6.3}{6.8}\selectfont] at ([xshift=10mm,yshift=6mm]current page.south west) {\bookn};
+    \fi
+  \end{tikzpicture}}
+
+\newsavebox{\qmeasurebox}
+\newlength{\qminheight}
+\newlength{\tqminheight}
+\setlength{\qminheight}{10.5mm}
+\setlength{\tqminheight}{4.5mm}
+\newcommand{\scorebox}{\llap{\raisebox{0.8ex}[0pt][0pt]{\tikz{\draw[line width=0.35pt] (0,0) rectangle (11.8mm,-9mm); \draw[dotted,line width=0.35pt] (5.9mm,0) -- (5.9mm,-9mm);}\hspace{4.2mm}}}}
+\newcommand{\tfbox}{\llap{\raisebox{0.8ex}[0pt][0pt]{\tikz{\draw[line width=0.35pt] (0,0) rectangle (11.8mm,-5.6mm); \draw[line width=0.3pt] (5.9mm,0) -- (5.9mm,-5.6mm); \node[font=\fontsize{5.6}{5.6}\selectfont] at (2.95mm,-2.8mm) {对}; \node[font=\fontsize{5.6}{5.6}\selectfont] at (8.85mm,-2.8mm) {错};}\hspace{4.2mm}}}}
+\newcommand{\q}[2]{\par\addvspace{1.0mm}\sbox{\qmeasurebox}{\parbox[t]{\linewidth}{\setlength{\parindent}{0pt}\noindent\hangindent=1.65em\hangafter=1\scorebox\textbf{#1}\ #2\par}}\noindent\usebox{\qmeasurebox}\par\dimen0=\dimexpr\qminheight-\ht\qmeasurebox-\dp\qmeasurebox\relax\ifdim\dimen0>0pt\vspace{\dimen0}\fi}
+\newcommand{\tq}[2]{\par\addvspace{1.0mm}\sbox{\qmeasurebox}{\parbox[t]{\linewidth}{\setlength{\parindent}{0pt}\noindent\hangindent=1.65em\hangafter=1\tfbox\textbf{#1}\ #2\par}}\noindent\usebox{\qmeasurebox}\par\dimen0=\dimexpr\tqminheight-\ht\qmeasurebox-\dp\qmeasurebox\relax\ifdim\dimen0>0pt\vspace{\dimen0}\fi}
+\newcommand{\subq}[1]{\par\noindent\hangindent=1.5em\hangafter=1\hspace*{1.65em}#1\par}
+\newcommand{\sechead}[1]{\par\addvspace{1.8mm}\noindent\textbf{#1}\par\vspace{0.5mm}}
+\newcommand{\choices}[1]{\par\noindent#1\par}
+\newcommand{\gap}[1]{\par\vspace*{#1}}
+\newcommand{\blankpar}{\par}
+\newcommand{\answerline}[1][2.2cm]{\underline{\hspace{#1}}}
+\newcommand{\studentidgrid}{\tikz[baseline=(current bounding box.south)]{\foreach \i in {0,...,9}{\draw (\i*3.2mm,0) rectangle ++(3.2mm,4.6mm);}}}
+\newcommand{\testhead}[1]{\begin{center}{\fontsize{18}{22}\selectfont\bfseries #1}\par\vspace{1.2mm}{\small 建议作答时长：40分钟\quad 满分：100分}\end{center}\vspace{0.5mm}%
+\noindent\begin{minipage}[t]{43mm}\small
+学校\underline{\hspace{27mm}}\par\vspace{1.0mm}
+班级\underline{\hspace{27mm}}\par\vspace{1.0mm}
+姓名\underline{\hspace{27mm}}\par
+\end{minipage}\hfill
+\begin{minipage}[t]{62mm}\small
+总分：\underline{\hspace{43mm}}\par\vspace{1.0mm}
+学号\hspace{1mm}\studentidgrid\par
+\end{minipage}\par\vspace{1.2mm}%
+\noindent{\fontsize{6}{7}\selectfont 老师批改区\quad 学生勿填}\par\vspace{0.4mm}\hrule\vspace{0.8mm}}
+\newcommand{\answers}[1]{\par\noindent#1\par}
+\newcommand{\parenblank}{（\hspace{1.6em}）}
+\newcommand{\parenblankw}[1]{（\hspace{#1}）}
+\newcommand{\sq}{\tikz[baseline=-0.6ex]{\draw (0,0) rectangle (4.2mm,3.2mm);}}
+\newcommand{\bigsq}{\tikz[baseline=-0.6ex]{\draw (0,0) rectangle (7mm,4.5mm);}}
+\newcommand{\keyword}[1]{\textbf{#1}}

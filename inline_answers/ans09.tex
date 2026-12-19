@@ -1,0 +1,363 @@
+\tikzset{tri/.style={line width=0.45pt,line join=round},
+  circ/.style={circle,draw,inner sep=0pt,minimum size=2.8mm,font=\fontsize{5}{5}\selectfont,line width=0.35pt}}
+\providecommand{\ansNineCircle}[1]{\tikz[baseline=-0.55ex]{\node[circle,draw,inner sep=0pt,minimum size=2.6mm,font=\fontsize{5.5}{6}\selectfont,line width=0.35pt]{#1};}}
+\interleavedchapter{9}{第五单元形成性测评（一）}
+\answerpart{一、细心填写。（第7、8题每空2分，其余每空1分，共24分）}
+\q{1.}{由三条\parenblankw{1.8cm}围成的图形叫作三角形。两组对边分别\parenblankw{1.8cm}的四边形叫作平行四边形。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+线段；平行。\\
+\answernote{解析：由三条线段首尾顺次相连围成的图形叫作三角形；两组对边分别平行的四边形叫作平行四边形。}
+\end{answersolution}
+\q{2.}{一个三角形的两个角的度数分别是$24^\circ$和$32^\circ$，另一个角的度数是\parenblankw{1.8cm}；按“角”分类，它是\parenblankw{1.5cm}三角形。}
+\noindent\begin{minipage}[t]{0.70\textwidth}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$124^\circ$；钝角。\\
+\answernote{解析：三角形内角和是 $180^\circ$，另一个角是 $180^\circ-24^\circ-32^\circ=124^\circ$。因为 $124^\circ>90^\circ$，所以按角分类是钝角三角形。}
+\end{answersolution}
+\q{3.}{如右图所示，一张三角形纸片被撕去了一个角，被撕去的这个角的度数是\parenblankw{1.8cm}。这张三角形纸片原来的形状按“边”分类是\parenblankw{1.5cm}三角形，按“角”分类是\parenblankw{1.5cm}三角形。}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.27\textwidth}
+\vspace{0.5mm}
+\centering
+\begin{tikzpicture}[x=1.9cm,y=1.9cm,line width=0.45pt,line join=round,line cap=round]
+\draw (0,0) -- (0.93,0.94);
+\draw (0,0) -- (1.34,0);
+\draw (0.93,0.94) -- (1.02,0.86) -- (0.95,0.78) -- (1.07,0.69) -- (0.97,0.60) -- (1.09,0.51) -- (0.99,0.42) -- (1.11,0.33) -- (1.01,0.24) -- (1.12,0.15) -- (1.05,0.08) -- (1.34,0);
+\draw (0.20,0) arc (0:45.3:0.20);
+\node at (0.33,0.10) {\footnotesize $46^\circ$};
+\draw (0.754,0.762) arc (-134.7:-66.4:0.25);
+\node at (0.86,0.66) {\footnotesize $67^\circ$};
+\end{tikzpicture}
+\end{minipage}\par
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$67^\circ$；等腰；锐角。\\
+\answernote{解析：被撕去的角是 $180^\circ-46^\circ-67^\circ=67^\circ$。原来三角形的三个角分别是 $46^\circ$、$67^\circ$、$67^\circ$，有两个角相等，所以按边分类是等腰三角形；三个角都是锐角，所以按角分类是锐角三角形。}
+\end{answersolution}
+\q{4.}{一个等腰三角形，它的其中一个底角是$50^\circ$，顶角的度数是\parenblankw{1.8cm}；按“角”分类，这是一个\parenblankw{1.5cm}三角形。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$80^\circ$；锐角。\\
+\answernote{解析：等腰三角形两个底角相等，两个底角都是 $50^\circ$，顶角是 $180^\circ-50^\circ\times2=80^\circ$。三个角都是锐角，所以是锐角三角形。}
+\end{answersolution}
+\q{5.}{在一个三角形中，最多有\parenblankw{1.5cm}个锐角，最多有\parenblankw{1.5cm}个直角，最多有\parenblankw{1.5cm}个钝角。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$3$；$1$；$1$。\\
+\answernote{解析：三角形内角和是 $180^\circ$，最多有3个锐角；如果有两个直角或两个钝角，内角和就会超过 $180^\circ$，所以最多有1个直角、1个钝角。}
+\end{answersolution}
+\q{6.}{一个三角形的两条边分别是4分米和7分米，这个三角形的第三条边一定比\parenblankw{1.5cm}分米短，一定比\parenblankw{1.5cm}分米长。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$11$；$3$。\\
+\answernote{解析：三角形任意两边之和大于第三边，任意两边之差小于第三边。第三条边比 $4+7=11$（分米）短，比 $7-4=3$（分米）长。}
+\end{answersolution}
+\q{7.}{下面的图形中，\parenblankw{1.7cm}是直角三角形，\parenblankw{1.7cm}是锐角三角形，\parenblankw{1.7cm}是钝角三角形。（填序号）}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm]
+% row 1
+\draw[tri] (2,8) -- (6.5,0) -- (18,0) -- cycle;
+\node[circ] at (10,-3.5) {1};
+\begin{scope}[xshift=24mm]
+\draw[tri] (8,11) -- (1,0) -- (15,0) -- cycle;
+\node[circ] at (8,-3.5) {2};
+\end{scope}
+\begin{scope}[xshift=48mm]
+\draw[tri] (0,11) -- (0,0) -- (12,0) -- cycle;
+\draw[tri] (0,2.6) -- (2.6,2.6) -- (2.6,0);
+\node[circ] at (6,-3.5) {3};
+\end{scope}
+\begin{scope}[xshift=72mm]
+\draw[tri] (0,11) -- (11,11) -- (0,0) -- cycle;
+\draw[tri] (0,8.4) -- (2.6,8.4) -- (2.6,11);
+\node[circ] at (5.5,-3.5) {4};
+\end{scope}
+% row 2
+\begin{scope}[yshift=-21mm]
+\draw[tri] (7,11) -- (0,0) -- (14,0) -- cycle;
+\node[circ] at (7,-3.5) {5};
+\begin{scope}[xshift=24mm]
+\draw[tri] (8,6.5) -- (0,0) -- (16,0) -- cycle;
+\node[circ] at (8,-3.5) {6};
+\end{scope}
+\begin{scope}[xshift=48mm]
+\draw[tri] (5.5,13) -- (0,0) -- (10,0) -- cycle;
+\node[circ] at (5,-3.5) {7};
+\end{scope}
+\begin{scope}[xshift=72mm]
+\draw[tri] (8,11) -- (0,0) -- (15,0) -- cycle;
+\node[circ] at (7.5,-3.5) {8};
+\end{scope}
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+\ansNineCircle{3}\ansNineCircle{4}；\ansNineCircle{2}\ansNineCircle{5}\ansNineCircle{7}\ansNineCircle{8}；\ansNineCircle{1}\ansNineCircle{6}。\\
+\answernote{解析：\ansNineCircle{3}\ansNineCircle{4}中都有直角标记，是直角三角形；\ansNineCircle{1}\ansNineCircle{6}中各有一个钝角，是钝角三角形；\ansNineCircle{2}\ansNineCircle{5}\ansNineCircle{7}\ansNineCircle{8}中三个角都是锐角，是锐角三角形。}
+\end{answersolution}
+\q{8.}{有若干根长为3厘米、2厘米和9厘米的小棒，从中选两根长度为\parenblankw{1.4cm}厘米的小棒可以和一根长度为6厘米的小棒围成一个等腰三角形。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$9$。\\
+\answernote{解析：要围成等腰三角形，选出的两根小棒应一样长。若选两根3厘米的小棒，$3+3=6$，不能围成三角形；若选两根2厘米的小棒，$2+2<6$，不能围成三角形；若选两根9厘米的小棒，$9+9>6$，$9+6>9$，能围成等腰三角形。}
+\end{answersolution}
+\q{9.}{等边三角形的三条边\parenblankw{1.8cm}，三个角\parenblankw{1.8cm}。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+相等（都相等）；相等（都相等，且都是 $60^\circ$）。
+\end{answersolution}
+\answerpart{二、对号入座。（将正确答案的序号填在括号里。每题3分，共18分）}
+\tq{1.}{一个等腰三角形的底边长5厘米，腰长6厘米，它的周长是\parenblankw{1.4cm}厘米。}
+\choices{\hspace*{1.65em}A.\,16\qquad B.\,17\qquad C.\,15}
+\vspace{1.9mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：等腰三角形的两条腰相等，周长是 $5+6+6=17$（厘米）。}
+\end{answersolution}
+\tq{2.}{梯形有\parenblankw{1.4cm}条高。}
+\choices{\hspace*{1.65em}A.\,一\qquad B.\,两\qquad C.\,无数}
+\vspace{1.9mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：梯形有一组互相平行的对边（即两条底），两条底之间可以画无数条垂线段，所以梯形有无数条高。}
+\end{answersolution}
+\tq{3.}{下面的三组线段中，不能作为三角形三边的是\parenblankw{1.4cm}。}
+\choices{\hspace*{1.65em}A.\,$1$ cm、$2$ cm、$3$ cm\\[1mm]
+\hspace*{1.65em}B.\,$6$ cm、$7$ cm、$8$ cm\\[1mm]
+\hspace*{1.65em}C.\,$3$ cm、$4$ cm、$5$ cm}
+\vspace{1.9mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+A。\\
+\answernote{解析：选项中 $1+2=3$，不满足“三角形任意两边之和大于第三边”，所以不能作为三角形的三边；B中 $6+7>8$，C中 $3+4>5$，都能围成三角形。}
+\end{answersolution}
+\tq{4.}{在下图的方格纸上选择四个点依次连接起来，能围成一个平行四边形。这四个点可能是\parenblankw{1.6cm}。}
+\begin{center}
+\begin{tikzpicture}[every node/.style={font=\small,inner sep=0pt}]
+\draw[line width=0.45pt,step=3.5mm] (0,0) grid (38.5mm,-17.5mm);
+\foreach \p in {(14mm,-3.5mm),(24.5mm,-3.5mm),(35mm,-3.5mm),(3.5mm,-7mm),(14mm,-7mm),(10.5mm,-14mm),(17.5mm,-14mm)} {\fill \p circle (0.28mm);}
+\node at (12.25mm,-1.75mm) {$A$};
+\node at (22.75mm,-1.75mm) {$B$};
+\node at (33.25mm,-1.75mm) {$C$};
+\node at (1.75mm,-5.25mm) {$D$};
+\node at (12.25mm,-5.25mm) {$E$};
+\node at (8.75mm,-15.75mm) {$F$};
+\node at (19.25mm,-15.75mm) {$G$};
+\end{tikzpicture}
+\end{center}
+\choices{\hspace*{1.65em}A.\,ADEB\qquad B.\,DFGE\qquad C.\,ABFG}
+\vspace{1.9mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+A。\\
+\answernote{解析：在方格图上，四边形 $ADEB$ 中 $AD\parallel BE$ 且 $AD=BE$，$DE\parallel AB$ 且 $DE=AB$，两组对边分别平行且相等，所以是平行四边形。$DFGE$ 中 $DF$ 与 $GE$ 不平行，$ABFG$ 中 $AB=3$ 格、$FG=2$ 格，$AB\parallel FG$ 但不相等，都不能围成平行四边形。}
+\end{answersolution}
+\tq{5.}{一个三角形的一个角的度数是$75^\circ$，另外两个角的度数可能是\parenblankw{1.6cm}。}
+\choices{\hspace*{1.65em}A.\,$95^\circ$和$10^\circ$\qquad B.\,$75^\circ$和$20^\circ$\qquad C.\,$85^\circ$和$30^\circ$}
+\vspace{1.9mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+A。\\
+\answernote{解析：三角形内角和是 $180^\circ$，另外两个角的和应为 $180^\circ-75^\circ=105^\circ$。A中 $95^\circ+10^\circ=105^\circ$；B中 $75^\circ+20^\circ=95^\circ$；C中 $85^\circ+30^\circ=115^\circ$。所以选A。}
+\end{answersolution}
+\tq{6.}{等边三角形的三个内角都是\parenblankw{1.6cm}。}
+\choices{\hspace*{1.65em}A.\,$30^\circ$\qquad B.\,$60^\circ$\qquad C.\,$180^\circ$}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：等边三角形的三个内角都相等，$180^\circ\div3=60^\circ$。}
+\end{answersolution}
+\answerpart{三、巧手实践。（每题8分，共24分）}
+\q{1.}{画出下列各图形的底边上对应的一条高。}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.45pt,line join=round]
+\begin{scope}
+\draw (0,12) -- (15,10) -- (14,-3) -- cycle;
+\node[font=\small] at (2.3,4.4) {底};
+\end{scope}
+\begin{scope}[xshift=27mm]
+\draw (4,11) -- (19,11) -- (15,0) -- (0,0) -- cycle;
+\node[font=\small] at (7.5,-3.5) {底};
+\end{scope}
+\begin{scope}[xshift=54mm]
+\draw (0,12) -- (16,12) -- (13,0) -- (3,0) -- cycle;
+\node[font=\small] at (8,-3.5) {底};
+\end{scope}
+\begin{scope}[xshift=81mm]
+\draw (0,12) -- (0,0) -- (15,0) -- cycle;
+\node[font=\small] at (7.5,-3.5) {底};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+画法示例（图中虚线为所画的高，直角符号表示高与底垂直）：
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.45pt,line join=round]
+% (1)
+\draw (0,12) -- (15,10) -- (14,-3) -- cycle;
+\draw[dashed] (15,10) -- (7.981,3.449);
+\draw[thin] (7.981,3.449) -- (7.435,4.034) -- (8.020,4.580) -- (8.566,3.995);
+\node[font=\small] at (2.3,4.4) {底};
+% (2)
+\begin{scope}[xshift=27mm]
+\draw (4,11) -- (19,11) -- (15,0) -- (0,0) -- cycle;
+\draw[dashed] (4,11) -- (4,0);
+\draw[thin] (4,0) -- (5.2,0) -- (5.2,1.2) -- (4,1.2);
+\node[font=\small] at (7.5,-3.5) {底};
+\end{scope}
+% (3)
+\begin{scope}[xshift=54mm]
+\draw (0,12) -- (16,12) -- (13,0) -- (3,0) -- cycle;
+\draw[dashed] (3,0) -- (3,12);
+\draw[thin] (3,0) -- (4.2,0) -- (4.2,1.2) -- (3,1.2);
+\node[font=\small] at (8,-3.5) {底};
+\end{scope}
+% (4)
+\begin{scope}[xshift=81mm]
+\draw (0,12) -- (0,0) -- (15,0) -- cycle;
+\draw[dashed] (0,0) -- (0,12);
+\draw[thin] (0,0) -- (1.2,0) -- (1.2,1.2) -- (0,1.2);
+\node[font=\small] at (7.5,-3.5) {底};
+\node[font=\small,rotate=90] at (-2.2,6) {高};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\answernote{解析：第\ansNineCircle{4}个图形是直角三角形，以底边为底时，高与左边的直角边重合，沿这条直角边画出即可。}
+\end{answersolution}
+\q{2.}{按要求在点子图上画图。}
+\subq{（1）画一个锐角三角形，并画出其中一条边上的高。}
+\subq{（2）画一个等腰梯形，并在梯形中画出一条线段，将这个梯形分成一个平行四边形和一个三角形。}
+\vspace{1.5mm}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.45pt]
+\draw (0,0) rectangle (69,-36);
+\foreach \i in {0,...,15} {
+  \foreach \j in {0,...,7} {
+    \fill (3.4+4.2*\i,-3.2-4.2*\j) circle (0.32);
+  }
+}
+\end{tikzpicture}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+画法示例（在点子图上任选符合条件的点作图即可）：
+\begin{center}
+\begin{tikzpicture}[x=3mm,y=3mm,line width=0.45pt,line join=round]
+% (1) dot grid and acute triangle
+\foreach \i in {0,...,15}{\foreach \j in {0,...,7}{\fill (\i,\j) circle (0.42pt);}}
+\draw (1,1) -- (6,1) -- (3,4) -- cycle;
+\draw[dashed] (3,4) -- (3,1);
+\draw[thin] (3,1) -- (3.5,1) -- (3.5,1.5) -- (3,1.5);
+\node[font=\small] at (7.5,-1.3) {（1）};
+\begin{scope}[xshift=56mm]
+\foreach \i in {0,...,15}{\foreach \j in {0,...,7}{\fill (\i,\j) circle (0.42pt);}}
+\draw (9,1) -- (15,1) -- (14,3) -- (10,3) -- cycle;
+\draw (10,3) -- (11,1);
+\node[font=\small] at (7.5,-1.3) {（2）};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\answernote{解析：（1）所画三角形三个角都是锐角；虚线是底边上的高，垂足在底边上。（2）所画梯形两腰相等，是等腰梯形；所画线段把梯形分成一个三角形和一个平行四边形。}
+\end{answersolution}
+\q{3.}{请你用直尺和圆规分别以 $a$、$b$ 为边长画出 2 个等边三角形。}
+\gap{18mm}
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.45pt]
+\draw (29,0) -- (46,0);
+\draw (29,0) -- (29,2); \draw (46,0) -- (46,2);
+\node[font=\small] at (37.5,4.3) {$a$};
+\draw (73,0) -- (87,0);
+\draw (73,0) -- (73,2); \draw (87,0) -- (87,2);
+\node[font=\small] at (80,4.3) {$b$};
+\end{tikzpicture}
+\vspace*{-3.6mm}
+\end{center}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+画法示例（保留作图圆弧）：
+\begin{center}
+\begin{tikzpicture}[line width=0.45pt,line join=round]
+\def\ra{3.0}
+\draw (0,0) -- (3,0);
+\draw (0,0) -- (1.5,2.598) -- (3,0);
+\draw[thin] (3,0) arc (0:60:3);
+\draw[thin] (0,0) arc (180:120:3);
+\node[below] at (1.5,0) {$a$};
+\begin{scope}[xshift=45mm]
+\def\rb{2.4}
+\draw (0,0) -- (2.4,0);
+\draw (0,0) -- (1.2,2.078) -- (2.4,0);
+\draw[thin] (2.4,0) arc (0:60:2.4);
+\draw[thin] (0,0) arc (180:120:2.4);
+\node[below] at (1.2,0) {$b$};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\answernote{解析：分别以线段 $a$（或 $b$）的两个端点为圆心，以线段 $a$（或 $b$）的长为半径画弧，两弧的交点就是等边三角形的第三个顶点，连接三个顶点即可画出等边三角形。}
+\end{answersolution}
+\answerpart{四、解决问题。（第1、5题每题7分，第2、4题每题6分，第3题8分，共34分）}
+\q{1.}{有一块形如等边三角形的菜地（如下图所示）。现要给这块菜地的三条边围上一圈篱笆，需要多长的篱笆？如果用同样长的篱笆围成一个正方形，则这个正方形的边长是多少米？}
+\vspace{1mm}
+\noindent\hspace*{\fill}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.45pt,line join=round]
+\draw (0,0) -- (30,0) -- (15,26) -- cycle;
+\draw (0,0) -- (0,-4.5); \draw (30,0) -- (30,-4.5);
+\draw[<->] (0,-3.2) -- (30,-3.2);
+\node[fill=white,inner sep=1pt,font=\small] at (15,-3.2) {8米};
+\end{tikzpicture}\hspace*{6mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+需要 $24$ 米长的篱笆，围成的正方形边长是 $6$ 米。\\
+$8\times3=24$（米）；$24\div4=6$（米）。\\
+答：需要 $24$ 米长的篱笆；如果围成正方形，这个正方形的边长是 $6$ 米。\\
+\answernote{解析：等边三角形的三条边都相等，所以篱笆长是 $8\times3=24$（米）；正方形的四条边都相等，所以边长是 $24\div4=6$（米）。}
+\end{answersolution}
+\q{2.}{一个平行四边形木框的周长为30厘米，已知其中一条边长为9厘米，那么这条边长的邻边的长为多少厘米？}
+\gap{32mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+这条边长的邻边长 $6$ 厘米。\\
+\method{方法一}{平行四边形两组对边分别相等，两条长边共 $9\times2=18$（厘米），两条邻边共 $30-18=12$（厘米），每条邻边长 $12\div2=6$（厘米）。}
+\method{方法二}{平行四边形相邻两边的和是周长的一半：$30\div2=15$（厘米），所以与9厘米相邻的边长 $15-9=6$（厘米）。}
+答：这条边长的邻边长 $6$ 厘米。
+\end{answersolution}
+\q{3.}{有两根长度分别为10厘米和12厘米的小棒，再用一根多长的小棒就可以围成一个三角形？（取整厘米数）}
+\gap{26mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+第三根小棒可以是 $3$ 厘米至 $21$ 厘米之间的任意整数厘米（例如11厘米）。\\
+$12-10=2$（厘米），$12+10=22$（厘米）。\\
+所以第三根小棒的长度大于2厘米且小于22厘米，取整厘米数，可以是 $3,4,5,\dots,21$ 厘米。\\
+答：再选一根长11厘米（答案不唯一，3～21厘米的整数均可）的小棒就可以围成一个三角形。\\
+\answernote{解析：三角形任意两边之和大于第三边，任意两边之差小于第三边。第三根小棒要比 $12-10=2$（厘米）长，比 $12+10=22$（厘米）短。例如选11厘米：$10+11>12$，$10+12>11$，$11+12>10$，可以围成三角形。}
+\end{answersolution}
+\q{4.}{王爷爷家房顶的形状是个等腰三角形（如下图所示），这个三角形的顶角是多少度？}
+\vspace{1mm}
+\noindent\hspace*{\fill}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.45pt,line join=round]
+\draw (-16,0) -- (16,0) -- (0,11.2) -- cycle;
+\draw (12.5,0) arc (180:145:3.5);
+\node[font=\small] at (10.1,1.6) {$35^\circ$};
+\end{tikzpicture}\hspace*{8mm}
+\gap{18mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+这个三角形的顶角是 $110^\circ$。\\
+$180^\circ-35^\circ\times2=180^\circ-70^\circ=110^\circ$。\\
+答：这个三角形的顶角是 $110^\circ$。\\
+\answernote{解析：等腰三角形的两个底角相等，两个底角都是 $35^\circ$，再由三角形内角和是 $180^\circ$ 求出顶角。}
+\end{answersolution}
+\q{5.}{童童自己做了一个形状为等腰三角形的风筝。经测量发现这个风筝的顶角度数是底角度数的3倍，这个风筝的三个角分别是多少度？}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+这个风筝的三个角分别是 $36^\circ$、$36^\circ$、$108^\circ$（顶角 $108^\circ$，两个底角都是 $36^\circ$）。\\
+\method{方法一（方程）}{设底角的度数为 $x^\circ$，则顶角为 $3x^\circ$。根据三角形内角和是 $180^\circ$，得 $x+x+3x=180$，$5x=180$，$x=36$，$3x=108$。}
+\method{方法二（按份数）}{把底角看作1份，两个底角共2份，顶角是3份，三个角一共 $1+1+3=5$ 份。$180^\circ\div5=36^\circ$，顶角是 $36^\circ\times3=108^\circ$。}
+答：这个风筝的三个角分别是 $36^\circ$、$36^\circ$、$108^\circ$。
+\end{answersolution}

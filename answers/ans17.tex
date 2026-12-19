@@ -1,0 +1,133 @@
+\answerchapter{17}{第八单元形成性测评（一）}
+\newcommand{\ansSeventeenCircled}[1]{\tikz[baseline=(ansSeventeenC.base)]\node[draw,circle,inner sep=0.3pt,font=\scriptsize](ansSeventeenC){#1};}
+
+\answerpart{一、细心填写。（每空1分，共21分）}
+\ansitem{1.}{轴对称；对称轴。\\
+\answernote{解析：根据轴对称图形的定义，沿一条直线对折后直线两侧的部分能够完全重合的图形叫作轴对称图形，折痕所在的这条直线叫对称轴。}}
+
+\ansitem{2.}{轴对称；$5$；$2$。\\
+\answernote{解析：五角星是轴对称图形，有 $5$ 条对称轴；长方形有 $2$ 条对称轴。}}
+
+\ansitem{3.}{顺时针；$90$；顺时针；$270$。\\
+\answernote{解析：钟面一周是 $360^\circ$，平均分成 $12$ 个大格，每个大格 $30^\circ$。时针从 $3$ 转到 $6$，顺时针走了 $3$ 个大格，旋转了 $30^\circ\times3=90^\circ$；分针从 $12$ 转到 $9$，顺时针走了 $9$ 个大格，旋转了 $30^\circ\times9=270^\circ$。}}
+
+\ansitem{4.}{右；$3$；原来。\\
+\answernote{解析：先向左平移 $4$ 格，再向右平移 $7$ 格，相当于向右平移 $7-4=3$ 格；先向上平移 $5$ 格，再向下平移 $5$ 格，两次平移方向相反、格数相同，最终回到了原来（原位）位置。}}
+
+\ansitem{5.}{$1$；$3$；$2$。\\
+\answernote{解析：等腰三角形有 $1$ 条对称轴；等边三角形有 $3$ 条对称轴，比等腰三角形多 $3-1=2$ 条对称轴。}}
+
+\ansitem{6.}{图形\ansSeventeenCircled{1}向上平移了 $3$ 格；图形\ansSeventeenCircled{2}向右平移了 $5$ 格；图形\ansSeventeenCircled{3}向左平移了 $6$ 格。\\
+\answernote{解析：按题图中箭头所指方向，数出每组两个图形对应点之间的格数即可。}}
+
+\answerpart{二、对号入座。（将正确答案的序号填在括号里。每题3分，共18分）}
+\ansitem{1.}{C。\\
+\answernote{解析：C 中船身与桨的图案沿船身方向的直线对折，直线的两侧能完全重合，是轴对称图形；A 中箭斜穿靶心，B 的图案也不是轴对称图形，它们沿任何直线对折，两侧都不能完全重合。}}
+
+\ansitem{2.}{A。\\
+\answernote{解析：“由”和“丰”都可以沿竖直方向的一条直线对折后重合；“朋”沿任何直线对折都不能完全重合，不能看作轴对称图形。}}
+
+\ansitem{3.}{B。\\
+\answernote{解析：从 $6{:}00$ 到 $9{:}00$，时针顺时针走了 $3$ 个大格，每个大格 $30^\circ$，绕中心点顺时针旋转了 $30^\circ\times3=90^\circ$。}}
+
+\ansitem{4.}{B。\\
+\answernote{解析：正方形地砖、圆形井盖都是轴对称图形；一般的平行四边形绿化带不是轴对称图形，所以选 B。}}
+
+\ansitem{5.}{C。\\
+\answernote{解析：平移只改变图形的位置，不改变图形的形状和大小，选 C。}}
+
+\ansitem{6.}{C。\\
+\answernote{解析：左图是长方形内一条竖线靠近左边、一条横线靠近上边。A 由左图平移得到；B 由左图旋转 $90^\circ$ 得到；C 中竖线靠近右边，是左图翻折（作轴对称）后得到的，不能只经过一次平移或旋转得到，所以选 C。}}
+
+\answerpart{三、巧手实践。（第1题12分，第2题9分，第3题8分，第4题6分，共35分）}
+\ansitem{1.}{在轴对称图形下面的括号里画“$\surd$”：
+\par\noindent\begin{center}
+（$\surd$）\quad（$\surd$）\quad（\quad）\quad（$\surd$）\quad（\quad）\quad（$\surd$）
+\end{center}
+\answernote{解析：第 $1$ 幅奥运五环沿中间的竖直线对折，两侧重合；第 $2$ 幅剪刀沿中间的竖直线对折，两侧重合；第 $4$ 幅蜻蜓沿身体所在的竖直线对折，两侧重合；第 $6$ 幅“中”字圆形标志沿中间的竖直线（或水平线）对折，两侧重合。第 $3$ 幅圆形箭头图案和第 $5$ 幅手套沿任何直线对折都不能完全重合，不是轴对称图形。}}
+
+\ansitem{2.}{$1$ 条；无数条；$1$ 条。\\
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.6pt]
+% 梯形
+\draw (0,0)--(25,0)--(18.5,7)--(6.5,7)--cycle;
+\draw[densely dashed,line width=0.5pt] (12.5,-1.5)--(12.5,8.5);
+\node at (12.5,-4.5) {$1$条};
+% 同心圆
+\begin{scope}[shift={(40,3.5)}]
+\draw (0,0) circle (7.5);
+\draw (0,0) circle (3.4);
+\draw[densely dashed,line width=0.5pt] (0,-8.5)--(0,8.5);
+\end{scope}
+\node at (40,-5.5) {无数条};
+% 两个不同心的圆
+\begin{scope}[shift={(65,3.5)}]
+\draw (0,0) circle (7.5);
+\draw (2.3,2.3) circle (4.2);
+\draw[densely dashed,line width=0.5pt] (-2,-2)--(4.3,4.3);
+\end{scope}
+\node at (67,-5.5) {$1$条};
+\end{tikzpicture}
+\end{center}
+\answernote{解析：梯形只有一条对称轴（经过上、下底中点的直线）；两个同心圆的任意一条直径所在直线都是它的对称轴，有无数条；大圆与内部的小圆不同心，只有经过两个圆心的那条直线是对称轴，有 $1$ 条。图中虚线为所画的对称轴示例。}}
+
+\ansitem{3.}{画法示例：
+\begin{center}
+\begin{tikzpicture}[x=4.3mm,y=-4.6mm,line width=0.3pt]
+\draw[help lines,line width=0.2pt] (0,0) grid (17,9);
+\draw[densely dashed,line width=0.5pt] (4,1)--(4,6);
+\draw[densely dashed,line width=0.5pt] (12,1)--(12,6);
+\draw[line width=0.9pt] (4,2)--(2,2)--(2,3)--(1,3)--(1,5)--(4,5);
+\draw[line width=0.9pt] (12,2)--(9,4)--(11,4)--(8,6)--(12,6);
+\draw[line width=1.2pt,blue] (4,2)--(6,2)--(6,3)--(7,3)--(7,5)--(4,5);
+\draw[line width=1.2pt,blue] (12,2)--(15,4)--(13,4)--(16,6)--(12,6);
+\end{tikzpicture}
+\end{center}
+\answernote{解析：虚线为对称轴，蓝色线为补画的另一半。左图中对称轴是第 $4$ 条竖直格线，右图中对称轴是第 $12$ 条竖直格线；先找到已知图形各顶点关于对称轴的对应点（对应点到对称轴的距离相等），再顺次连接。}}
+
+\ansitem{4.}{画法示例：
+\begin{center}
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.5pt]
+\foreach \i in {0,1,2,3}{\draw (21*\i,0) rectangle ({21*\i+21},11);}
+\draw[-{Stealth[length=1.6mm,width=1.1mm]},line width=0.5pt] (4.5,8)--(9.5,8);
+\draw[-{Stealth[length=1.6mm,width=1.1mm]},line width=0.5pt] (4.5,8)--(4.5,3);
+\draw[-{Stealth[length=1.6mm,width=1.1mm]},line width=0.5pt] (36,8)--(31,8);
+\draw[-{Stealth[length=1.6mm,width=1.1mm]},line width=0.5pt] (36,8)--(36,3);
+\draw[-{Stealth[length=1.6mm,width=1.1mm]},line width=0.5pt] (58,3)--(58,8);
+\draw[-{Stealth[length=1.6mm,width=1.1mm]},line width=0.5pt] (58,3)--(53,3);
+\draw[-{Stealth[length=1.6mm,width=1.1mm]},line width=0.5pt,blue] (67,3)--(67,8);
+\draw[-{Stealth[length=1.6mm,width=1.1mm]},line width=0.5pt,blue] (67,3)--(72,3);
+\foreach \i in {0,1,2,3}{\draw (21*\i,-18) rectangle ({21*\i+21},-7);}
+\draw (9,-16.5) rectangle (12,-12);
+\draw (9,-12)--(12,-12)--(10.5,-9.3)--cycle;
+\draw (27,-13.7) rectangle (33.5,-11.3);
+\draw (33.5,-13.7)--(33.5,-11.3)--(36.5,-12.5)--cycle;
+\draw[blue] (51,-14.5) rectangle (54,-10);
+\draw[blue] (51,-14.5)--(54,-14.5)--(52.5,-17.2)--cycle;
+\draw (69.5,-13.7) rectangle (76,-11.3);
+\draw (69.5,-13.7)--(69.5,-11.3)--(66.5,-12.5)--cycle;
+\end{tikzpicture}
+\end{center}
+\answernote{解析：第一行箭头每次顺时针旋转 $90^\circ$，所以第 $4$ 格画拐角在左下角、分别向上和向右的两个箭头；第二行铅笔每次顺时针旋转 $90^\circ$，所以第 $3$ 格画笔尖朝下的铅笔。图中蓝色为所画图形。}}
+
+\answerpart{四、解决问题。（第1题14分，第2题12分，共26分）}
+\ansitem{1.}{（1）小鹅先向左平移了 $7$ 格，再向上平移了 $6$ 格。\\
+（2）小车先向右平移了 $7$ 格，再向下平移了 $6$ 格。\\
+（3）小鹅还可以先向上平移 $6$ 格，再向左平移 $7$ 格；小车还可以先向下平移 $6$ 格，再向右平移 $7$ 格。\\
+\answernote{解析：按题图中箭头所指方向数格数：小鹅从下面一行右边的位置向左平移 $7$ 格，再向上平移 $6$ 格，到达左上方的位置；小车从上面一行左边的位置向右平移 $7$ 格，再向下平移 $6$ 格，到达右下方的位置。把两次平移的先后次序交换，也能到达现在的位置。}}
+
+\ansitem{2.}{画法示例：
+\begin{center}
+\begin{tikzpicture}[x=4.7mm,y=-4.9mm,line width=0.3pt]
+\draw[help lines,line width=0.2pt] (0,0) grid (17,8);
+\draw[line width=0.6pt] (1,3)--(2,1)--(3,3)--cycle;
+\draw[line width=0.6pt] (8,2)--(12,2);
+\draw[line width=0.6pt] (13,4)--(16,6)--(13,6)--cycle;
+\draw[line width=1.1pt,blue] (4,7)--(5,5)--(6,7)--cycle;
+\draw[line width=1.1pt,blue] (8,2)--(8,6);
+\draw[line width=1.1pt,blue] (11,6)--(13,3)--(13,6)--cycle;
+\node[font=\scriptsize] at (7.5,0.5) {$O$};
+\node[font=\scriptsize] at (12.3,6.7) {$O'$};
+\end{tikzpicture}
+\end{center}
+\answernote{解析：图中蓝色为按要求画出的图形。第（1）题把图\ansSeventeenCircled{1}的三个顶点分别向右数 $3$ 格、向下数 $4$ 格描出，再连成三角形；第（2）题图\ansSeventeenCircled{2}绕 $O$ 点顺时针旋转 $90^\circ$ 后，线段落在 $O$ 点正下方 $4$ 格处；第（3）题图\ansSeventeenCircled{3}绕 $O'$ 点逆时针旋转 $90^\circ$ 后，直角顶点 $O'$ 不动，另外两个顶点分别转到 $O'$ 正左方 $2$ 格和正上方 $3$ 格处。}}

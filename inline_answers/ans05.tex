@@ -1,0 +1,342 @@
+\newcommand{\toytruck}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt,line join=round]
+\draw[fill=white] (5,2.2) circle (1.8);
+\draw (5,2.2) circle (0.7);
+\draw[fill=white] (15,2.2) circle (1.8);
+\draw (15,2.2) circle (0.7);
+\draw[rounded corners=0.8mm] (0.8,3.2) -- (18.5,3.2) -- (18.5,8.2) -- (0.8,8.2) -- cycle;
+\draw[rounded corners=0.8mm] (2.2,8.2) -- (3.2,12.2) -- (17.6,12.2) -- (18.5,8.2);
+\draw[rounded corners=0.4mm] (3.7,8.6) -- (4.4,11.4) -- (7.0,11.4) -- (7.0,8.6) -- cycle;
+\draw[rounded corners=0.4mm] (7.8,8.6) rectangle (11.3,11.4);
+\draw[rounded corners=0.4mm] (12.1,8.6) rectangle (15.6,11.4);
+\draw (7.4,3.3) -- (7.4,8.1);
+\draw[rounded corners=0.3mm] (0.4,3.6) -- (0.4,5.2) -- (1.2,5.2);
+\fill (1.0,5.5) circle (0.35);
+\end{tikzpicture}}
+\newcommand{\dresspic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt,line join=round]
+\draw[rounded corners=1mm] (8.8,12.2) .. controls (5.5,9.2) and (1.2,5.0) .. (2.0,1.2) -- (18.0,1.2) .. controls (18.8,5.0) and (14.5,9.2) .. (11.2,12.2) -- cycle;
+\draw[rounded corners=0.6mm] (8.8,12.2) -- (7.6,16.2) -- (9.2,16.2) .. controls (9.6,15.2) and (10.4,15.2) .. (10.8,16.2) -- (12.4,16.2) -- (11.2,12.2);
+\draw (10.0,12.1) -- (10.0,15.0);
+\fill (10.0,12.8) circle (0.35);
+\fill (10.0,13.6) circle (0.35);
+\fill (10.0,14.4) circle (0.35);
+\draw (9.4,16.9) ellipse [x radius=1.6mm,y radius=1.0mm,rotate=25];
+\draw (10.6,16.9) ellipse [x radius=1.6mm,y radius=1.0mm,rotate=-25];
+\fill (10.0,16.8) circle (0.7);
+\draw (6.6,8.6) -- (4.2,1.5);
+\draw (8.9,8.9) -- (8.0,1.5);
+\draw (11.1,8.9) -- (12.0,1.5);
+\draw (13.4,8.6) -- (15.8,1.5);
+\end{tikzpicture}}
+\newcommand{\soccerpic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt]
+\draw[line width=0.5pt] (0,0) circle (8.5);
+\begin{scope}
+\clip (0,0) circle (8.5);
+\node[regular polygon,regular polygon sides=5,minimum size=5.2mm,rotate=18,fill=black,inner sep=0pt] at (0,0) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=54,fill=black,inner sep=0pt] at (90:7.7) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=126,fill=black,inner sep=0pt] at (18:7.7) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=198,fill=black,inner sep=0pt] at (162:7.7) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=270,fill=black,inner sep=0pt] at (234:7.7) {};
+\node[regular polygon,regular polygon sides=5,minimum size=4.4mm,rotate=342,fill=black,inner sep=0pt] at (306:7.7) {};
+\draw[line width=0.35pt] (0,0) ++(72:5.5) -- ++(90:5);
+\draw[line width=0.35pt] (0,0) ++(144:5.5) -- ++(162:5);
+\draw[line width=0.35pt] (0,0) ++(216:5.5) -- ++(234:5);
+\draw[line width=0.35pt] (0,0) ++(288:5.5) -- ++(306:5);
+\draw[line width=0.35pt] (0,0) ++(0:5.5) -- ++(18:5);
+\end{scope}
+\draw[line width=0.5pt] (0,0) circle (8.5);
+\end{tikzpicture}}
+\newcommand{\teddypic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt,line join=round]
+\draw[fill=white] (-5.8,8.2) ellipse [x radius=2.4mm,y radius=1.5mm,rotate=-35];
+\draw[fill=white] (5.8,8.2) ellipse [x radius=2.4mm,y radius=1.5mm,rotate=35];
+\draw[fill=white] (-3.0,2.6) ellipse [x radius=2.6mm,y radius=2.8mm,rotate=15];
+\draw[fill=white] (3.0,2.6) ellipse [x radius=2.6mm,y radius=2.8mm,rotate=-15];
+\draw[fill=white] (0,6.6) ellipse [x radius=4.0mm,y radius=4.8mm];
+\draw[fill=white] (-4.6,14.6) circle (1.8);
+\draw[fill=white] (4.6,14.6) circle (1.8);
+\draw[fill=white] (-4.6,14.6) circle (0.8);
+\draw[fill=white] (4.6,14.6) circle (0.8);
+\draw[fill=white] (0,12.2) circle (4.2);
+\draw[fill=white] (0,10.9) ellipse [x radius=2.2mm,y radius=1.7mm];
+\fill (0,11.7) ellipse [x radius=0.8mm,y radius=0.55mm];
+\draw (0,11.1) -- (0,10.4);
+\draw (0,10.4) .. controls (-0.8,9.8) and (-1.2,10.4) .. (-1.4,10.6);
+\draw (0,10.4) .. controls (0.8,9.8) and (1.2,10.4) .. (1.4,10.6);
+\fill (-1.6,12.9) circle (0.4);
+\fill (1.6,12.9) circle (0.4);
+\draw[fill=gray!20] (0,5.4) ellipse [x radius=2.3mm,y radius=2.6mm];
+\draw[fill=white] (-3.0,2.0) ellipse [x radius=1.3mm,y radius=1.4mm];
+\draw[fill=white] (3.0,2.0) ellipse [x radius=1.3mm,y radius=1.4mm];
+\end{tikzpicture}}
+\newcommand{\busscenepic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt,line join=round]
+\draw (0,0) rectangle (52,27);
+\begin{scope}
+\clip (0,0) rectangle (52,27);
+% 背景建筑
+\fill[gray!25] (1,16) rectangle (9,27);
+\fill[gray!18] (10,14) rectangle (17,27);
+\fill[gray!25] (40,15) rectangle (51,27);
+\draw[white,line width=0.6pt] (2.5,18) -- (2.5,25); \draw[white,line width=0.6pt] (5,18) -- (5,25);
+\draw[white,line width=0.6pt] (7,18) -- (7,25); \draw[white,line width=0.6pt] (12,16) -- (12,25);
+\draw[white,line width=0.6pt] (15,16) -- (15,25); \draw[white,line width=0.6pt] (42,17) -- (42,25);
+\draw[white,line width=0.6pt] (46,17) -- (46,25); \draw[white,line width=0.6pt] (49,17) -- (49,25);
+% 路面
+\fill[gray!12] (0,0) -- (52,0) -- (37,16) -- (18,16) -- cycle;
+\draw (0,0) -- (18,16);
+\draw (52,0) -- (37,16);
+\draw[dashed,line width=0.3pt] (27,2) -- (27.5,7);
+\draw[dashed,line width=0.3pt] (28,8.5) -- (28.5,14);
+% 距离牌
+\draw[rounded corners=0.6mm,fill=white] (28.5,17) rectangle (50.5,25.5);
+\draw (30,17) -- (28,15.2) -- (33,17);
+\node[align=center,font=\fontsize{6}{7.2}\selectfont] at (39.5,21.2) {距北京240千米\\距天津335千米};
+% 大客车
+\draw[rounded corners=1mm,fill=white] (24,3.5) -- (46.5,3.5) -- (46.5,14.5) -- (29.5,14.5) -- (24,11.2) -- cycle;
+\draw[rounded corners=0.4mm] (24.8,10.7) -- (28.9,10.7) -- (28.9,13.8) -- (25.6,13.8) -- cycle;
+\draw[rounded corners=0.4mm] (30.0,10.7) rectangle (34.5,13.8);
+\draw[rounded corners=0.4mm] (35.6,10.7) rectangle (40.1,13.8);
+\draw[rounded corners=0.4mm] (41.2,10.7) rectangle (45.7,13.8);
+\draw (29.4,4.1) -- (29.4,10.6);
+\draw (40.6,4.1) -- (40.6,10.6);
+\draw[fill=white] (29.5,3.5) circle (2.0); \draw (29.5,3.5) circle (0.8);
+\draw[fill=white] (42.0,3.5) circle (2.0); \draw (42.0,3.5) circle (0.8);
+\fill (24.7,5.2) circle (0.35);
+% 小汽车
+\draw[rounded corners=0.7mm,fill=white] (8,4.2) -- (16,4.2) -- (16,7.0) -- (13.4,7.0) -- (11.8,8.8) -- (9.6,8.8) -- (8,7.0) -- cycle;
+\draw[fill=white] (8.6,4.2) circle (1.1); \draw (8.6,4.2) circle (0.45);
+\draw[fill=white] (14.8,4.2) circle (1.1); \draw (14.8,4.2) circle (0.45);
+\draw (10.0,7.0) -- (13.2,7.0);
+\end{scope}
+\draw (0,0) rectangle (52,27);
+\end{tikzpicture}}
+\newcommand{\volleypic}{%
+\begin{tikzpicture}[x=1mm,y=1mm,line width=0.35pt]
+\draw[line width=0.45pt] (0,0) circle (5.5);
+\begin{scope}
+\clip (0,0) circle (5.5);
+\fill[gray!30] (-6,1.5) .. controls (-2,4.2) and (1.5,3.6) .. (6,0.8) -- (6,-1.0) .. controls (1.5,1.8) and (-2,2.4) .. (-6,-0.3) -- cycle;
+\fill[gray!70] (-6,-1.6) .. controls (-2,0.9) and (1.5,0.2) .. (6,-2.6) -- (6,-4.2) .. controls (1.5,-1.5) and (-2,-0.8) .. (-6,-3.3) -- cycle;
+\fill[gray!30] (-6,-4.6) .. controls (-2,-2.4) and (1.5,-3.1) .. (6,-5.2) -- (6,-7) -- (-6,-7) -- cycle;
+\draw[line width=0.3pt] (-2.7,6) .. controls (-1.0,2.5) and (-1.6,-1) .. (-3.4,-6);
+\draw[line width=0.3pt] (2.7,6) .. controls (1.0,2.5) and (1.6,-1) .. (3.4,-6);
+\draw[line width=0.3pt] (-5.6,0.2) .. controls (-2.5,-0.3) and (2.5,-1.0) .. (5.6,-2.8);
+\draw[line width=0.3pt] (-5.6,-3.6) .. controls (-2.5,-1.8) and (2.5,-2.4) .. (5.6,-4.8);
+\end{scope}
+\draw[line width=0.45pt] (0,0) circle (5.5);
+\node[anchor=north,font=\small] at (0,-6.3) {售价：99元};
+\end{tikzpicture}}
+\interleavedchapter{5}{第三单元形成性测评（一）}
+\answerpart{一、细心填写。（每空2分，共28分）}
+\q{1.}{一盒积木玩具售价198元，可以写成\parenblankw{1.0cm}，读作\parenblankw{2.1cm}。}
+\subq{蜜蜂每分钟飞行约500米，可以写成\parenblankw{1.0cm}，读作\parenblankw{2.1cm}。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$198$元/盒；一百九十八元每盒；$500$米/分；五百米每分。\\
+\answernote{解析：每盒198元可以写成“198元/盒”，读作“一百九十八元每盒”；每分钟飞行500米可以写成“500米/分”，读作“五百米每分”。}
+\end{answersolution}
+\q{2.}{《环球科学》杂志每月一期，每期售价30元。}
+\subq{文文订购一年需要\parenblankw{0.9cm}元。}
+\subq{根据题意，解决问题所用的数量关系式是\parenblankw{2.6cm}。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$360$；单价 $\times$ 数量 $=$ 总价。\\
+\answernote{解析：一年有 $12$ 个月，每月一期，共 $12$ 期。$30\times12=360$（元）。已知每期售价（单价）和期数（数量），求总价，数量关系是“单价 $\times$ 数量 $=$ 总价”。}
+\end{answersolution}
+\q{3.}{洲际导弹2秒飞行16千米，平均每秒飞行\parenblankw{0.9cm}千米。根据题意，解决问题所用的数量关系式是\parenblankw{2.6cm}。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$8$；路程 $\div$ 时间 $=$ 速度。\\
+\answernote{解析：$16\div2=8$（千米），平均每秒飞行 $8$ 千米。已知路程和时间，求速度，数量关系是“路程 $\div$ 时间 $=$ 速度”。}
+\end{answersolution}
+\q{4.}{甲、乙两地相距320千米，汽车从甲地开往乙地，2小时行驶了128千米。照这样计算，行驶完全程还需要\parenblankw{0.9cm}小时。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$3$。\\
+\answernote{解析：汽车的速度是 $128\div2=64$（千米/时），剩下的路程是 $320-128=192$（千米），还需要 $192\div64=3$（小时）。也可以先求全程需要 $320\div64=5$（小时），再减去已经行的2小时，$5-2=3$（小时）。}
+\end{answersolution}
+\q{5.}{甲、乙两个修路队共同修一段公路，甲队每天修路280米，乙队每天修路320米，15天完工。甲队一共修了\parenblankw{0.9cm}米，乙队一共修了\parenblankw{0.9cm}米，甲队比乙队少修\parenblankw{0.9cm}米，这段公路长为\parenblankw{0.9cm}米。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$4200$；$4800$；$600$；$9000$。\\
+\answernote{解析：甲队共修 $280\times15=4200$（米），乙队共修 $320\times15=4800$（米），甲队比乙队少修 $4800-4200=600$（米），公路长 $4200+4800=9000$（米）。}
+\end{answersolution}
+\q{6.}{小刚驾驶汽车2小时行驶了220千米。照这样计算，他6小时可以行驶\parenblankw{0.9cm}千米。}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$660$。\\
+\answernote{解析：汽车的速度是 $220\div2=110$（千米/时），6小时行驶 $110\times6=660$（千米）。也可以这样想：6小时是2小时的3倍，$220\times3=660$（千米）。}
+\end{answersolution}
+\answerpart{二、对号入座。（将正确答案的序号填在括号里。每题2分，共14分）}
+\tq{1.}{两车从甲、乙两地同时出发，相向而行。相遇时，两车的\parenblankw{0.9cm}。}
+\choices{\hspace*{1.65em}A.速度相同\qquad B.所行距离相同\qquad C.所用时间相同}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：两车同时出发，相遇时用的时间相同；因为速度不一定相同，所以所行距离也不一定相同。}
+\end{answersolution}
+\tq{2.}{两艘轮船从相距480千米的两地同时出发，相向而行。甲船平均每小时航行35千米，乙船平均每小时航行55千米，5小时后它们\parenblankw{0.9cm}。}
+\choices{\hspace*{1.65em}A.正好相遇\qquad B.相距450千米\qquad C.相距30千米}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：$5$小时两船共行 $(35+55)\times5=450$（千米），$480-450=30$（千米），所以5小时后两船还相距30千米，没有相遇。}
+\end{answersolution}
+\tq{3.}{某爱心组织捐赠棉衣给福利院，每包棉衣的快递费是40元。王阿姨付给快递员400元钱，找回80元。求一共邮寄了多少包棉衣。下面列出的算式正确的是\parenblankw{0.9cm}。}
+\choices{\hspace*{1.65em}A.\,$400-80\div40$\qquad B.\,$(400-80)\div40$\qquad C.\,$80-400\div40$}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：实际付出的快递费是 $400-80=320$（元），每包快递费40元，求包数列式为 $(400-80)\div40$。}
+\end{answersolution}
+\tq{4.}{两地相距300千米，货车和客车同时从两地出发，相向而行。货车的速度是45千米/时，客车的速度是55千米/时。相遇时，货车行驶了\parenblankw{0.9cm}千米。}
+\choices{\hspace*{1.65em}A.135\qquad B.165\qquad C.45}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+A。\\
+\answernote{解析：相遇时间是 $300\div(45+55)=3$（小时），货车行驶了 $45\times3=135$（千米）。}
+\end{answersolution}
+\tq{5.}{甲、乙两地相距150千米，一辆汽车从甲地开往乙地，行驶了3小时后，离乙地还有15千米。这辆汽车平均每小时行驶\parenblankw{0.9cm}千米。}
+\choices{\hspace*{1.65em}A.50\qquad B.35\qquad C.45}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+C。\\
+\answernote{解析：汽车行了 $150-15=135$（千米），平均每小时行驶 $135\div3=45$（千米）。}
+\end{answersolution}
+\tq{6.}{两艘轮船从同一港口同时出发，同向而行。甲船平均每小时航行35千米，乙船平均每小时航行45千米，6小时后它们\parenblankw{0.9cm}。}
+\choices{\hspace*{1.65em}A.正好相遇\qquad B.相距60千米\qquad C.相距480千米}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：同向而行，每小时乙船比甲船多行 $45-35=10$（千米），6小时相差 $10\times6=60$（千米），所以两船相距60千米。}
+\end{answersolution}
+\tq{7.}{甲款笔记本每本售价3元，乙款笔记本每本售价2元。赵老师用100元买30本笔记本，最多还剩\parenblankw{0.9cm}元。}
+\choices{\hspace*{1.65em}A.10\qquad B.40\qquad C.95}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+B。\\
+\answernote{解析：要使剩下的钱最多，买30本笔记本时应尽量买便宜的乙款笔记本。买30本乙款笔记本需要 $2\times30=60$（元），最多还剩 $100-60=40$（元）。}
+\end{answersolution}
+\answerpart{三、填表。（每空3分，共12分）}
+\q{}{\vspace{-1.2mm}{\centering\small\setlength{\tabcolsep}{2pt}\renewcommand{\arraystretch}{1.15}%
+\begin{tabular}{|>{\centering\arraybackslash}m{14mm}|>{\centering\arraybackslash}m{23mm}|>{\centering\arraybackslash}m{23mm}|>{\centering\arraybackslash}m{23mm}|>{\centering\arraybackslash}m{23mm}|}
+\hline
+商品 & \toytruck & \dresspic & \soccerpic & \teddypic \\[0.4mm]
+\hline
+单价 & 28元/辆 & 42元/件 & 50元/个 & \parenblankw{0.7cm}元/个 \\
+\hline
+数量 & 20辆 & \parenblankw{0.7cm}件 & 21个 & 28个 \\
+\hline
+总价 & \parenblankw{0.7cm}元 & 504元 & \parenblankw{0.7cm}元 & 448元 \\
+\hline
+\end{tabular}}\par}
+
+\vspace*{1.2mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+按表格中空格的顺序填：小熊单价 $16$ 元/个，裙子数量 $12$ 件，玩具车总价 $560$ 元，足球总价 $1050$ 元。填好的表格如下：\\
+\begin{center}
+\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{|c|c|c|c|c|}
+\hline
+商品 & 玩具车 & 裙子 & 足球 & 小熊 \\\hline
+单价 & $28$元/辆 & $42$元/件 & $50$元/个 & $16$元/个 \\\hline
+数量 & $20$辆 & $12$件 & $21$个 & $28$个 \\\hline
+总价 & $560$元 & $504$元 & $1050$元 & $448$元 \\\hline
+\end{tabular}
+\end{center}
+\answernote{解析：总价 $=$ 单价 $\times$ 数量，数量 $=$ 总价 $\div$ 单价，单价 $=$ 总价 $\div$ 数量。玩具车 $28\times20=560$（元）；裙子 $504\div42=12$（件）；足球 $50\times21=1050$（元）；小熊 $448\div28=16$（元/个）。}
+\end{answersolution}
+\answerpart{四、解决问题。（第1题10分，第2、3、4、6题每题6分，第5题12分，共46分）}
+\q{1.}{(1)一辆客车的速度是60千米/时，它需要多长时间能到达北京？}
+\vspace{2.8mm}
+\noindent\hfill\busscenepic\hspace*{3mm}
+
+
+
+\noindent(2)一辆大货车的速度是45千米/时，它行驶7小时能否到达天津？
+\gap{32mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+（1）$240\div60=4$（小时）。答：需要 $4$ 小时到达北京。\\
+（2）不能到达天津。\\
+\method{方法一}{$45\times7=315$（千米），$315<335$，所以行驶7小时不能到达天津，还差 $335-315=20$（千米）。}
+\method{方法二}{$335\div45=7$（时）$\cdots\cdots20$（千米），即行驶7小时后还差20千米，需要的时间超过7小时，所以不能到达天津。}
+\end{answersolution}
+\q{2.}{学校购买30套桌椅（1套桌椅含1把椅子和1张桌子），共花费了3600元。已知椅子的单价是45元，桌子的单价是多少元？}
+\gap{35.6mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+桌子的单价是 $75$ 元。\\
+\method{方法一}{30把椅子的总价：$45\times30=1350$（元）；30张桌子的总价：$3600-1350=2250$（元）；桌子的单价：$2250\div30=75$（元）。}
+\method{方法二}{每套桌椅的价钱：$3600\div30=120$（元）；桌子的单价：$120-45=75$（元）。}
+答：桌子的单价是 $75$ 元。
+\end{answersolution}
+\q{3.}{利民商场批发了120个排球，每个排球的进价是85元，卖完这些排球后能赚多少元？}
+\vspace{2mm}
+\noindent\hfill\volleypic\hspace*{8mm}
+\gap{15mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+卖完这些排球后能赚 $1680$ 元。\\
+\method{方法一}{每个排球赚 $99-85=14$（元），120个排球赚 $14\times120=1680$（元）。}
+\method{方法二}{卖完这些排球的收入：$99\times120=11880$（元）；进货款：$85\times120=10200$（元）；赚：$11880-10200=1680$（元）。}
+答：卖完这些排球后能赚 $1680$ 元。
+\end{answersolution}
+\q{4.}{某市场5个菜篮子售价120元。照这样计算，360元可以买多少个这样的菜篮子？}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+$360$元可以买 $15$ 个这样的菜篮子。\\
+\method{方法一}{每个菜篮子的售价：$120\div5=24$（元）；$360\div24=15$（个）。}
+\method{方法二}{$360\div120=3$，即360元是120元的3倍，所以可以买 $5\times3=15$（个）。}
+答：360元可以买15个这样的菜篮子。
+\end{answersolution}
+\q{5.}{甲、乙两列火车从A、B两车站同时相对而行，甲车平均每小时行驶130千米，乙车平均每小时行驶120千米，4小时后两车相遇。}
+\subq{(1)A、B两车站相距多少千米？（先画图整理条件和问题，再列式解答）}
+\gap{38mm}
+\subq{(2)相遇时，甲车比乙车多行驶了多少千米？}
+\gap{35mm}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+（1）画图整理条件和问题：
+\begin{center}
+\begin{tikzpicture}[x=1cm,y=1cm,>=Stealth,every node/.style={font=\small}]
+\draw[thick] (0,0)--(8,0);
+\fill (0,0) circle (1.4pt);
+\fill (8,0) circle (1.4pt);
+\node[left] at (0,0) {$A$站};
+\node[right] at (8,0) {$B$站};
+\fill (4.16,0) circle (1.4pt);
+\node[below] at (4.16,0) {相遇};
+\draw[->,thick] (0.25,0.55)--(2.1,0.55);
+\node[above] at (1.2,0.55) {甲：$130$千米/时};
+\draw[->,thick] (7.75,0.55)--(5.9,0.55);
+\node[above] at (6.8,0.55) {乙：$120$千米/时};
+\node[above] at (4,0.55) {4小时};
+\draw[<->] (0,-0.75)--(4.16,-0.75);
+\node[below] at (2.08,-0.75) {甲行 $130\times4$};
+\draw[<->] (4.16,-0.75)--(8,-0.75);
+\node[below] at (6.08,-0.75) {乙行 $120\times4$};
+\draw[<->] (0,-1.45)--(8,-1.45);
+\node[below] at (4,-1.45) {$A$、$B$两站相距？千米};
+\end{tikzpicture}
+\end{center}
+\method{方法一}{甲、乙两车同时出发，4小时后相遇，两车4小时共行的路程就是 $A$、$B$ 两站的距离：$(130+120)\times4=250\times4=1000$（千米）。}
+\method{方法二}{甲车行的路程：$130\times4=520$（千米）；乙车行的路程：$120\times4=480$（千米）；$A$、$B$两站相距：$520+480=1000$（千米）。}
+答：$A$、$B$两车站相距 $1000$ 千米。\\
+（2）相遇时甲车比乙车多行驶 $40$ 千米。\\
+\method{方法一}{$130\times4-120\times4=520-480=40$（千米）。}
+\method{方法二}{每小时甲车比乙车多行 $130-120=10$（千米），4小时多行 $10\times4=40$（千米）。}
+答：相遇时甲车比乙车多行驶 $40$ 千米。
+\end{answersolution}
+\q{6.}{两名航天员进行地面项目的训练，需向距离当前位置600米的探测目标行进。两人从同一地点同时出发，航天员甲平均每分钟前进60米，航天员乙平均每分钟前进75米，航天员甲比航天员乙晚到几分钟？}
+\begin{answersolution}
+\textbf{答案与解析}\par\smallskip
+航天员甲比航天员乙晚到 $2$ 分钟。\\
+\method{方法一}{甲到达的时间：$600\div60=10$（分）；乙到达的时间：$600\div75=8$（分）；甲比乙晚到：$10-8=2$（分钟）。}
+\method{方法二}{乙到达时用了 $600\div75=8$（分），此时甲行了 $60\times8=480$（米），还剩 $600-480=120$（米），甲还需要 $120\div60=2$（分），所以甲比乙晚到2分钟。}
+答：航天员甲比航天员乙晚到2分钟。
+\end{answersolution}

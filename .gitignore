@@ -1,0 +1,9 @@
+# Local build and scratch artifacts
+out/
+preview/
+pages_cur/
+thumb/
+tmp*/
+__pycache__/
+*.pyc
+.DS_Store

@@ -1,0 +1,159 @@
+\testhead{“图形与几何”专项形成性测评}
+\newcommand{\cnumXXI}[1]{\tikz[baseline=-0.55ex]{\node[draw,circle,line width=0.35pt,inner sep=0.2pt,minimum size=2.5mm,font=\scriptsize]{#1};}}
+
+\sechead{一、细心填写。（每空1分，共39分）}
+\q{1.}{剪拼图形。}
+\subq{（1）用两个完全相同的三角形拼成一个大三角形，这个大三角形的内角和为\parenblank。}
+\subq{（2）随意剪多个形状大小不同的三角形，每个三角形最少有\parenblank 个锐角，最多有\parenblank 个直角。}
+\subq{（3）剪一个等腰三角形，若底角是 $40^\circ$，则顶角的度数是\parenblank，这是一个\parenblank 三角形；若顶角是 $40^\circ$，则底角的度数是\parenblank，这是一个\parenblank 三角形。}
+\subq{（4）剪出一个角是 $60^\circ$ 的等腰三角形，它还是\parenblank 三角形。}
+\q{2.}{如图\cnumXXI{1}所示，一块三角形纸片被撕去了一个角，这个角的度数是\parenblank，这是一个\parenblank 三角形，也是\parenblank 三角形。根据图\cnumXXI{2}所示，可以证明三角形的内角的和是\parenblank。}
+\begin{center}
+\begin{tikzpicture}[scale=0.82,every node/.style={font=\small},line width=0.55pt]
+% 图①
+\coordinate (B) at (0,0);
+\coordinate (T) at (1.67,1.73);
+\coordinate (C) at (2.4,0);
+\draw (B)--(T);
+\draw (T)--(2.13,1.40)--(2.24,1.18)--(2.08,1.02)--(2.30,0.85)--(2.14,0.66)--(2.34,0.48)--(2.20,0.27)--(C)--(B);
+\draw (0.42,0) arc (0:46:0.42);
+\node at (0.50,0.22) {\footnotesize $46^\circ$};
+\draw ($(T)+(226:0.32)$) arc (226:293:0.32);
+\node at ($(T)+(260:0.56)$) {\footnotesize $67^\circ$};
+\node at (1.2,-0.5) {\small 图\cnumXXI{1}};
+% 图②
+\begin{scope}[xshift=3.5cm]
+\coordinate (TL) at (-0.15,2.1);
+\coordinate (BL) at (-1.4,0);
+\coordinate (CL) at (1.3,0);
+\coordinate (L) at (-0.84,0.94);
+\coordinate (R) at (0.50,1.16);
+\fill[gray!25] (TL)--(L)--(-0.62,1.08)--(-0.45,0.90)--(-0.22,1.06)--(0.02,0.88)--(0.24,1.04)--(R)--cycle;
+\draw (BL)--(TL)--(CL)--cycle;
+\draw[rounded corners=1.5pt] (L)--(-0.62,1.08)--(-0.45,0.90)--(-0.22,1.06)--(0.02,0.88)--(0.24,1.04)--(R);
+\draw[rounded corners=1.5pt] (-0.20,0.98)--(-0.33,0.76)--(-0.18,0.54)--(-0.32,0.30)--(-0.20,0.12)--(-0.27,0);
+\node at (-0.10,1.45) {\small $A$};
+\node at (-0.78,0.38) {\small $B$};
+\node at (0.72,0.42) {\small $C$};
+\draw[-{Stealth[length=2.6mm]}] (1.55,1.0)--(2.15,1.0);
+% 右侧拼好的三个角
+\coordinate (M) at (4.0,0.55);
+\fill[gray!25] (M)--(3.25,1.78)--(3.45,1.88)--(3.62,1.74)--(3.82,1.88)--(4.02,1.74)--(4.22,1.88)--(4.42,1.74)--(4.60,1.86)--(4.75,1.76)--cycle;
+\draw (1.85,0.55)--(6.15,0.55);
+\draw[rounded corners=1.5pt] (1.85,0.55)--(1.85,1.28)--(1.98,1.42)--(2.14,1.26)--(2.32,1.44)--(2.50,1.28)--(2.70,1.46)--(2.88,1.30)--(3.06,1.48)--(3.25,1.34);
+\draw[rounded corners=1.5pt] (4.75,1.76)--(4.94,1.88)--(5.10,1.72)--(5.28,1.86)--(5.46,1.70)--(5.66,1.82)--(5.86,1.66)--(6.00,1.48)--(6.15,1.32)--(6.15,0.55);
+\draw (M)--(3.25,1.78);
+\draw (M)--(4.75,1.76);
+\node at (2.72,0.95) {\small $B$};
+\node at (4.0,1.18) {\small $A$};
+\node at (5.12,0.95) {\small $C$};
+\node at (4.0,-0.5) {\small 图\cnumXXI{2}};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+\q{3.}{已知一个三角形的两条边长分别是5\,cm和9\,cm，第三条边最长是\parenblank cm，最短是\parenblank cm。（取整厘米数）}
+\q{4.}{一个直角三角形的一个锐角是 $43^\circ$，它的另一个锐角是\parenblank。}
+\q{5.}{在一个三角形中，已知它的两个内角的度数分别是 $45^\circ$ 和 $65^\circ$，则这个三角形一定是\parenblank 三角形。}
+\q{6.}{两条直线相交成\parenblank 角时，这两条直线互相垂直。}
+
+\newpage
+\q{7.}{两条平行线之间的距离是6厘米，在这两条平行线之间作一条垂线，这条垂线的长度是\parenblank 厘米。}
+\vspace{3.7mm}
+\q{8.}{平行四边形具有\parenblank 的特性，三角形具有\parenblank 的特性。}
+\vspace{3.7mm}
+\q{9.}{长方形有\parenblank 条对称轴，正方形有\parenblank 条对称轴。}
+\vspace{3.7mm}
+\q{10.}{在括号中填写“平移”或“旋转”。}
+\subq{（1）小明向前走了3米，是\parenblank 现象；他原地转圈是\parenblank 现象。}
+\subq{（2）飞船升空是\parenblank 现象，卫星绕地球飞行是\parenblank 现象。}
+\subq{（3）汽车在笔直的公路上行驶，车身的运动是\parenblank 现象，车轮的运动是\parenblank 现象。}
+\vspace{3.5mm}
+\q{11.}{在同一平面内，随意画出的两条直线，位置关系只能是\parenblank 或\parenblank。}
+\vspace{3.7mm}
+\q{12.}{两条平行线之间可以画\parenblank 条垂直线段，这些垂直线段的长度都\parenblank。过直线外一点可以画\parenblank 条直线与这条直线垂直，可以画\parenblank 条直线与这条直线相交。}
+\vspace{3.7mm}
+\q{13.}{在同一平面内，与已知直线相距4厘米的平行线有\parenblank 条。}
+\vspace{3.7mm}
+\q{14.}{把一张正方形纸片对折两次后，形成的折痕可能互相\parenblank，也可能互相\parenblank。}
+\vspace{3.7mm}
+\q{15.}{长方形和正方形相对的两条边互相\parenblank，相邻的两条边互相\parenblank。}
+
+\vspace{4.8mm}
+\sechead{二、对号入座。（将正确答案的序号填在括号里。每题2分，共22分）}
+\tq{1.}{把一根13厘米长的小棒截成三段，围成一个等腰三角形。下面线段中符合等腰三角形的三条边长度的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,3厘米，4厘米，6厘米\hfill B.\,7厘米，3厘米，3厘米\\[0.6mm]
+\hspace*{1.65em}C.\,4厘米，5厘米，4厘米}
+\vspace{2.6mm}
+\tq{2.}{下面的说法中错误的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,等边三角形一定是等腰三角形\hfill B.\,直角三角形有三条高\\[0.6mm]
+\hspace*{1.65em}C.\,由四条边围成的图形是平行四边形}
+
+\newpage
+\tq{3.}{一个等腰三角形，底是5厘米，腰是6厘米，它的周长是\parenblank 厘米。}
+\choices{\hspace*{1.65em}A.\,16厘米\hfill B.\,17厘米\hfill C.\,15厘米}
+\tq{4.}{一个三角形变大后，它的内角和\parenblank。}
+\choices{\hspace*{1.65em}A.\,变大\hfill B.\,变小\hfill C.\,不变}
+\tq{5.}{下列现象中，可以看作平移的是\parenblank。}
+\choices{\hspace*{1.65em}A.\,滚动的足球\hfill B.\,正在上升的电梯\hfill C.\,转动的电风扇叶片}
+\tq{6.}{把一个长方形框架拉成一个平行四边形，这个平行四边形的周长与原长方形的周长相比，\parenblank。}
+\choices{\hspace*{1.65em}A.\,平行四边形的周长长\\[0.6mm]
+\hspace*{1.65em}B.\,平行四边形的周长短\\[0.6mm]
+\hspace*{1.65em}C.\,周长一样}
+\tq{7.}{在一个等腰梯形中画一条线段，可以将这个等腰梯形分割成两个完全一样的图形，这个图形是\parenblank。}
+\choices{\hspace*{1.65em}A.\,梯形\hfill B.\,平行四边形\hfill C.\,三角形}
+\tq{8.}{互相垂直的两条直线可以相交成4个\parenblank。}
+\choices{\hspace*{1.65em}A.\,锐角\hfill B.\,直角\hfill C.\,钝角}
+\tq{9.}{两个完全一样的三角形一定可以拼成一个\parenblank。}
+\choices{\hspace*{1.65em}A.\,平行四边形\hfill B.\,梯形\hfill C.\,长方形}
+\tq{10.}{从平行四边形的一条边上的一点到对边可以引\parenblank 垂线。}
+\choices{\hspace*{1.65em}A.\,一条\hfill B.\,两条\hfill C.\,无数}
+\tq{11.}{在同一平面内，一条直线平行于另外两条直线，这三条直线的位置关系是\parenblank。}
+\choices{\hspace*{1.65em}A.\,互相垂直\hfill B.\,互相平行\hfill C.\,无法确定}
+
+\sechead{三、巧手实践。（第1题6分，第2题9分，共15分）}
+\q{1.}{过A点作已知直线的平行线和垂线。}
+\begin{center}
+\begin{tikzpicture}[scale=1.0,line width=0.55pt]
+\coordinate (A) at (0.3,2.35);
+\fill (A) circle (0.6pt);
+\node at (-0.05,2.38) {\small $A$};
+\draw (0.35,0.55)--(3.4,1.75);
+\end{tikzpicture}
+\end{center}
+
+\newpage
+\q{2.}{按要求画图。}
+\subq{（1）画出图形A的另一半，使它成为一个轴对称图形。}
+\subq{（2）把图形B向右平移5格，画出平移后的图形。}
+\subq{（3）把图形C绕O点顺时针旋转 $90^\circ$，画出旋转后的图形。}
+\begin{center}
+\begin{tikzpicture}[scale=0.37,line width=0.35pt]
+% 12×10 grid
+\foreach \i in {0,...,12}{\draw (\i,0)--(\i,10);}
+\foreach \j in {0,...,10}{\draw (0,\j)--(12,\j);}
+\draw[line width=0.5pt] (0,0) rectangle (12,10);
+% 图形A（可见的斜线）
+\draw[line width=0.55pt] (1,8)--(3,7);
+\draw[line width=0.55pt] (1,8)--(2,6);
+\draw[line width=0.55pt] (3,8)--(5,6);
+\node[font=\small] at (3.5,6.5) {$A$};
+% 图形B
+\fill[gray!35] (2,2) rectangle (3,3);
+\node[font=\small] at (2.5,1.5) {$B$};
+% 图形C
+\draw[line width=0.55pt] (7,9)--(9,9)--(8,6)--cycle;
+\node[font=\small] at (7.45,8.45) {$C$};
+\node[font=\small] at (7.5,5.35) {$O$};
+\end{tikzpicture}
+\end{center}
+
+\sechead{四、解决问题。（每题12分，共24分）}
+\q{1.}{截取一根1米长的木条，拼成三角形。}
+\subq{（1）截取后的三段木条分别是多长？（写出两种方案）}
+\gap{33mm}
+\subq{（2）若拼成一个等腰三角形，顶角是 $70^\circ$，则它的每个底角是多少度？}
+\gap{33mm}
+\q{2.}{用两根长75厘米、两根长18厘米的木条，可以拼成什么图形？}
+\subq{（1）可以拼成\parenblankw{2.2cm}，周长是\parenblankw{2.2cm}。}
+\subq{（2）可以拼成\parenblankw{2.2cm}，周长是\parenblankw{2.2cm}。}
+\subq{（3）可以拼成\parenblankw{2.2cm}，周长是\parenblankw{2.2cm}。}
